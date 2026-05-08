@@ -1,0 +1,11 @@
+{
+  "name": "Sealab 2012 - chillin",
+  "author": "Darknecius",
+  "version": "v1.0",
+  "manifest_version": 1,
+  "music": true,
+  "id": "aa7145ec-f466-4ed9-a57b-5370ef7daae8",
+  "ignore": [
+    "intro_music.mp3"
+  ]
+}

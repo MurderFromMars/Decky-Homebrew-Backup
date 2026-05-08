@@ -1,0 +1,17 @@
+[2025-12-08 02:10:14,033][INFO]: Wine Cellar main.py https://github.com/FlashyReese/decky-wine-cellar
+[2025-12-08 02:10:14,033][INFO]: [backend] Settings path: /home/murderfrommars/homebrew/settings/decky-wine-cellar-main
+[2025-12-08 02:10:14,034][INFO]: Starting Wine Cask (the Wine Cellar backend)...
+[2025-12-08 02:10:14,035][ERROR]: Task exception was never retrieved
+future: <Task finished name='Task-188' coro=<Plugin._main() done, defined at /home/murderfrommars/homebrew/plugins/decky-wine-cellar-main/main.py:26> exception=FileNotFoundError(2, 'No such file or directory')>
+Traceback (most recent call last):
+  File "/home/murderfrommars/homebrew/plugins/decky-wine-cellar-main/main.py", line 33, in _main
+    cls.BACKEND_PROC = await asyncio.subprocess.create_subprocess_exec(cls.BACKEND_PATH)
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "asyncio/subprocess.py", line 223, in create_subprocess_exec
+  File "asyncio/base_events.py", line 1694, in subprocess_exec
+  File "asyncio/unix_events.py", line 207, in _make_subprocess_transport
+  File "asyncio/base_subprocess.py", line 36, in __init__
+  File "asyncio/unix_events.py", line 818, in _start
+  File "subprocess.py", line 1026, in __init__
+  File "subprocess.py", line 1950, in _execute_child
+FileNotFoundError: [Errno 2] No such file or directory: '/home/murderfrommars/homebrew/plugins/decky-wine-cellar-main/bin/backend'

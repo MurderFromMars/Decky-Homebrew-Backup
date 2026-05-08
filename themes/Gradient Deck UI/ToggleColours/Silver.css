@@ -1,0 +1,31 @@
+:root {
+  --GradientDeckUI-ColourLight_High:    #8b8b8b; /* Colour 1 */
+  --GradientDeckUI-ColourLight_Mid:     #808080; /* Colour 2 */
+  --GradientDeckUI-ColourLight_Low:     #737373; /* Colour 3 */
+  --GradientDeckUI-ColourMidtone_High:  #626262; /* Colour 4 */
+  --GradientDeckUI-ColourMidtone_Mid:   #5e5e5e; /* Colour 5 */
+  --GradientDeckUI-ColourMidtone_Low:   #595959; /* Colour 6 */
+  --GradientDeckUI-ColourDark_High:     #535353; /* Colour 7 */
+  --GradientDeckUI-ColourDark_Mid:      #4f4f4f; /* Colour 8 */
+  --GradientDeckUI-ColourDark_Low:      #474747; /* Colour 9 */
+  --GradientDeckUI-TextColour:          #ffffff; /* Menu Text Colour */
+  --GradientDeckUI-TextColourInactive:  #a7a7a7; /* Menu Inactive Text Colour */
+  --GradientDeckUI-Unused:              #ff00ff; /* Replacement to filter out leftover code */
+  --GradientDeckUI-UnusedOther:         #ff00ff; /* Replacement to filter out leftover code */
+}
+
+/* Steam Deck Controls Layout Page Steam Deck Image */
+.controller_steamcontroller_neptune .controllerconfiguratorsummary_BackgroundController_rlz-U {
+    background-image: url(/themes_custom/Gradient%20Deck%20UI/assets/SteamDeck.png);
+    opacity: 1;
+}
+
+/* Steam Controller Settings Gamepad Configuration Mouse Border */
+.controllerconfiguratorchoosebinding_MouseCenterImage_2e9_G.Panel.Focusable {
+    filter: invert(48%) sepia(0%) saturate(4%) hue-rotate(169deg) brightness(93%) contrast(87%);
+}
+
+/* Steam Deck Controls Layout Page PS5 Controller Image */
+.controller_ps5 .controllerconfiguratorsummary_BackgroundController_rlz-U {
+    background-image: url(/themes_custom/Gradient%20Deck%20UI/assets/Dualsense.png);
+}

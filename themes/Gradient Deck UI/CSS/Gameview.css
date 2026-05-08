@@ -1,0 +1,339 @@
+/* Steam Gameview Blur Backdrop Bottom */
+.BasicUI .basicappdetailssectionstyler_AppDetailsContainer_2-ns_ {
+    background: radial-gradient(155.42% 100% at 0% 0%, var(--GradientDeckUI-ColourMidtone_Low) 0 0%, var(--GradientDeckUI-ColourDark_High) 10%, #000000 100%);
+}
+
+/* Steam Gameview Blur Backdrop Top */
+/*.BasicUI .basicappdetailssectionstyler_PlaySection_3scbH {
+    background: var(--GradientDeckUI-ColourMidtone_High);
+}
+/* Steam Gameview Blur Backdrop Steam Cloud */
+/*.appdetailsplaysection_CloudStatusRow_QvHky {
+    background: var(--GradientDeckUI-ColourMidtone_High);
+}
+/* Steam Gameview Blur Backdrop Steam Cloud Lines */
+/*.appdetailsplaysection_CloudStatusRow_QvHky:before, .appdetailsplaysection_CloudStatusRow_QvHky:after {
+    background-color: var(--GradientDeckUI-ColourLight_High);
+}
+*/
+/* Steam Gameview Blur Backdrop Play Button Highlighted */
+.BasicUI .appactionbutton_Green_3cI5T .appactionbutton_ButtonChild_2AzIX.Focusable:focus {
+    background: var(--GradientDeckUI-ColourLight_High);
+}
+/* Steam Gameview Blur Backdrop Play Button Mouse Highlighted */
+.BasicUI .appactionbutton_Green_3cI5T .appactionbutton_ButtonChild_2AzIX:hover {
+    background: var(--GradientDeckUI-ColourLight_Low);
+}
+/* Steam Gameview Blur Backdrop Play Button Close Game Highlighted */
+.appactionbutton_ShutdownAppButton_1WVYD.gpfocus {
+    background-color: var(--GradientDeckUI-ColourLight_High);
+    color: var(--GradientDeckUI-TextColour);
+}
+/* Steam Gameview Blur Backdrop Play Button Close Game Mouse Highlighted */
+.appactionbutton_ShutdownAppButton_1WVYD:hover {
+    background-color: var(--GradientDeckUI-ColourLight_Low);
+}
+/* Steam Gameview Blur Backdrop Play Button Device Dropdown */
+.BasicUI .appactionbutton_ButtonChild_2AzIX.Focusable:focus.appactionbutton_StreamingSelector_2q-gZ {
+    background: var(--GradientDeckUI-ColourLight_High);
+    color: var(--GradientDeckUI-TextColour);
+}
+/* Steam Gameview Remoteplay-Enabled Device Dropdown Inactive  */
+.BasicUI .appactionbutton_Disabled_1Pb6P .appactionbutton_StreamingSelector_2q-gZ {
+    background: var(--GradientDeckUI-ColourDark_Mid);
+    color: var(--GradientDeckUI-TextColour);
+}
+/* Steam Gameview Remoteplay-Enabled Device Dropdown  */
+.BasicUI .appactionbutton_Green_3cI5T .appactionbutton_ButtonChild_2AzIX.Focusable:focus.appactionbutton_StreamingSelector_2q-gZ {
+    background: var(--GradientDeckUI-ColourLight_High);
+    color: var(--GradientDeckUI-TextColour);
+}
+/* Steam Gameview Remoteplay-Enabled Device Dropdown Mouse Highlighted  */
+.BasicUI .appactionbutton_Green_3cI5T .appactionbutton_ButtonChild_2AzIX.appactionbutton_StreamingSelector_2q-gZ:hover {
+    background: var(--GradientDeckUI-ColourLight_High);
+    color: var(--GradientDeckUI-TextColour);
+}
+/* Steam Gameview Remoteplay-Enabled Device Select  */
+.appactionbutton_StreamingContextMenuItem_9zjx5.Focusable:focus {
+    background-color: var(--GradientDeckUI-ColourLight_High);
+    color: var(--GradientDeckUI-TextColour);
+}
+/* Steam Gameview Blur Backdrop Controller and Settings Button Highlighted */
+.BasicUI .appdetailsplaysection_MenuButton_3qDWQ.Focusable:focus {
+    background: var(--GradientDeckUI-ColourLight_High);
+}
+/* Steam Gameview Blur Backdrop Controller and Settings Button Mouse Highlighted */
+.appdetailsplaysection_MenuButton_3qDWQ:hover {
+    background-color: var(--GradientDeckUI-ColourLight_Low);
+}
+/* Steam Gameview Blur Backdrop Controller and Settings Button Highlighted Interior */
+.BasicUI .appdetailsplaysection_MenuButton_3qDWQ:focus svg {
+    color: var(--GradientDeckUI-TextColour);
+}
+/* Steam Gameview Activity Button */
+.BasicUI .posttextentry_PostTextEntry_3x31A .posttextentry_PostTextEntryArea_1JlC2 {
+    background-color: var(--GradientDeckUI-ColourMidtone_High);
+}
+/* Steam Gameview Activity Button Highlighted Text */
+.BasicUI .posttextentry_PostTextEntry_3x31A .posttextentry_PostTextEntryArea_1JlC2:focus {
+    background-color: var(--GradientDeckUI-ColourLight_Low);
+    color: var(--GradientDeckUI-TextColour);
+}
+/* Steam Gameview Activity Button Highlighted Placeholder Text */
+.posttextentry_PostTextEntry_3x31A .posttextentry_PostTextEntryArea_1JlC2.gpfocus.gpfocuswithin::placeholder {
+    color: var(--GradientDeckUI-TextColour);
+}
+/* Steam Gameview Activity Button Highlighted Post Button */
+.posttextentry_PostTextEntry_3x31A .posttextentry_Controls_37e7D .posttextentry_PostButton_2JSyA.posttextentry_Enabled_bGfja {
+    border-radius: var(--round-radius-size);
+}
+/* Steam Gameview Activity Overlay Light */
+.appactivityday_PartnerEventMediumImage_Contents_2gv3E {
+    background: var(--GradientDeckUI-ColourDark_High);
+}
+/* Steam Gameview Activity Overlay Dark Backdrop */
+.appactivityday_PartnerEventLargeImage_Image_fGDsm.appactivityday_Blur_3cX_v {
+    filter: blur(32px) brightness(0.0) saturate(0) opacity(0.0);
+}
+/* Steam Gameview Activity Overlay Dark */
+.appactivityday_PartnerEventLargeImage_Contents_2tDv0 {
+    background: var(--GradientDeckUI-ColourDark_Mid);
+}
+
+/* Steam Gameview Menu Overlay Backdrop */
+.BasicUI .appdetailssection_AppDetailsSectionContainer_31ptF.appdetailssection_RightColumnSection_3KfxI {
+    background: var(--GradientDeckUI-ColourDark_Mid);
+}
+/* Steam Gameview Activity Patch Notes */
+.appactivityday_PartnerEventTextOnly_Container_1wJJQ {
+    background: var(--GradientDeckUI-ColourDark_High);
+}
+/* Steam Gameview Your Stuff Menu Achievements */
+.BasicUI .appdetailssection_Highlight_38t1m {
+    background: var(--GradientDeckUI-ColourMidtone_Low);
+}
+/* Steam Gameview Your Stuff Menu Achievements Highlighted */
+.BasicUI .appdetailsachievementssection_AchievementProgressContainer_3ns91 .appdetailsachievementssection_AchievementProgress_3Rm36 {
+    background-color: var(--GradientDeckUI-ColourLight_High);
+}
+/* Steam Gameview Your Stuff Menu Achievements Interior */
+.BasicUI .appdetailsachievementssection_AchievementProgressContainer_3ns91 {
+    background-color: var(--GradientDeckUI-ColourLight_Low);
+}
+/* Steam Gameview Your Stuff Menu Achievements Completed Box */
+.appdetailsachievementssection_AchievementCarouselItem_mbFSn.appdetailsachievementssection_Detailed_3KGi6 {
+    background-color: var(--GradientDeckUI-ColourMidtone_High);
+}
+/* Steam Gameview Your Stuff Menu Achievements Box Colour */
+.BasicUI button.DialogButton.appdetailsbutton_AppDetailsButton_3Cdin.appdetailsbutton_BottomRight_3nJyY:not(.gpfocus) {
+    background-color: var(--GradientDeckUI-ColourMidtone_High);
+}
+/* Steam Gameview Your Stuff Menu Achievements Overlay */
+.appdetailsachievementssection_BasicAppDetailsAchievementsSectionBody_2ie48 {
+    background: var(--GradientDeckUI-ColourMidtone_High);
+}
+/* Steam Gameview Community Content Top */
+.appdetailscommunityfeed_Guide_-85o5 {
+    background: var(--GradientDeckUI-ColourMidtone_High);
+    opacity: 0.5;
+}
+/* Steam Gameview Community Content Bottom */
+.BasicUI .appdetailscommunityfeed_AuthorSection_1ul9Z {
+    background: var(--GradientDeckUI-ColourMidtone_Low);
+}
+/* Steam Gameview Game Info Button Colour */
+.BasicUI .appdetailsprimarylinkssection_Anchor_DY4_w .appdetailsprimarylinkssection_Link_1b6LY {
+    background: var(--GradientDeckUI-ColourLight_Low);
+    border-radius: var(--round-radius-size);
+}
+/* Steam Gameview Game Info Steam Deck Verification Background */
+.appdetailsgameinfopanel_DeckVerifiedInfo_IIJei {
+    background-color: var(--GradientDeckUI-ColourMidtone_Low);
+}
+/* Steam Gameview Game Info Steam Deck Verification Details button */
+.appdetailsgameinfopanel_DeckVerifiedInfo_IIJei .appdetailsgameinfopanel_Details_3sfpA {
+    background-color: var(--GradientDeckUI-ColourLight_Mid);
+}
+/* Steam Gameview Game Info Steam Deck Compatibility Box Background */
+.DeckVerifiedModalDialogClient .DialogContent, .DeckVerifiedModalDialog .DialogContent {
+    background: var(--GradientDeckUI-ColourMidtone_Mid) !important;
+}
+/* Steam Gameview Game Info Steam Deck Compatibility Box Horizontal Line */
+.deckverified_CompatibilityDetailsSeparator_1GQvT {
+    background-color: var(--GradientDeckUI-ColourLight_High);
+}
+/* Steam Gameview Unreleased Game Play button Highlighted */
+.BasicUI .appactionbutton_Disabled_1Pb6P .appactionbutton_PlayButton_3ydig {
+    background-color: var(--GradientDeckUI-ColourDark_Mid);
+    color: var(--GradientDeckUI-ColourLight_Low);
+}
+/* Steam Gameview Unreleased Game Play button Text */
+.BasicUI .appactionbutton_Disabled_1Pb6P .appactionbutton_PlayButton_3ydig .appactionbutton_ButtonText_33cnX {
+    color: var(--GradientDeckUI-ColourLight_Low);
+}
+/* Steam Gameview Unreleased Game Play button Highlighted */
+.BasicUI .appactionbutton_ButtonChild_2AzIX.Focusable:focus {
+    background: var(--GradientDeckUI-ColourLight_High);
+    color: var(--GradientDeckUI-TextColour);
+}
+/* Steam Gameview Unreleased Game Play button Highlighted Text */
+.BasicUI .appactionbutton_ButtonChild_2AzIX.Focusable:focus .appactionbutton_ButtonText_33cnX {
+    color: var(--GradientDeckUI-TextColour);
+}
+/* Steam Gameview Activity Post-Game Summary Box */
+.BasicUI .spotlightgameplaysummary_SummaryCarouselContainer_wgbDI {
+    background: var(--GradientDeckUI-ColourDark_Mid);
+}
+/* Steam Gameview Activity Post-Game Summary Box Highlighted */
+.BasicUI .spotlightgameplaysummary_SummaryAchievement_qBmIH:focus {
+    background: var(--GradientDeckUI-ColourMidtone_Mid);
+}
+/* Steam Gameview Activity Friend Status Update Comment */
+.BasicUI .appactivityday_Event_UVeN0 .appactivityday_EventBody_NEMXh {
+    background: var(--GradientDeckUI-ColourDark_Mid);
+}
+/* Steam Gameview Properties Workshop Title Header */
+.appproperties_AppProperties_1FyBL .DialogBody .appproperties_WorkshopGrid_2ZL5A .appproperties_WorkshopHeader_2TJyz {
+    background: var(--GradientDeckUI-ColourMidtone_High);
+}
+/* Steam Gameview Properties Workshop Title Header Highlighted */
+.appproperties_AppProperties_1FyBL .DialogBody .appproperties_WorkshopGrid_2ZL5A .appproperties_WorkshopHeader_2TJyz:hover:not(.appproperties_NoHover_3FeFO) {
+    background: var(--GradientDeckUI-ColourLight_High);
+}
+/* Steam Gameview Properties Installed Files Top Border Line */
+.appproperties_AppProperties_1FyBL .DialogBody .appproperties_SectionTopLine_r3hOL {
+    border-top: solid var(--GradientDeckUI-ColourLight_High) 1px;
+}
+/* Steam Gameview Properties DLC Title Header Highlighted */
+.appproperties_AppProperties_1FyBL .DialogBody .appproperties_DlcGrid_3sXdO .appproperties_DlcHeader_1SKB0:hover {
+    background: var(--GradientDeckUI-ColourLight_High);
+}
+/* Steam Gameview Properties Game Icon Background */
+.BasicUI .libraryassetimage_GreyBackground_2E7G8 {
+    background-color: var(--GradientDeckUI-ColourMidtone_High);
+}
+/* Steam Gameview Properties Check Mark Highlighted Interior */
+.DialogCheckbox_Container:hover .DialogCheckbox:not(.Disabled), .DialogCheckbox:hover:not(.Disabled), .DialogCheckbox_Container:focus .DialogCheckbox:not(.Disabled), .DialogCheckbox:focus:not(.Disabled) {
+    background-color: var(--GradientDeckUI-ColourDark_High);
+}
+/* Steam Gameview Properties DLC List Box */
+.appproperties_AppProperties_1FyBL .DialogBody .appproperties_DlcGrid_3sXdO {
+    background: var(--GradientDeckUI-ColourDark_High);
+    border: 1px solid var(--GradientDeckUI-ColourLight_Low);
+}
+/* Steam Gameview Properties Workshop List Box */
+.appproperties_AppProperties_1FyBL .DialogBody .appproperties_WorkshopGrid_2ZL5A {
+    background: var(--GradientDeckUI-ColourDark_High);
+    border: 1px solid var(--GradientDeckUI-ColourLight_Low);
+}
+/* Steam Gameview Achievement Page Background */
+.achievementspage_Page_3FQHg .achievementspage_Container_11Z-t {
+    background: radial-gradient(155.42% 100% at 0% 0%, var(--GradientDeckUI-ColourMidtone_Low) 0 0%, var(--GradientDeckUI-ColourDark_High) 10%, #000000 100%);
+}
+/* Steam Gameview Achievement Page Box Background */
+.achievementslist_AchievementList_1UXC2 {
+    background-color: var(--GradientDeckUI-ColourDark_High);
+}
+/* Steam Gameview Achievement Page Box Interior Background */
+.achievementslist_AchievementListItemBase_2Kmn7 {
+    background-color: var(--GradientDeckUI-ColourMidtone_Mid);
+}
+/* Steam Gameview Achievement Page Global Progress List Box Active  */
+.achievementslist_GlobalAchievementListItem_316Uo .achievementslist_Content_UWkKt .achievementslist_ProgressFill_2lgHV {
+    background-color: var(--GradientDeckUI-ColourMidtone_High);
+}
+/* Steam Gameview Achievement Page Global Progress List Box Inactive  */
+.achievementslist_GlobalAchievementListItem_316Uo {
+    background: var(--GradientDeckUI-ColourMidtone_Mid);
+}
+/* Steam Gameview Achievement Page Top Progress Bar Background */
+.achievementsheader_StatsBlock__gDkI {
+    background-color: var(--GradientDeckUI-ColourMidtone_Low);
+}
+/* Steam Gameview Achievement Page Top Progress Bar Interior Line Active */
+.progressbar_ProgressBar_1-nHj .progressbar_Percent_2_0Jo {
+    background: var(--GradientDeckUI-ColourLight_High) !important;
+}
+/* Steam Gameview Achievement Page Top Progress Bar Interior Line Inactive */
+.progressbar_ProgressBar_1-nHj {
+    background: var(--GradientDeckUI-ColourLight_Low);
+}
+/* Steam Gameview Achievement Page Top Progress Bar Interior Line Inactive Highlighted */
+.gpfocus .progressbar_ProgressBar_1-nHj {
+    background: var(--GradientDeckUI-ColourLight_Mid);
+}
+/* Steam Gameview Achievement Page Compare Friends Achievements Friend Text */
+.achievementslist_ComparisonAchieverInfo_3wXF0.achievementslist_Secondary_3AWMZ .achievementslist_UnlockDate_2fFW2 {
+    color: var(--GradientDeckUI-ColourLight_High);
+}
+/* Steam Gameview View Screenshot Box */
+.artworkmodal_ModalBox_1Lfu7 {
+    background: radial-gradient(155.42% 100% at 0% 0%, var(--GradientDeckUI-ColourMidtone_Low) 0 0%, var(--GradientDeckUI-ColourDark_High) 10%, #000000 100%);
+}
+/* Steam Gameview Friends Achievements Top */
+.BasicUI .appactivityday_Event_UVeN0 .appactivityday_EventHeadline_QCKBq {
+    background: var(--GradientDeckUI-ColourMidtone_Low);
+}
+/* Steam Gameview Friends Achievements Highlighted */
+.BasicUI .appactivityday_Event_UVeN0 .appactivityday_EventHeadline_QCKBq:focus {
+    background: var(--GradientDeckUI-ColourLight_Low);
+}
+/* Steam Gameview Friends Achievements Bottom */
+.BasicUI .appactivityday_StoreGameCapsule_1OYOt {
+    background-color: var(--GradientDeckUI-ColourMidtone_High);
+}
+/* Steam Gameview Friends Achievement Activity Bottom */
+.BasicUI .appactivityday_ActivityAchievementUnlocked_yJLy7 {
+    background-color: var(--GradientDeckUI-ColourMidtone_High);
+}
+/* Steam Gameview Friends Achievement Activity Bottom Highlighted */
+.BasicUI .appactivityday_ActivityAchievementUnlocked_yJLy7 .appactivityday_PrimaryAchievement_26Qli:focus {
+    background: var(--GradientDeckUI-ColourLight_Low);
+}
+/* Steam Gameview Screenshot Captions Description Box */
+.sharescreenshotupload_CaptionTextArea_qFjVw {
+    background: var(--GradientDeckUI-ColourMidtone_High);
+}
+/* Steam Gameview Screenshot Captions Description Box Interior */
+.sharescreenshotupload_CaptionTextArea_qFjVw:focus {
+    background: var(--GradientDeckUI-ColourMidtone_Low);
+}
+/* Steam Gameview Screenshot Captions Visibility Box Background */
+.sharescreenshotupload_RadioButtonGroup_1BSXp {
+    background-color: var(--GradientDeckUI-ColourMidtone_High);
+}
+/* Steam Gameview Play/Stream Button Mouse Highlighted */
+:not(.appactionbutton_Disabled_1Pb6P)>.BasicUI .appactionbutton_ButtonChild_2AzIX:hover {
+    background: var(--GradientDeckUI-ColourLight_High);
+    position: relative;
+    color: var(--GradientDeckUI-TextColour);
+}
+/* Update 12/09/2024 Steam Family Patch */
+
+/* Steam Gameview Family Text Colour */
+.z8GYwNt_nbBZrf7OVjs-s ._2g3Gley034M1ZGhcq005s {
+    color: var(--GradientDeckUI-TextColour);
+}
+/* Steam Gameview Family Banner */
+._3scbHORkYB7utTUGfkMCC_, ._30acA_E0q_GuOxBqxgDJj4 {
+    background: rgb(0 0 0 / 33%);
+}
+/* Steam Gameview Control Settings Camera Button */
+._1Ze1RZ7I8e5cSlaWAl48bh {
+    border-color: var(--GradientDeckUI-ColourLight_Low);
+    background-color: var(--GradientDeckUI-ColourLight_Mid);
+}
+/* Steam Gameview Control Settings Camera Button Highlighted */
+._1Ze1RZ7I8e5cSlaWAl48bh.gpfocus {
+    border-color: var(--GradientDeckUI-ColourLight_Low);
+    background: var(--GradientDeckUI-ColourLight_High);
+    filter: drop-shadow(0px 0px 10px #1A9FFF90);
+}
+/* Steam Gameview Control Settings Camera Button Highlighted Buttons */
+._1Ze1RZ7I8e5cSlaWAl48bh.gpfocus img {
+    filter: none;
+}
+/* Steam Gameview Control Settings Calibration Lines */
+._4EsG0NitcQDODEeBXMNS4 ._3EvK-5qJkdnPTL_z1RyA7L ._2HnZmed-mYPVaa9i4A47lH ._1horSsSDOLDUtXLkFoSENc {
+    background: var(--GradientDeckUI-ColourLight_Low);
+}

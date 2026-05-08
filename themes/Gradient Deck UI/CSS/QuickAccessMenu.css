@@ -1,0 +1,516 @@
+/* Quick Access Menu Background */
+.quickaccessmenu_QuickAccessMenu_V0cr- {
+    background: var(--GradientDeckUI-ColourMidtone_Low);
+}
+/* Quick Access Menu Background Vertical Line */
+.quickaccessmenu_Tabs_3Ag1w::after {
+    background: var(--GradientDeckUI-ColourLight_Low);
+}
+/* Quick Access Menu Icon Box */
+.quickaccessmenu_Tab_1S76C {
+    color: var(--GradientDeckUI-ColourLight_High);
+    background-color: var(--GradientDeckUI-ColourMidtone_Low);
+}
+/* Quick Access Menu Icon Box Selected */
+.quickaccessmenu_Tab_1S76C.quickaccessmenu_Selected_2QHMu {
+    background-color: var(--GradientDeckUI-ColourLight_Low);
+    animation-name: none;
+    z-index: 1;
+    animation-name: none;
+    color: var(--GradientDeckUI-ColourLight_High);
+}
+/* Quick Access Menu Icon Box Highlighted Background */
+.gpfocus .quickaccessmenu_Tab_1S76C.quickaccessmenu_Selected_2QHMu, .quickaccessmenu_Tab_1S76C.quickaccessmenu_Selected_2QHMu.gpfocus {
+    background: var(--GradientDeckUI-ColourLight_High);
+}
+/* Quick Access Menu Icon Box Highlighted Interior */
+.quickaccessmenu_Tab_1S76C.quickaccessmenu_Selected_2QHMu.gpfocus {
+    color: var(--GradientDeckUI-TextColour);
+}
+/* Quick Access Menu Icon Box Highlighted */
+.gpfocus .quickaccessmenu_Tab_1S76C, .quickaccessmenu_Tab_1S76C.gpfocus {
+    background: var(--GradientDeckUI-ColourLight_High);
+    color: var(--GradientDeckUI-TextColour);
+}
+/* Quick Access Menu Notifications Page Header */
+.quickaccessmenu_Title_34nl5 {
+    color: var(--GradientDeckUI-TextColour);
+    background: var(--GradientDeckUI-ColourMidtone_Low);
+    box-shadow: 0 0 7px 12px var(--GradientDeckUI-ColourMidtone_Low);
+}
+/* Quick Access Menu Notifications Page Box Selected */
+.standardtemplates_StandardTemplate_3e_DB.gpfocus, .standardtemplates_PinnedTemplate_2eBei.gpfocus {
+    background-color: var(--GradientDeckUI-ColourLight_Low);
+    animation-name: none;
+    z-index: 1;
+}
+/* Quick Access Menu Notifications Page Horizontal Lines */
+.quickaccesscontrols_QuickAccessNotifications_2HCcx>div:not(:focus)+div:not(:focus):before {
+    border-bottom: 1px solid var(--GradientDeckUI-ColourLight_High);
+}
+
+/* Quick Access Menu Notifications Page Notification Highlighted */
+.standardtemplates_StandardTemplateContainer_1adpx.gpfocus {
+    background-color: var(--GradientDeckUI-ColourLight_Low);
+    animation-name: none;
+}
+/* Quick Access Menu Notifications Page Notification Date Text */
+.notificationcontent_Timestamp_3q7nN, .notificationcontent_TimestampDesktop_1N5mc {
+    color: var(--GradientDeckUI-TextColour);
+}
+
+/* Quick Access Menu Friends Page Background Overlay */
+.GamepadMode.friendlist {
+    background: radial-gradient(155.42% 100% at 50% 0%, var(--GradientDeckUI-ColourDark_Low) 0%, var(--GradientDeckUI-ColourDark_High) 60%, var(--GradientDeckUI-ColourMidtone_High) 100%);
+    border-right: 1px solid var(--GradientDeckUI-ColourLight_Low);
+}
+/* Quick Access Menu Friends Page Top Horizontal Line */
+.friendListHeaderContainer.GamepadMode, .GamepadMode .friendListHeaderContainer {
+    background-color: var(--GradientDeckUI-ColourLight_High);
+}
+
+/* Quick Access Menu Friends Page Icons */
+.GamepadMode.friendlist .FriendsListTab {
+    color: var(--GradientDeckUI-ColourLight_Low);
+}
+
+.GamepadMode.friendlist .FriendsListTab.Active {
+    color: var(--GradientDeckUI-ColourLight_High);
+}
+/* Quick Access Menu Friends Page Friend Requests Button Highlighted */
+.GamepadMode.friendlist .TabPanelHeader .FriendsInvitesButton.gpfocus {
+    background-color: var(--GradientDeckUI-ColourLight_High);
+    color: var(--GradientDeckUI-TextColour);
+}
+/* Quick Access Menu Friends Page Add Friend/Group Buttons Highlighted */
+.GamepadMode.friendlist .TabPanelHeader .NewChatGroupButton.gpfocus, .GamepadMode.friendlist .TabPanelHeader .AddFriendButton.gpfocus, .GamepadMode.friendlist .TabPanelHeader .FriendsInvitesButton.gpfocus {
+    background-color: var(--GradientDeckUI-ColourLight_High);
+    color: var(--GradientDeckUI-TextColour);
+}
+/* Quick Access Menu Friends Page Icons L/R Outer */
+.friendslist_TabBumper_3Jr0A.GamepadMode svg path:first-of-type, .GamepadMode .friendslist_TabBumper_3Jr0A svg path:first-of-type {
+    stroke: var(--GradientDeckUI-ColourLight_Low);
+}
+/* Quick Access Menu Friends Page Icons L/R Inner */
+.friendslist_TabBumper_3Jr0A.GamepadMode svg path, .GamepadMode .friendslist_TabBumper_3Jr0A svg path {
+    fill: var(--GradientDeckUI-ColourLight_Low);
+}
+/* Quick Access Menu Friends Page Add Friend/Group Icons */
+.GamepadMode.friendlist .TabPanelHeader .NewChatGroupButton, .GamepadMode.friendlist .TabPanelHeader .AddFriendButton, .GamepadMode.friendlist .TabPanelHeader .FriendsInvitesButton {
+    color: var(--GradientDeckUI-ColourLight_High);
+    background-color: var(--GradientDeckUI-ColourLight_Low);
+}
+/* Quick Access Menu Friends Page Friend Request Notification Icon */
+.GamepadMode.friendlist .TabPanelHeader .FriendsInvitesButton .PendingInviteCount {
+    background-color: var(--GradientDeckUI-ColourLight_Mid);
+    color: var(--GradientDeckUI-TextColour);
+}
+/* Quick Access Menu Friends Page Message Notification Icon */
+.friendslist_RecentChatIcon_2mQc_ .friendslist_UnreadAlert_1RSzq.GamepadMode, .GamepadMode .friendslist_RecentChatIcon_2mQc_ .friendslist_UnreadAlert_1RSzq {
+    background: var(--GradientDeckUI-ColourLight_Mid);
+    box-shadow: 0 0 8px 1px var(--GradientDeckUI-ColourLight_Low);
+    color: var(--GradientDeckUI-TextColour);
+}
+/* Quick Access Menu Friends Page Message Notification Icon Recent Chats */
+.ChatRoomListGroupItem .FriendMessageCount.GamepadMode, .GamepadMode .ChatRoomListGroupItem .FriendMessageCount, .unreadFriend .FriendMessageCount.GamepadMode, .GamepadMode .unreadFriend .FriendMessageCount {
+    background: var(--GradientDeckUI-ColourLight_Mid);
+    box-shadow: 0 0 14px 1px var(--GradientDeckUI-ColourLight_Low);
+    color: var(--GradientDeckUI-TextColour);
+}
+/* Quick Access Menu Friends Page Favourites Friend Highlighted */
+.favoriteElement.gpfocuswithin {
+    background-color: var(--GradientDeckUI-ColourLight_Low);
+    animation-name: none;
+    z-index: 1;
+    animation-name: none;
+}
+/* Quick Access Menu Friends Page Friends Section Header Highlighted */
+.friendGroup .groupName.GamepadMode.gpfocus, .GamepadMode .friendGroup .groupName.gpfocus {
+    background-color: var(--GradientDeckUI-ColourLight_Low);
+    animation-name: none;
+    z-index: 1;
+    animation-name: none;
+}
+/* Quick Access Menu Friends Page Friends Section Filter */
+.groupHeaderContainer.gpfocuswithin .SortByRecent.GamepadMode, .GamepadMode .groupHeaderContainer.gpfocuswithin .SortByRecent {
+    background-color: var(--GradientDeckUI-ColourMidtone_High);
+    animation-name: none;
+    z-index: 1;
+    animation-name: none;
+}
+/* Quick Access Menu Friends Page Friends Section Filter Highlighted */
+.groupHeaderContainer.gpfocuswithin .SortByRecent.GamepadMode.gpfocus, .GamepadMode .groupHeaderContainer.gpfocuswithin .SortByRecent.gpfocus {
+    background-color: var(--GradientDeckUI-ColourMidtone_High);
+    animation-name: none;
+}
+
+/* Quick Access Menu Friends Page Friends Section Filter Interior */
+.groupHeaderContainer .SortByRecent .SVGIcon_SortBy {
+    stroke: var(--GradientDeckUI-ColourLight_High);
+}
+/* Quick Access Menu Friends Page Friends Section Friend Highlighted */
+.friendStatusHover.gpfocuswithin {
+    background-color: var(--GradientDeckUI-ColourLight_Low);
+    animation-name: none;
+    z-index: 1;
+    animation-name: none;
+}
+/* Quick Access Menu Friends Page Friends Section Friend InGame Highlighted */
+.friendStatusHover.ingame:hover, .friendStatusHover.ingame.Friend_ContextMenuActive {
+    background-color: var(--GradientDeckUI-ColourLight_Low);
+}
+/* Quick Access Menu Friends Page Friends Section Friend Online Highlighted */
+.friendStatusHover.online:hover, .friendStatusHover.online.Friend_ContextMenuActive {
+    background-color: var(--GradientDeckUI-ColourLight_Low);
+}
+/* Quick Access Menu Friends Page Friends Section Friend Offline Highlighted */
+.friendStatusHover.offline:hover, .friendStatusHover.offline.Friend_ContextMenuActive {
+    background-color: var(--GradientDeckUI-ColourLight_Low);
+}
+/* Quick Access Menu Friends Page Groups Section Group Highlighted */
+.ChatRoomListGroupItem.GamepadMode.gpfocus, .GamepadMode .ChatRoomListGroupItem.gpfocus {
+    background-color: var(--GradientDeckUI-ColourLight_Low);
+    animation-name: none;
+    z-index: 1;
+    animation-name: none;
+}
+/* Quick Access Menu Friends Page Groups/Recent Section Mouse Selected */
+.ChatRoomListGroupItem:hover {
+    background-color: var(--GradientDeckUI-ColourLight_Low);
+}
+/* Quick Access Menu Friends Page Groups Notification Dot */
+.ChatUnreadMessageIndicator {
+    background: radial-gradient(ellipse farthest-corner at 0% 50%, rgb(171 171 171 / 80%) 0%, rgb(171 171 171 / 20%) 40%, rgb(171 171 171 / 0%) 70%);
+}
+/* Quick Access Menu Friends Page Groups Notification Dot Interior */
+.ChatUnreadMessageIndicator .chatUnreadCircle {
+    background-color: #fff;
+}
+
+/* Quick Access Menu Friends Page Recent Section Friend Highlighted */
+.recentchatssteamdeck_RecentChatsList_2-4f0 .recentchatssteamdeck_RecentChatElement_1-Coz.gpfocus {
+    background-color: var(--GradientDeckUI-ColourLight_Low);
+    animation-name: none;
+    z-index: 1;
+    animation-name: none;
+}
+/* Quick Access Menu Friends Page Recent Section Lines Horizontal */
+.recentchatssteamdeck_RecentChatsList_2-4f0 .recentchatssteamdeck_RecentChatElement_1-Coz {
+    border-top: 1px solid var(--GradientDeckUI-ColourLight_Low);
+}
+
+/* Quick Access Menu Box Highlighted */
+.gamepaddialog_Field_S-_La.gamepaddialog_HighlightOnFocus_wE4V6.gpfocus, .gamepaddialog_Field_S-_La.gamepaddialog_HighlightOnFocus_wE4V6.gpfocuswithin {
+    background: var(--GradientDeckUI-ColourMidtone_High);
+    animation-name: none;
+    z-index: 1;
+    animation-name: none;
+}
+/* Quick Access Menu Toggle Slider On */
+.gamepaddialog_ToggleRail_2JtC3::before {
+    background: var(--GradientDeckUI-ColourLight_Low);
+}
+/* Quick Access Menu Toggle Slider Off */
+.gamepaddialog_ToggleRail_2JtC3 {
+    background: var(--GradientDeckUI-ColourMidtone_Mid);
+}
+/* Quick Access Menu Toggle Slider Off Highlighted */
+.gamepaddialog_Field_S-_La.gpfocuswithin .gamepaddialog_ToggleRail_2JtC3 {
+    background: var(--GradientDeckUI-ColourMidtone_Mid);
+}
+/* Quick Access Menu Toggle Slider Disabled */
+.gamepaddialog_Toggle_24G4g.gamepaddialog_Disabled_1pmyx .gamepaddialog_ToggleRail_2JtC3 {
+    background: var(--GradientDeckUI-ColourDark_High);
+}
+/* Quick Access Menu Toggle Slider Highlighted Border */
+.gamepaddialog_Toggle_24G4g.gpfocus:after {
+    background-color: var(--GradientDeckUI-ColourLight_High);
+}
+/* Quick Access Menu Horizontal Lines */
+.gamepaddialog_Field_S-_La.gamepaddialog_WithBottomSeparatorStandard_3s1Rk::after {
+    background: var(--GradientDeckUI-ColourLight_Low);
+}
+/* Quick Access Menu Volume Slider */
+.gamepadslider_SliderTrack_Mq25N {
+    background: var(--GradientDeckUI-ColourLight_Low);
+    --left-track-color: var(--GradientDeckUI-ColourLight_Mid);
+    --default-value-track-color: var(--GradientDeckUI-ColourLight_High);
+}
+/* Quick Access Menu Volume Slider Notch Active */
+.gamepadslider_SliderNotchTick_Fv1Ht.gamepadslider_TickActive_1gnUV {
+    background-color: var(--GradientDeckUI-ColourLight_Mid);
+}
+/* Quick Access Menu Volume Slider Notch Inactive */
+.gamepadslider_SliderNotchTick_Fv1Ht {
+    background-color: var(--GradientDeckUI-ColourLight_Low);
+}
+
+/* Quick Access Menu Buttons */
+button.gamepaddialog_Button_1kn70.DialogButton, button.gamepaddialog_Button_1kn70.DialogButton.Primary, button.gamepaddialog_Button_1kn70.DialogButton:enabled, button.gamepaddialog_Button_1kn70.DialogButton:enabled.Primary, button.gamepaddialog_Button_1kn70.DialogButton:active, button.gamepaddialog_Button_1kn70.DialogButton:active.Primary, button.gamepaddialog_Button_1kn70.DialogButton:hover, button.gamepaddialog_Button_1kn70.DialogButton:hover.Primary, button.gamepaddialog_Button_1kn70.DialogButton:enabled:active:hover, button.gamepaddialog_Button_1kn70.DialogButton:enabled:active:hover.Primary {
+    background: var(--GradientDeckUI-ColourLight_Low);
+}
+/* Quick Access Menu Buttons Highlighted */
+button.gamepaddialog_Button_1kn70.DialogButton.gpfocus, button.gamepaddialog_Button_1kn70.DialogButton:active, button.gamepaddialog_Button_1kn70.DialogButton:enabled.gpfocus, button.gamepaddialog_Button_1kn70.DialogButton:enabled:active, button.gamepaddialog_Button_1kn70.DialogButton:active.gpfocus, button.gamepaddialog_Button_1kn70.DialogButton:active:active, button.gamepaddialog_Button_1kn70.DialogButton:hover.gpfocus, button.gamepaddialog_Button_1kn70.DialogButton:hover:active, button.gamepaddialog_Button_1kn70.DialogButton:enabled:active:hover.gpfocus, button.gamepaddialog_Button_1kn70.DialogButton:enabled:active:hover:active {
+    background: var(--GradientDeckUI-ColourLight_High);
+    color: var(--GradientDeckUI-TextColour);
+}
+/* Quick Access Menu Footer Line */
+.quickaccessmenu_HeaderAndFooterVisible_2m0zl .quickaccessmenu_Menu_1gJzx::after {
+    background: var(--GradientDeckUI-ColourLight_Low);
+}
+/* Quick Access Menu Footer Box Shadow */
+.quickaccessmenu_FooterBoxShadow_ISUYE {
+    box-shadow: 0px -4px 10px var(--GradientDeckUI-ColourLight_Low);
+}
+/* Quick Access Menu Header Line */
+.quickaccessmenu_HeaderAndFooterVisible_2m0zl .quickaccessmenu_Menu_1gJzx::before {
+    background: var(--GradientDeckUI-ColourLight_Low);
+}
+/* Quick Access Menu Header Profile Picture */
+.header_HeaderItem_2HnVd.gpfocus, .header_HeaderItem_2HnVd.gpfocuswithin {
+    background: var(--GradientDeckUI-ColourLight_High);
+    color: var(--GradientDeckUI-TextColour);
+}
+/* Quick Access Menu Virtual Keyboard Button Border */
+.quickaccessmenu_KeyboardButton_1RN_U {
+    border: 1px solid var(--GradientDeckUI-ColourLight_Low);
+}
+/* Quick Access Menu Virtual Keyboard Button Highlighted */
+.quickaccessmenu_KeyboardButton_1RN_U.gpfocus {
+    animation-name: none;
+    background-color: var(--GradientDeckUI-ColourLight_High);
+}
+/* Quick Access Menu Performance Horizontal Line/Seperator */
+.gamepaddialog_Field_S-_La.gamepaddialog_WithBottomSeparatorThick_28hmy::after {
+    background: var(--GradientDeckUI-ColourLight_Low);
+}
+/* Quick Access Menu Soundtrack Section Playback Highlighted */
+.soundtrackcontrols_ControlBlock_3DLyr .soundtrackcontrols_Progress_P_NVQ.gpfocuswithin {
+    color: var(--GradientDeckUI-TextColour);
+    background-color: var(--GradientDeckUI-ColourLight_Low);
+}
+/* Quick Access Menu Soundtrack Section Volume Highlighted */
+.soundtrackcontrols_ControlBlock_3DLyr .soundtrackcontrols_VolumeControl_1AJ4u.gpfocuswithin {
+    color: var(--GradientDeckUI-TextColour);
+    background-color: var(--GradientDeckUI-ColourLight_High);
+}
+/* Quick Access Menu In-Voice Chat Button */
+.quickaccessmenu_Tab_1S76C.quickaccessmenu_VoiceTab_5lc3T {
+    background-color: var(--GradientDeckUI-ColourLight_Low);
+    color: #fff;
+}
+/* Quick Access Menu In-Voice Chat Button Highlighted */
+.quickaccessmenu_Tab_1S76C.quickaccessmenu_Selected_2QHMu.quickaccessmenu_VoiceTab_5lc3T {
+    animation-name: none;
+    background-color: var(--GradientDeckUI-ColourLight_High);
+    color: #fff;
+}
+/* Quick Access Menu In-Voice Chat Box Highlighted */
+.quickaccessvoicecontrolssteamdeck_GroupRoomContainer_2MbsP.gpfocus {
+    animation-name: none;
+    background-color: transparent;
+}
+/* Quick Access Menu In-Voice Chat Box Border */
+.quickaccessvoicecontrolssteamdeck_GroupRoomContainer_2MbsP.quickaccessvoicecontrolssteamdeck_ActiveVoiceRoom_xHmjh {
+    border: 2px solid var(--GradientDeckUI-ColourLight_Low);
+}
+/* Quick Access Menu In-Voice Chat Box Mic Icon */
+.quickaccessvoicecontrolssteamdeck_GroupRoomContainer_2MbsP.quickaccessvoicecontrolssteamdeck_ActiveVoiceRoom_xHmjh.quickaccessvoicecontrolssteamdeck_UserInRoom_1hpKh .quickaccessvoicecontrolssteamdeck_RoomHeader_1lbdO .SVGIcon_Button.SVGIcon_VoiceRoom {
+    color: #fff;
+}
+/* Quick Access Menu In-Voice Chat Box Mic Gradient */
+.quickaccessvoicecontrolssteamdeck_GroupRoomContainer_2MbsP.quickaccessvoicecontrolssteamdeck_UserInRoom_1hpKh .quickaccessvoicecontrolssteamdeck_RoomHeader_1lbdO:after {
+   background: radial-gradient(84% 84% at 24% 24%, var(--GradientDeckUI-ColourLight_High), var(--GradientDeckUI-ColourLight_Mid) 20%, var(--GradientDeckUI-ColourLight_Low) 40%, rgba(0, 0, 0, 0) 60%);
+}
+/* Quick Access Menu In-Voice Friend Voice Chat Menu Highlighted */
+.quickaccessvoicecontrolssteamdeck_VoiceChatList_3Ri6R .quickaccessvoicecontrolssteamdeck_FriendVoiceChatContainer_303Rc .quickaccessvoicecontrolssteamdeck_FriendVoiceChat_2djlw.gpfocus {
+    animation-name: none;
+    background-color: var(--GradientDeckUI-ColourLight_Low);
+}
+/* Quick Access Menu In-Voice Group Voice Chat Menu Highlighted */
+.quickaccessvoicecontrolssteamdeck_VoiceChatList_3Ri6R .quickaccessvoicecontrolssteamdeck_GroupVoiceChatContainer_3rgaD .quickaccessvoicecontrolssteamdeck_GroupContainer_2x4Fd.gpfocus {
+    animation-name: none;
+    background-color: var(--GradientDeckUI-ColourLight_Low);
+}
+/* Quick Access Menu In-Voice Leave Voice Chat Menu Highlighted */
+.quickaccessvoicecontrolssteamdeck_VoiceChatList_3Ri6R .quickaccessvoicecontrolssteamdeck_LeaveVoiceChat_1DSas.gpfocus {
+    animation-name: none;
+    background-color: var(--GradientDeckUI-ColourLight_Low);
+}
+/* Quick Access Menu In-Voice Leave Voice Chat Menu Border */
+.quickaccessvoicecontrolssteamdeck_VoiceChatList_3Ri6R .quickaccessvoicecontrolssteamdeck_LeaveVoiceChat_1DSas {
+    border-bottom: 1px solid var(--GradientDeckUI-ColourLight_Low);
+}
+/* Quick Access Menu In-Voice Leave Voice Chat Menu Mouse Highlighted */
+.quickaccessvoicecontrolssteamdeck_VoiceChatList_3Ri6R .quickaccessvoicecontrolssteamdeck_LeaveVoiceChat_1DSas:hover {
+    background-color: var(--GradientDeckUI-ColourLight_Low);
+    transition: background-color 150ms ease-in;
+}
+/* Updates 11/16/2023 */
+
+/* Quick Access Menu Controller Highlighted */
+.quickaccessmenu_Tab_1S76C.quickaccessmenu_Selected_2QHMu.gpfocus {
+    color: var(--GradientDeckUI-TextColour);
+    animation-name: none;
+}
+/* Quick Access Menu Notifications Menu Lines */
+.quickaccesscontrols_QuickAccessNotifications_2HCcx:not(.quickaccesscontrols_VR_31jiF)>div:not(:focus)+div:not(:focus):before, .quickaccesscontrols_QuickAccessNotifications_2HCcx>div:not(:hover)+div:not(:hover):before, .quickaccesscontrols_QuickAccessNotifications_2HCcx>div:not(:hover)+div.quickaccesscontrols_EmptyNotifications_1g1_n:before {
+    border-bottom: 1px solid var(--GradientDeckUI-ColourLight_High);
+}
+/* Quick Access Menu Notifications Menu Notifcation Mouse Highlighted */
+.standardtemplates_StandardTemplate_3e_DB:hover, .standardtemplates_PinnedTemplate_2eBei:hover {
+    background-color: var(--GradientDeckUI-ColourLight_Low);
+    transition: none;
+}
+/* Quick Access Menu Notifications Menu Notifcation Highlighted */
+.BasicUI .standardtemplates_StandardTemplateContainer_1adpx:hover, .BasicUI .standardtemplates_StandardTemplateContainer_1adpx.gpfocus {
+    background-color: var(--GradientDeckUI-ColourLight_Low);
+    animation-name: none;
+}
+
+/* Quick Access Menu In-Game Top Section */
+.header_Header_1E_SL.header_InQuickAccess_2mRo5 {
+    background: var(--GradientDeckUI-ColourMidtone_High);
+}
+/* Quick Access Menu In-Game RemotePlay Together Header */
+.remoteplay_QuickAccessTitle_2dcwM {
+    color: var(--GradientDeckUI-TextColour);
+    background: none;
+    box-shadow: none;
+}
+/* Quick Access Menu In-Game RemotePlay Together Create Session Menu Mouse Highlighted */
+.gamepaddialog_Field_S-_La.gamepaddialog_HighlightOnFocus_wE4V6.gpfocus, .gamepaddialog_Field_S-_La.gamepaddialog_HighlightOnFocus_wE4V6.gpfocuswithin, .gamepaddialog_Field_S-_La.gamepaddialog_Clickable_27UVY:not(.gamepaddialog_Disabled_1pmyx):hover {
+    outline: none;
+    background: var(--GradientDeckUI-ColourLight_Low);
+    color: var(--GradientDeckUI-TextColour);
+}
+/* Quick Access Menu Soundtrack Pause Button Highlighted */
+button.soundtrackcontrols_IconButton_1iFnR.gpfocus, button.soundtrackcontrols_IconButton_1iFnR:active {
+    background: var(--GradientDeckUI-ColourLight_High) !important;
+}
+/* Quick Access Menu Soundtrack Sound Playback Bar Background Animation */
+.soundtrackcontrols_ControlBlock_3DLyr .soundtrackcontrols_Progress_P_NVQ.gpfocuswithin {
+    animation-name: none;
+}
+
+/* Update 03-04-2024 (Friends Fix) 1.6 */
+
+/* In-Voice Menu User Border */
+.quickaccessvoicecontrolssteamdeck_GroupRoomContainer_1T2Ld.quickaccessvoicecontrolssteamdeck_ActiveVoiceRoom_1-rHj {
+    border: 2px solid var(--GradientDeckUI-ColourLight_Low);
+}
+/* In-Voice Menu User Mic Gradient */
+.quickaccessvoicecontrolssteamdeck_GroupRoomContainer_1T2Ld.quickaccessvoicecontrolssteamdeck_UserInRoom_1GyGQ .quickaccessvoicecontrolssteamdeck_RoomHeader_2RDl6:after {
+     background: radial-gradient(84% 84% at 24% 24%, var(--GradientDeckUI-ColourLight_High), var(--GradientDeckUI-ColourLight_Mid) 20%, var(--GradientDeckUI-ColourLight_Low) 40%, rgba(0, 0, 0, 0) 60%);
+}
+/* In-Voice Menu User Mic Icon */
+.quickaccessvoicecontrolssteamdeck_GroupRoomContainer_1T2Ld.quickaccessvoicecontrolssteamdeck_ActiveVoiceRoom_1-rHj.quickaccessvoicecontrolssteamdeck_UserInRoom_1GyGQ .quickaccessvoicecontrolssteamdeck_RoomHeader_2RDl6 .SVGIcon_Button.SVGIcon_VoiceRoom {
+    color: #fff;
+}
+/* In-Voice Menu User Highlighted Animation */
+.quickaccessvoicecontrolssteamdeck_GroupRoomContainer_1T2Ld.gpfocus {
+    animation-name: none;
+    z-index: 1;
+    background-color: var(--GradientDeckUI-ColourMidtone_Mid);
+}
+/* In-Voice Menu Menu Highlighted Animation */
+.quickaccessvoicecontrolssteamdeck_VoiceChatList_2Tahk .quickaccessvoicecontrolssteamdeck_GroupVoiceChatContainer_2SyHQ .quickaccessvoicecontrolssteamdeck_GroupContainer_1oG_s.gpfocus {
+    animation-name: none;
+    z-index: 1;
+    background-color: var(--GradientDeckUI-ColourMidtone_Mid);
+}
+/* In-Voice Menu Leave Voice Menu Highlighted Animation */
+.quickaccessvoicecontrolssteamdeck_VoiceChatList_2Tahk .quickaccessvoicecontrolssteamdeck_LeaveVoiceChat_pkW_7.gpfocus {
+    animation-name: none;
+    z-index: 1;
+    background-color: var(--GradientDeckUI-ColourMidtone_Mid);
+}
+/* In-Voice Menu Leave Voice Menu Mouse Highlighted Animation */
+.quickaccessvoicecontrolssteamdeck_VoiceChatList_2Tahk .quickaccessvoicecontrolssteamdeck_LeaveVoiceChat_pkW_7:hover {
+    background-color: var(--GradientDeckUI-ColourMidtone_High);
+}
+/* In-Voice Menu Bottom Footer Line */
+.quickaccessvoicecontrolssteamdeck_VoiceChatList_2Tahk .quickaccessvoicecontrolssteamdeck_LeaveVoiceChat_pkW_7 {
+    border-bottom: 1px solid var(--GradientDeckUI-ColourLight_Low);
+}
+/* Friends L and R Outer */
+.friendslist_TabBumper_38nLq.GamepadMode svg path:first-of-type, .GamepadMode .friendslist_TabBumper_38nLq svg path:first-of-type {
+    stroke: var(--GradientDeckUI-ColourLight_Low);
+}
+/* Friends L and R Inner */
+.friendslist_TabBumper_38nLq.GamepadMode svg path, .GamepadMode .friendslist_TabBumper_38nLq svg path {
+    fill: var(--GradientDeckUI-ColourLight_Low);
+}
+/* Friends Recent Friend Highlighted Animation */
+.recentchatssteamdeck_RecentChatsList_pjdMQ .recentchatssteamdeck_RecentChatElement_3R0l_.gpfocus {
+    animation-name: none;
+    z-index: 1;
+    animation-name: none;
+    background-color: var(--GradientDeckUI-ColourLight_Low);
+}
+/* Friends Recent Group Mouse Highlighted */
+.ChatRoomListGroupItem:hover .ChatRoomListGroupItem_header {
+    background-color: var(--GradientDeckUI-ColourLight_Low);
+}
+/* Friends Chat Recent Notification Yellow Marker */
+._1rqQuNOjXgJ1gIgQmxr_eZ ._1XZADtlzvuTvKjwRBZ2QMR.GamepadMode, .GamepadMode ._1rqQuNOjXgJ1gIgQmxr_eZ ._1XZADtlzvuTvKjwRBZ2QMR {
+    top: -4px;
+    right: calc(50% - 21px);
+    background: var(--GradientDeckUI-ColourLight_High);
+    box-shadow: var(--GradientDeckUI-ColourLight_Mid);
+    border-radius: 2px;
+    padding: 1px;
+    color: var(--GradientDeckUI-TextColour);
+}
+/* Friends Chat Add friends button */
+.GamepadMode.friendlist .TabPanelHeader .NewChatGroupButton, .GamepadMode.friendlist .TabPanelHeader .AddFriendButton, .GamepadMode.friendlist .TabPanelHeader .FriendsInvitesButton {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: var(--GradientDeckUI-ColourLight_High);
+    width: 26px;
+    height: 26px;
+    position: relative;
+    margin: 0 0px 0 4px;
+    background-color: var(--GradientDeckUI-ColourLight_Low);
+    border-radius: 3px;
+}
+/* Update 12/09/2024 Steam Family Patch */
+
+/* Quickaccess Menu Notifications Page Notification Mouse Highlighted */
+._3-H47wPl1Ng3lh7xGZOPIg:hover, ._3V6804k2yutEiF6IWg8axH:hover {
+    background-color: var(--GradientDeckUI-ColourLight_Low);
+    transition: background-color 150ms ease-in;
+}
+/* Quickaccess Menu Notifications Page Notification Highlighted */
+.BasicUI ._2yhmcyeUOyM8lt__Skbk9O:hover, .BasicUI ._2yhmcyeUOyM8lt__Skbk9O.gpfocus {
+    background-color: var(--GradientDeckUI-ColourLight_Low);
+    animation-name: _3mfiE_PUWOPy8UTDJlYI0u;
+    z-index: 1;
+}
+/* Quickaccess Menu Remoteplayer Together title */
+._3ys3Sy3ff2qe7MBpyd1Qru {
+    background: none;
+    box-shadow: none;
+}
+/* Quickaccess Menu Remoteplayer Together Quality Button Inactive */
+button.cXzBZxhPBl7fZs9LODEnc.DialogButton.Disabled.gpfocus, button.cXzBZxhPBl7fZs9LODEnc.DialogButton[disabled].gpfocus, button.cXzBZxhPBl7fZs9LODEnc.DialogButton:enabled.Disabled.gpfocus, button.cXzBZxhPBl7fZs9LODEnc.DialogButton:enabled[disabled].gpfocus, button.cXzBZxhPBl7fZs9LODEnc.DialogButton:active.Disabled.gpfocus, button.cXzBZxhPBl7fZs9LODEnc.DialogButton:active[disabled].gpfocus, button.cXzBZxhPBl7fZs9LODEnc.DialogButton:enabled:active:hover.Disabled.gpfocus, button.cXzBZxhPBl7fZs9LODEnc.DialogButton:enabled:active:hover[disabled].gpfocus {
+    background: var(--GradientDeckUI-ColourDark_Mid);
+}
+/* Quickaccess Menu Remoteplayer Together Controller Lines */
+._2GCG4SFBjYBmu3ncw6iOMj ._1jLAbUrCnF00eLvceXM7Fj {
+    background: var(--GradientDeckUI-ColourLight_Low);
+}
+/* Quickaccess Menu Remoteplayer Together Controller Icons */
+.LeSgDZ4WOQMDIOY3Ml8cH:not(._3Y6e4w82YecYpFays4OGZv)>svg {
+    color: var(--GradientDeckUI-ColourLight_Low);
+    opacity: 100%;
+}
+/* Quickaccess Menu Friends Recent Chat Border Top Line */
+._3-PbkfKv5iI-_arCCwDSNK ._356i2cRNfZnSGd79JSqaRr {
+    border-top: 1px solid var(--GradientDeckUI-ColourLight_Low);
+}
+/* Quickaccess Quick Settings Record Icon */
+._3Nk4mQiCOMM9mjSHL6gh-O ._1FwAP2MtIHA7bp726Yw6ZT.d87sXM5kvzi86nWs6hmid {
+    color: var(--GradientDeckUI-TextColour);
+}

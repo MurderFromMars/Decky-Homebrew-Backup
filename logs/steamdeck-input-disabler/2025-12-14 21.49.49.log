@@ -1,0 +1,18 @@
+[2025-12-14 21:49:49,754][INFO]: Migrating
+[2025-12-14 21:49:49,754][INFO]: steamdeck-input-disabler loaded
+[2025-12-14 21:50:00,930][INFO]: Calling Loader unload function for steamdeck-input-disabler.
+[2025-12-14 21:50:00,930][INFO]: Attempting to unload with plugin steamdeck-input-disabler's "_unload" function.
+
+[2025-12-14 21:50:00,930][INFO]: Disabling the script before unloading...
+[2025-12-14 21:50:00,932][ERROR]: Failed to unload steamdeck-input-disabler!
+Traceback (most recent call last):
+  File "decky_loader/plugin/sandboxed_plugin.py", line 145, in _unload
+  File "/home/murderfrommars/homebrew/plugins/steamdeck-input-disabler/main.py", line 83, in _unload
+    self.set_script(False)
+TypeError: Plugin.set_script() missing 1 required positional argument: 'enabled'
+
+[2025-12-14 21:50:00,932][INFO]: Calling Loader uninstall function.
+[2025-12-14 21:50:00,932][INFO]: Attempting to uninstall with plugin steamdeck-input-disabler's "_uninstall" function.
+
+[2025-12-14 21:50:00,932][INFO]: Could not find "_uninstall" in steamdeck-input-disabler's main.py
+

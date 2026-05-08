@@ -1,0 +1,15 @@
+[Unit]
+Description=SteamDeck Plugin Loader
+After=network-online.target
+Wants=network-online.target
+[Service]
+Type=simple
+User=root
+Restart=always
+ExecStart=/home/murderfrommars/homebrew/services/PluginLoader
+WorkingDirectory=/home/murderfrommars/homebrew/services
+KillSignal=SIGKILL
+Environment=PLUGIN_PATH=/home/murderfrommars/homebrew/plugins
+Environment=LOG_LEVEL=INFO
+[Install]
+WantedBy=multi-user.target

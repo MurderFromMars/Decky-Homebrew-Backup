@@ -1,0 +1,4 @@
+[2026-05-08 07:09:01,105][INFO]: Wine Cellar main.py https://github.com/FlashyReese/decky-wine-cellar
+[2026-05-08 07:09:01,105][INFO]: [backend] Settings path: /home/murderfrommars/homebrew/settings/decky-wine-cellar
+[2026-05-08 07:09:01,106][INFO]: Starting Wine Cask (the Wine Cellar backend)...
+[2026-05-08 07:09:01,107][INFO]: Wine Cask started with PID 1256

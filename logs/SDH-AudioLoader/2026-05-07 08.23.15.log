@@ -1,0 +1,406 @@
+[2026-05-07 08:23:15,129][INFO]: Initializing Audio Loader...
+[2026-05-07 08:23:15,129][INFO]: Audio Loader - Finding sound packs...
+[2026-05-07 08:23:15,130][INFO]: Audio Loader - Analyzing sound pack floating alone
+[2026-05-07 08:23:15,130][INFO]: Audio Loader - Sound pack floating alone added
+[2026-05-07 08:23:15,130][INFO]: Audio Loader - Analyzing sound pack PS2 System Sounds
+[2026-05-07 08:23:15,130][INFO]: Audio Loader - Sound pack PS2 System Sounds added
+[2026-05-07 08:23:15,130][INFO]: Audio Loader - Analyzing sound pack Cat Den
+[2026-05-07 08:23:15,130][INFO]: Audio Loader - Sound pack Cat Den added
+[2026-05-07 08:23:15,130][INFO]: Audio Loader - Analyzing sound pack Wii Menu Music
+[2026-05-07 08:23:15,130][INFO]: Audio Loader - Sound pack Wii Menu Music added
+[2026-05-07 08:23:15,130][INFO]: Audio Loader - Analyzing sound pack Greenpath Ambiance
+[2026-05-07 08:23:15,130][INFO]: Audio Loader - Sound pack Greenpath Ambiance added
+[2026-05-07 08:23:15,130][INFO]: Audio Loader - Analyzing sound pack Ambient Travel
+[2026-05-07 08:23:15,130][INFO]: Audio Loader - Sound pack Ambient Travel added
+[2026-05-07 08:23:15,130][INFO]: Audio Loader - Analyzing sound pack azure tides
+[2026-05-07 08:23:15,131][INFO]: Audio Loader - Sound pack azure tides added
+[2026-05-07 08:23:15,131][INFO]: Audio Loader - Analyzing sound pack Rocher-Safe Distance
+[2026-05-07 08:23:15,131][INFO]: Audio Loader - Sound pack Rocher-Safe Distance added
+[2026-05-07 08:23:15,131][INFO]: Audio Loader - Analyzing sound pack Gleaming Void
+[2026-05-07 08:23:15,131][INFO]: Audio Loader - Sound pack Gleaming Void added
+[2026-05-07 08:23:15,131][INFO]: Audio Loader - Analyzing sound pack BENZ(O)
+[2026-05-07 08:23:15,131][INFO]: Audio Loader - Sound pack BENZ(O) added
+[2026-05-07 08:23:15,131][INFO]: Audio Loader - Analyzing sound pack Dreamy Ambience
+[2026-05-07 08:23:15,131][INFO]: Audio Loader - Sound pack Dreamy Ambience added
+[2026-05-07 08:23:15,131][INFO]: Audio Loader - Analyzing sound pack Underwaterlivin 2.0
+[2026-05-07 08:23:15,131][INFO]: Audio Loader - Sound pack Underwaterlivin 2.0 added
+[2026-05-07 08:23:15,131][INFO]: Audio Loader - Analyzing sound pack Sealab 2012 - chillin
+[2026-05-07 08:23:15,131][INFO]: Audio Loader - Sound pack Sealab 2012 - chillin added
+[2026-05-07 08:23:15,131][INFO]: Audio Loader - Analyzing sound pack Green Room
+[2026-05-07 08:23:15,131][INFO]: Audio Loader - Sound pack Green Room added
+[2026-05-07 08:23:15,131][INFO]: Audio Loader - Analyzing sound pack PS4
+[2026-05-07 08:23:15,131][INFO]: Audio Loader - Sound pack PS4 added
+[2026-05-07 08:23:15,131][INFO]: Audio Loader - Analyzing sound pack PlayStation 4 Home Menu
+[2026-05-07 08:23:15,131][INFO]: Audio Loader - Sound pack PlayStation 4 Home Menu added
+[2026-05-07 08:23:15,131][INFO]: Audio Loader - Analyzing sound pack PlayStation 5 Home Menu
+[2026-05-07 08:23:15,131][INFO]: Audio Loader - Sound pack PlayStation 5 Home Menu added
+[2026-05-07 08:23:15,131][INFO]: Audio Loader - Analyzing sound pack Cyberpunk 2077 UI SFX PACK
+[2026-05-07 08:23:15,131][INFO]: Audio Loader - Sound pack Cyberpunk 2077 UI SFX PACK added
+[2026-05-07 08:23:15,131][INFO]: Audio Loader - Analyzing sound pack Edgerunners Remix
+[2026-05-07 08:23:15,131][INFO]: Audio Loader - Sound pack Edgerunners Remix added
+[2026-05-07 08:23:15,131][INFO]: Audio Loader - Analyzing sound pack Clubbed To Death
+[2026-05-07 08:23:15,131][INFO]: Audio Loader - Sound pack Clubbed To Death added
+[2026-05-07 08:23:15,132][INFO]: Audio Loader - Analyzing sound pack Switch 2 Sounds
+[2026-05-07 08:23:15,132][INFO]: Audio Loader - Sound pack Switch 2 Sounds added
+[2026-05-07 08:23:15,132][INFO]: Audio Loader - Analyzing sound pack No Man's Sky Menu Sounds
+[2026-05-07 08:23:15,132][INFO]: Audio Loader - Sound pack No Man's Sky Menu Sounds added
+[2026-05-07 08:23:15,132][INFO]: Audio Loader - Analyzing sound pack Dragula Matrix Remix
+[2026-05-07 08:23:15,132][INFO]: Audio Loader - Sound pack Dragula Matrix Remix added
+[2026-05-07 08:23:15,132][INFO]: Audio Loader - Analyzing sound pack Halloween Epic
+[2026-05-07 08:23:15,132][INFO]: Audio Loader - Sound pack Halloween Epic added
+[2026-05-07 08:23:15,132][INFO]: Audio Loader - Analyzing sound pack Lofi Skyrim
+[2026-05-07 08:23:15,132][INFO]: Audio Loader - Sound pack Lofi Skyrim added
+[2026-05-07 08:23:15,132][INFO]: Audio Loader - Analyzing sound pack Final Fantasy XIII Menu Sounds
+[2026-05-07 08:23:15,132][INFO]: Audio Loader - Sound pack Final Fantasy XIII Menu Sounds added
+[2026-05-07 08:23:15,132][INFO]: Audio Loader - Analyzing sound pack Steampunk
+[2026-05-07 08:23:15,132][INFO]: Audio Loader - Sound pack Steampunk added
+[2026-05-07 08:23:15,132][INFO]: Audio Loader - Analyzing sound pack Terminator
+[2026-05-07 08:23:15,132][INFO]: Audio Loader - Sound pack Terminator added
+[2026-05-07 08:23:15,132][INFO]: Audio Loader - Analyzing sound pack Major Crimes
+[2026-05-07 08:23:15,132][INFO]: Audio Loader - Sound pack Major crimes added
+[2026-05-07 08:23:15,132][INFO]: Audio Loader - Analyzing sound pack Specter
+[2026-05-07 08:23:15,132][INFO]: Audio Loader - Sound pack Specter added
+[2026-05-07 08:23:15,132][INFO]: Audio Loader - Analyzing sound pack Vertex
+[2026-05-07 08:23:15,132][INFO]: Audio Loader - Sound pack Vertex added
+[2026-05-07 08:23:15,132][INFO]: Audio Loader - Analyzing sound pack Distant Echoes
+[2026-05-07 08:23:15,132][INFO]: Audio Loader - Sound pack Distant Echoes added
+[2026-05-07 08:23:15,132][INFO]: Audio Loader - Analyzing sound pack Cyberverse
+[2026-05-07 08:23:15,133][INFO]: Audio Loader - Sound pack Cyberverse added
+[2026-05-07 08:23:15,133][INFO]: Audio Loader - Analyzing sound pack Holding on to Nothing
+[2026-05-07 08:23:15,133][INFO]: Audio Loader - Sound pack Holding on to Nothing added
+[2026-05-07 08:23:15,133][INFO]: Audio Loader - Analyzing sound pack Limits
+[2026-05-07 08:23:15,133][INFO]: Audio Loader - Sound pack Limits added
+[2026-05-07 08:23:15,133][INFO]: Audio Loader - Analyzing sound pack Rather See Your Star Explode
+[2026-05-07 08:23:15,133][INFO]: Audio Loader - Sound pack Rather See Your Star Explode added
+[2026-05-07 08:23:15,133][INFO]: Audio Loader - Analyzing sound pack Creeping Shadows
+[2026-05-07 08:23:15,133][INFO]: Audio Loader - Sound pack Creeping Shadows added
+[2026-05-07 08:23:15,133][INFO]: Audio Loader - Analyzing sound pack Storm Center
+[2026-05-07 08:23:15,133][INFO]: Audio Loader - Sound pack Storm Center added
+[2026-05-07 08:23:15,133][INFO]: Audio Loader - Analyzing sound pack Tightrope
+[2026-05-07 08:23:15,133][INFO]: Audio Loader - Sound pack Tightrope added
+[2026-05-07 08:23:15,133][INFO]: Audio Loader - Analyzing sound pack Unravel
+[2026-05-07 08:23:15,133][INFO]: Audio Loader - Sound pack Unravel added
+[2026-05-07 08:23:15,133][INFO]: Audio Loader - Analyzing sound pack Venom
+[2026-05-07 08:23:15,133][INFO]: Audio Loader - Sound pack Venom added
+[2026-05-07 08:23:15,133][INFO]: Audio Loader - Analyzing sound pack Eyex, Lungs, Pancreas.
+[2026-05-07 08:23:15,133][INFO]: Audio Loader - Sound pack Eyes, Lungs, Pancreas. added
+[2026-05-07 08:23:15,133][INFO]: Audio Loader - Analyzing sound pack Monster
+[2026-05-07 08:23:15,133][INFO]: Audio Loader - Sound pack Monster added
+[2026-05-07 08:23:15,133][INFO]: Audio Loader - Analyzing sound pack Parasite Eve
+[2026-05-07 08:23:15,133][INFO]: Audio Loader - Sound pack Parasite Eve added
+[2026-05-07 08:23:15,134][INFO]: Audio Loader - Analyzing sound pack Dark
+[2026-05-07 08:23:15,134][INFO]: Audio Loader - Sound pack Dark added
+[2026-05-07 08:23:15,134][INFO]: Audio Loader - Analyzing sound pack Prey
+[2026-05-07 08:23:15,134][INFO]: Audio Loader - Sound pack Prey added
+[2026-05-07 08:23:15,134][INFO]: Audio Loader - Analyzing sound pack Dead Space UI souds
+[2026-05-07 08:23:15,134][INFO]: Audio Loader - Sound pack Dead Space UI souds added
+[2026-05-07 08:23:15,134][INFO]: Audio Loader - Analyzing sound pack Gran Turismo 5 Sounds
+[2026-05-07 08:23:15,134][INFO]: Audio Loader - Sound pack Gran Turismo 5 Sounds added
+[2026-05-07 08:23:15,134][INFO]: Audio Loader - Analyzing sound pack Sonic Unleashed SFX Pack
+[2026-05-07 08:23:15,134][INFO]: Audio Loader - Sound pack Sonic Unleashed SFX Pack added
+[2026-05-07 08:23:15,134][INFO]: Audio Loader - Analyzing sound pack God Is A Weapon
+[2026-05-07 08:23:15,134][INFO]: Audio Loader - Sound pack God Is A Weapon added
+[2026-05-07 08:23:15,134][INFO]: Audio Loader - Analyzing sound pack I'm Made Of Wax Larry
+[2026-05-07 08:23:15,134][INFO]: Audio Loader - Sound pack I'm Made Of Wax Larry added
+[2026-05-07 08:23:15,134][INFO]: Audio Loader - Analyzing sound pack Falling Sky
+[2026-05-07 08:23:15,134][INFO]: Audio Loader - Sound pack Falling Sky. added
+[2026-05-07 08:23:15,135][INFO]: Audio Loader - Analyzing sound pack Shadows
+[2026-05-07 08:23:15,135][INFO]: Audio Loader - Sound pack Shadows added
+[2026-05-07 08:23:15,135][INFO]: Audio Loader - Analyzing sound pack Over and Over
+[2026-05-07 08:23:15,135][INFO]: Audio Loader - Sound pack Over and Over added
+[2026-05-07 08:23:15,135][INFO]: Audio Loader - Analyzing sound pack Take Me Back to Eden
+[2026-05-07 08:23:15,135][INFO]: Audio Loader - Sound pack Take Me Back to Eden added
+[2026-05-07 08:23:15,135][INFO]: Audio Loader - Analyzing sound pack Falling Away From Heaven
+[2026-05-07 08:23:15,135][INFO]: Audio Loader - Sound pack Falling Away From Heaven. added
+[2026-05-07 08:23:15,135][INFO]: Audio Loader - Analyzing sound pack Let It Snow TRAP REMIX
+[2026-05-07 08:23:15,135][INFO]: Audio Loader - Sound pack Let it Snow TRAP REMIX added
+[2026-05-07 08:23:15,135][INFO]: Audio Loader - Analyzing sound pack Colors Fade Away
+[2026-05-07 08:23:15,135][INFO]: Audio Loader - Sound pack Colors Fade Away. added
+[2026-05-07 08:23:15,135][INFO]: Audio Loader - Analyzing sound pack Anyone I've Ever Hurt
+[2026-05-07 08:23:15,135][INFO]: Audio Loader - Sound pack Anyone I've Ever Hurt added
+[2026-05-07 08:23:15,135][INFO]: Audio Loader - Analyzing sound pack Breathing My Last
+[2026-05-07 08:23:15,135][INFO]: Audio Loader - Sound pack Breathing My Last added
+[2026-05-07 08:23:15,135][INFO]: Audio Loader - Analyzing sound pack Ashes Of You 
+[2026-05-07 08:23:15,135][INFO]: Audio Loader - Sound pack Ashes Of You added
+[2026-05-07 08:23:15,135][INFO]: Audio Loader - Analyzing sound pack Welcome To My Mind
+[2026-05-07 08:23:15,135][INFO]: Audio Loader - Sound pack Welcome To My Mind added
+[2026-05-07 08:23:15,135][INFO]: Audio Loader - Analyzing sound pack The Last Sigh Of Earth
+[2026-05-07 08:23:15,135][INFO]: Audio Loader - Sound pack The Last Sigh Of Earth added
+[2026-05-07 08:23:15,136][INFO]: Audio Loader - Analyzing sound pack Beneath My Frozen Skin
+[2026-05-07 08:23:15,136][INFO]: Audio Loader - Sound pack Beneath My Frozen Skin added
+[2026-05-07 08:23:15,136][INFO]: Audio Loader - Analyzing sound pack Gimme A Reason
+[2026-05-07 08:23:15,136][INFO]: Audio Loader - Sound pack Gimme A Reason added
+[2026-05-07 08:23:15,136][INFO]: Audio Loader - Analyzing sound pack The Devil Went Down To Georgia
+[2026-05-07 08:23:15,136][INFO]: Audio Loader - Sound pack The Devil Went Down To Georgia added
+[2026-05-07 08:23:15,136][INFO]: Audio Loader - Analyzing sound pack Release The Panic
+[2026-05-07 08:23:15,136][INFO]: Audio Loader - Sound pack Release The Panic added
+[2026-05-07 08:23:15,136][INFO]: Audio Loader - Analyzing sound pack PSVita Menu
+[2026-05-07 08:23:15,136][INFO]: Audio Loader - Sound pack PSVita Menu added
+[2026-05-07 08:23:15,136][INFO]: Audio Loader - Analyzing sound pack PsVita SFX
+[2026-05-07 08:23:15,136][INFO]: Audio Loader - Sound pack PsVita SFX added
+[2026-05-07 08:23:15,136][INFO]: Audio Loader - Analyzing sound pack PSP Sounds
+[2026-05-07 08:23:15,136][INFO]: Audio Loader - Sound pack PSP Sounds added
+[2026-05-07 08:23:15,136][INFO]: Audio Loader - Analyzing sound pack Done With Everything
+[2026-05-07 08:23:15,136][INFO]: Audio Loader - Sound pack Done With Everything added
+[2026-05-07 08:23:15,136][INFO]: Audio Loader - Analyzing sound pack GTA 6
+[2026-05-07 08:23:15,136][INFO]: Audio Loader - Sound pack GTA 6 added
+[2026-05-07 08:23:15,136][INFO]: Audio Loader - Analyzing sound pack IDGAF
+[2026-05-07 08:23:15,136][INFO]: Audio Loader - Sound pack IDGAF added
+[2026-05-07 08:23:15,136][INFO]: Audio Loader - Analyzing sound pack PS5_Sounds
+[2026-05-07 08:23:15,136][INFO]: Audio Loader - Sound pack PS5_Sounds added
+[2026-05-07 08:23:15,137][INFO]: Audio Loader - Analyzing sound pack Doomed
+[2026-05-07 08:23:15,137][INFO]: Audio Loader - Sound pack Doomed added
+[2026-05-07 08:23:15,137][INFO]: Audio Loader - Analyzing sound pack Circle With Me
+[2026-05-07 08:23:15,137][INFO]: Audio Loader - Sound pack Circle With Me added
+[2026-05-07 08:23:15,137][INFO]: Audio Loader - Analyzing sound pack Forever
+[2026-05-07 08:23:15,138][INFO]: Audio Loader - Sound pack Forever added
+[2026-05-07 08:23:15,138][INFO]: Audio Loader - Fetching config file at /home/murderfrommars/homebrew/sounds/config.json
+[2026-05-07 08:23:15,138][INFO]: Audio Loader - Found config file
+[2026-05-07 08:23:15,138][INFO]: Audio Loader - Config existing is True
+[2026-05-07 08:23:15,138][INFO]: Audio Loader initialized.
+[2026-05-07 08:23:15,138][INFO]: [<_.Pack object at 0x7f57cb12df50>, <_.Pack object at 0x7f57cb12e210>, <_.Pack object at 0x7f57cb595610>, <_.Pack object at 0x7f57cbdf1390>, <_.Pack object at 0x7f57cb12e690>, <_.Pack object at 0x7f57cb12e750>, <_.Pack object at 0x7f57cb12e8d0>, <_.Pack object at 0x7f57cb12ea10>, <_.Pack object at 0x7f57cb12eb10>, <_.Pack object at 0x7f57cb12eb90>, <_.Pack object at 0x7f57cb1ead90>, <_.Pack object at 0x7f57cb12ed90>, <_.Pack object at 0x7f57cb12ee50>, <_.Pack object at 0x7f57cb12eed0>, <_.Pack object at 0x7f57cb12f090>, <_.Pack object at 0x7f57cb12f210>, <_.Pack object at 0x7f57cb12f290>, <_.Pack object at 0x7f57cb12f350>, <_.Pack object at 0x7f57cb12f490>, <_.Pack object at 0x7f57cb12f590>, <_.Pack object at 0x7f57cb12f610>, <_.Pack object at 0x7f57cb12f710>, <_.Pack object at 0x7f57cb12fb90>, <_.Pack object at 0x7f57cb12fc50>, <_.Pack object at 0x7f57cb12fd10>, <_.Pack object at 0x7f57cb12fe10>, <_.Pack object at 0x7f57cb12ff10>, <_.Pack object at 0x7f57cb12ffd0>, <_.Pack object at 0x7f57cb12fcd0>, <_.Pack object at 0x7f57cb57c550>, <_.Pack object at 0x7f57cb12ff50>, <_.Pack object at 0x7f57cb12fe50>, <_.Pack object at 0x7f57cb12ff90>, <_.Pack object at 0x7f57cb12fd90>, <_.Pack object at 0x7f57cb12fc90>, <_.Pack object at 0x7f57cb12fad0>, <_.Pack object at 0x7f57cb16f790>, <_.Pack object at 0x7f57cb13c910>, <_.Pack object at 0x7f57cb16f710>, <_.Pack object at 0x7f57cb13cad0>, <_.Pack object at 0x7f57cb13cc10>, <_.Pack object at 0x7f57cb13cd50>, <_.Pack object at 0x7f57cb13ce50>, <_.Pack object at 0x7f57cb13cfd0>, <_.Pack object at 0x7f57cb13d150>, <_.Pack object at 0x7f57cb13d2d0>, <_.Pack object at 0x7f57cb13d450>, <_.Pack object at 0x7f57cb595c10>, <_.Pack object at 0x7f57cb13d7d0>, <_.Pack object at 0x7f57cb13da50>, <_.Pack object at 0x7f57cb13db50>, <_.Pack object at 0x7f57cb13dc50>, <_.Pack object at 0x7f57cb13ddd0>, <_.Pack object at 0x7f57cb13df50>, <_.Pack object at 0x7f57cb13e0d0>, <_.Pack object at 0x7f57cb13e210>, <_.Pack object at 0x7f57cb13e350>, <_.Pack object at 0x7f57cb13e490>, <_.Pack object at 0x7f57cb13e5d0>, <_.Pack object at 0x7f57cbd15c50>, <_.Pack object at 0x7f57cb13e810>, <_.Pack object at 0x7f57cb13e990>, <_.Pack object at 0x7f57cb13ead0>, <_.Pack object at 0x7f57cb13ec10>, <_.Pack object at 0x7f57cb13ed50>, <_.Pack object at 0x7f57cb13eed0>, <_.Pack object at 0x7f57cb13f010>, <_.Pack object at 0x7f57cb13f150>, <_.Pack object at 0x7f57cb13f2d0>, <_.Pack object at 0x7f57cb13f510>, <_.Pack object at 0x7f57cb13f690>, <_.Pack object at 0x7f57cb13f790>, <_.Pack object at 0x7f57cb13f910>, <_.Pack object at 0x7f57cb13fa90>, <_.Pack object at 0x7f57cb13fc90>, <_.Pack object at 0x7f57cb13fe10>, <_.Pack object at 0x7f57cb13ff90>]
+[2026-05-07 08:23:31,123][INFO]: Audio Loader - Fetching config file at /home/murderfrommars/homebrew/sounds/config.json
+[2026-05-07 08:23:31,123][INFO]: Audio Loader - Found config file
+[2026-05-07 09:32:00,910][INFO]: Audio Loader - Analyzing sound pack floating alone
+[2026-05-07 09:32:00,910][INFO]: Audio Loader - Sound pack floating alone added
+[2026-05-07 09:32:00,910][INFO]: Audio Loader - Analyzing sound pack PS2 System Sounds
+[2026-05-07 09:32:00,910][INFO]: Audio Loader - Sound pack PS2 System Sounds added
+[2026-05-07 09:32:00,910][INFO]: Audio Loader - Analyzing sound pack Cat Den
+[2026-05-07 09:32:00,911][INFO]: Audio Loader - Sound pack Cat Den added
+[2026-05-07 09:32:00,911][INFO]: Audio Loader - Analyzing sound pack Wii Menu Music
+[2026-05-07 09:32:00,911][INFO]: Audio Loader - Sound pack Wii Menu Music added
+[2026-05-07 09:32:00,911][INFO]: Audio Loader - Analyzing sound pack Greenpath Ambiance
+[2026-05-07 09:32:00,911][INFO]: Audio Loader - Sound pack Greenpath Ambiance added
+[2026-05-07 09:32:00,911][INFO]: Audio Loader - Analyzing sound pack Ambient Travel
+[2026-05-07 09:32:00,911][INFO]: Audio Loader - Sound pack Ambient Travel added
+[2026-05-07 09:32:00,911][INFO]: Audio Loader - Analyzing sound pack azure tides
+[2026-05-07 09:32:00,911][INFO]: Audio Loader - Sound pack azure tides added
+[2026-05-07 09:32:00,911][INFO]: Audio Loader - Analyzing sound pack Rocher-Safe Distance
+[2026-05-07 09:32:00,911][INFO]: Audio Loader - Sound pack Rocher-Safe Distance added
+[2026-05-07 09:32:00,912][INFO]: Audio Loader - Analyzing sound pack Gleaming Void
+[2026-05-07 09:32:00,912][INFO]: Audio Loader - Sound pack Gleaming Void added
+[2026-05-07 09:32:00,912][INFO]: Audio Loader - Analyzing sound pack BENZ(O)
+[2026-05-07 09:32:00,912][INFO]: Audio Loader - Sound pack BENZ(O) added
+[2026-05-07 09:32:00,912][INFO]: Audio Loader - Analyzing sound pack Dreamy Ambience
+[2026-05-07 09:32:00,912][INFO]: Audio Loader - Sound pack Dreamy Ambience added
+[2026-05-07 09:32:00,912][INFO]: Audio Loader - Analyzing sound pack Underwaterlivin 2.0
+[2026-05-07 09:32:00,912][INFO]: Audio Loader - Sound pack Underwaterlivin 2.0 added
+[2026-05-07 09:32:00,913][INFO]: Audio Loader - Analyzing sound pack Sealab 2012 - chillin
+[2026-05-07 09:32:00,913][INFO]: Audio Loader - Sound pack Sealab 2012 - chillin added
+[2026-05-07 09:32:00,913][INFO]: Audio Loader - Analyzing sound pack Green Room
+[2026-05-07 09:32:00,913][INFO]: Audio Loader - Sound pack Green Room added
+[2026-05-07 09:32:00,913][INFO]: Audio Loader - Analyzing sound pack PS4
+[2026-05-07 09:32:00,913][INFO]: Audio Loader - Sound pack PS4 added
+[2026-05-07 09:32:00,913][INFO]: Audio Loader - Analyzing sound pack PlayStation 4 Home Menu
+[2026-05-07 09:32:00,913][INFO]: Audio Loader - Sound pack PlayStation 4 Home Menu added
+[2026-05-07 09:32:00,913][INFO]: Audio Loader - Analyzing sound pack PlayStation 5 Home Menu
+[2026-05-07 09:32:00,913][INFO]: Audio Loader - Sound pack PlayStation 5 Home Menu added
+[2026-05-07 09:32:00,913][INFO]: Audio Loader - Analyzing sound pack Cyberpunk 2077 UI SFX PACK
+[2026-05-07 09:32:00,914][INFO]: Audio Loader - Sound pack Cyberpunk 2077 UI SFX PACK added
+[2026-05-07 09:32:00,914][INFO]: Audio Loader - Analyzing sound pack Edgerunners Remix
+[2026-05-07 09:32:00,914][INFO]: Audio Loader - Sound pack Edgerunners Remix added
+[2026-05-07 09:32:00,914][INFO]: Audio Loader - Analyzing sound pack Clubbed To Death
+[2026-05-07 09:32:00,914][INFO]: Audio Loader - Sound pack Clubbed To Death added
+[2026-05-07 09:32:00,914][INFO]: Audio Loader - Analyzing sound pack Switch 2 Sounds
+[2026-05-07 09:32:00,914][INFO]: Audio Loader - Sound pack Switch 2 Sounds added
+[2026-05-07 09:32:00,914][INFO]: Audio Loader - Analyzing sound pack No Man's Sky Menu Sounds
+[2026-05-07 09:32:00,914][INFO]: Audio Loader - Sound pack No Man's Sky Menu Sounds added
+[2026-05-07 09:32:00,914][INFO]: Audio Loader - Analyzing sound pack Dragula Matrix Remix
+[2026-05-07 09:32:00,915][INFO]: Audio Loader - Sound pack Dragula Matrix Remix added
+[2026-05-07 09:32:00,915][INFO]: Audio Loader - Analyzing sound pack Halloween Epic
+[2026-05-07 09:32:00,915][INFO]: Audio Loader - Sound pack Halloween Epic added
+[2026-05-07 09:32:00,915][INFO]: Audio Loader - Analyzing sound pack Lofi Skyrim
+[2026-05-07 09:32:00,915][INFO]: Audio Loader - Sound pack Lofi Skyrim added
+[2026-05-07 09:32:00,915][INFO]: Audio Loader - Analyzing sound pack Final Fantasy XIII Menu Sounds
+[2026-05-07 09:32:00,915][INFO]: Audio Loader - Sound pack Final Fantasy XIII Menu Sounds added
+[2026-05-07 09:32:00,915][INFO]: Audio Loader - Analyzing sound pack Steampunk
+[2026-05-07 09:32:00,915][INFO]: Audio Loader - Sound pack Steampunk added
+[2026-05-07 09:32:00,915][INFO]: Audio Loader - Analyzing sound pack Terminator
+[2026-05-07 09:32:00,915][INFO]: Audio Loader - Sound pack Terminator added
+[2026-05-07 09:32:00,916][INFO]: Audio Loader - Analyzing sound pack Major Crimes
+[2026-05-07 09:32:00,916][INFO]: Audio Loader - Sound pack Major crimes added
+[2026-05-07 09:32:00,916][INFO]: Audio Loader - Analyzing sound pack Specter
+[2026-05-07 09:32:00,916][INFO]: Audio Loader - Sound pack Specter added
+[2026-05-07 09:32:00,916][INFO]: Audio Loader - Analyzing sound pack Vertex
+[2026-05-07 09:32:00,916][INFO]: Audio Loader - Sound pack Vertex added
+[2026-05-07 09:32:00,916][INFO]: Audio Loader - Analyzing sound pack Distant Echoes
+[2026-05-07 09:32:00,916][INFO]: Audio Loader - Sound pack Distant Echoes added
+[2026-05-07 09:32:00,916][INFO]: Audio Loader - Analyzing sound pack Cyberverse
+[2026-05-07 09:32:00,916][INFO]: Audio Loader - Sound pack Cyberverse added
+[2026-05-07 09:32:00,916][INFO]: Audio Loader - Analyzing sound pack Holding on to Nothing
+[2026-05-07 09:32:00,916][INFO]: Audio Loader - Sound pack Holding on to Nothing added
+[2026-05-07 09:32:00,917][INFO]: Audio Loader - Analyzing sound pack Limits
+[2026-05-07 09:32:00,917][INFO]: Audio Loader - Sound pack Limits added
+[2026-05-07 09:32:00,917][INFO]: Audio Loader - Analyzing sound pack Rather See Your Star Explode
+[2026-05-07 09:32:00,917][INFO]: Audio Loader - Sound pack Rather See Your Star Explode added
+[2026-05-07 09:32:00,917][INFO]: Audio Loader - Analyzing sound pack Creeping Shadows
+[2026-05-07 09:32:00,917][INFO]: Audio Loader - Sound pack Creeping Shadows added
+[2026-05-07 09:32:00,917][INFO]: Audio Loader - Analyzing sound pack Storm Center
+[2026-05-07 09:32:00,917][INFO]: Audio Loader - Sound pack Storm Center added
+[2026-05-07 09:32:00,917][INFO]: Audio Loader - Analyzing sound pack Tightrope
+[2026-05-07 09:32:00,917][INFO]: Audio Loader - Sound pack Tightrope added
+[2026-05-07 09:32:00,917][INFO]: Audio Loader - Analyzing sound pack Unravel
+[2026-05-07 09:32:00,918][INFO]: Audio Loader - Sound pack Unravel added
+[2026-05-07 09:32:00,918][INFO]: Audio Loader - Analyzing sound pack Venom
+[2026-05-07 09:32:00,918][INFO]: Audio Loader - Sound pack Venom added
+[2026-05-07 09:32:00,918][INFO]: Audio Loader - Analyzing sound pack Eyex, Lungs, Pancreas.
+[2026-05-07 09:32:00,918][INFO]: Audio Loader - Sound pack Eyes, Lungs, Pancreas. added
+[2026-05-07 09:32:00,918][INFO]: Audio Loader - Analyzing sound pack Monster
+[2026-05-07 09:32:00,918][INFO]: Audio Loader - Sound pack Monster added
+[2026-05-07 09:32:00,919][INFO]: Audio Loader - Analyzing sound pack Parasite Eve
+[2026-05-07 09:32:00,919][INFO]: Audio Loader - Sound pack Parasite Eve added
+[2026-05-07 09:32:00,919][INFO]: Audio Loader - Analyzing sound pack Dark
+[2026-05-07 09:32:00,919][INFO]: Audio Loader - Sound pack Dark added
+[2026-05-07 09:32:00,919][INFO]: Audio Loader - Analyzing sound pack Prey
+[2026-05-07 09:32:00,919][INFO]: Audio Loader - Sound pack Prey added
+[2026-05-07 09:32:00,919][INFO]: Audio Loader - Analyzing sound pack Dead Space UI souds
+[2026-05-07 09:32:00,919][INFO]: Audio Loader - Sound pack Dead Space UI souds added
+[2026-05-07 09:32:00,919][INFO]: Audio Loader - Analyzing sound pack Gran Turismo 5 Sounds
+[2026-05-07 09:32:00,919][INFO]: Audio Loader - Sound pack Gran Turismo 5 Sounds added
+[2026-05-07 09:32:00,919][INFO]: Audio Loader - Analyzing sound pack Sonic Unleashed SFX Pack
+[2026-05-07 09:32:00,920][INFO]: Audio Loader - Sound pack Sonic Unleashed SFX Pack added
+[2026-05-07 09:32:00,920][INFO]: Audio Loader - Analyzing sound pack God Is A Weapon
+[2026-05-07 09:32:00,920][INFO]: Audio Loader - Sound pack God Is A Weapon added
+[2026-05-07 09:32:00,920][INFO]: Audio Loader - Analyzing sound pack I'm Made Of Wax Larry
+[2026-05-07 09:32:00,920][INFO]: Audio Loader - Sound pack I'm Made Of Wax Larry added
+[2026-05-07 09:32:00,920][INFO]: Audio Loader - Analyzing sound pack Falling Sky
+[2026-05-07 09:32:00,920][INFO]: Audio Loader - Sound pack Falling Sky. added
+[2026-05-07 09:32:00,920][INFO]: Audio Loader - Analyzing sound pack Shadows
+[2026-05-07 09:32:00,920][INFO]: Audio Loader - Sound pack Shadows added
+[2026-05-07 09:32:00,920][INFO]: Audio Loader - Analyzing sound pack Over and Over
+[2026-05-07 09:32:00,921][INFO]: Audio Loader - Sound pack Over and Over added
+[2026-05-07 09:32:00,921][INFO]: Audio Loader - Analyzing sound pack Take Me Back to Eden
+[2026-05-07 09:32:00,921][INFO]: Audio Loader - Sound pack Take Me Back to Eden added
+[2026-05-07 09:32:00,921][INFO]: Audio Loader - Analyzing sound pack Falling Away From Heaven
+[2026-05-07 09:32:00,921][INFO]: Audio Loader - Sound pack Falling Away From Heaven. added
+[2026-05-07 09:32:00,921][INFO]: Audio Loader - Analyzing sound pack Let It Snow TRAP REMIX
+[2026-05-07 09:32:00,921][INFO]: Audio Loader - Sound pack Let it Snow TRAP REMIX added
+[2026-05-07 09:32:00,921][INFO]: Audio Loader - Analyzing sound pack Colors Fade Away
+[2026-05-07 09:32:00,921][INFO]: Audio Loader - Sound pack Colors Fade Away. added
+[2026-05-07 09:32:00,921][INFO]: Audio Loader - Analyzing sound pack Anyone I've Ever Hurt
+[2026-05-07 09:32:00,921][INFO]: Audio Loader - Sound pack Anyone I've Ever Hurt added
+[2026-05-07 09:32:00,921][INFO]: Audio Loader - Analyzing sound pack Breathing My Last
+[2026-05-07 09:32:00,922][INFO]: Audio Loader - Sound pack Breathing My Last added
+[2026-05-07 09:32:00,922][INFO]: Audio Loader - Analyzing sound pack Ashes Of You 
+[2026-05-07 09:32:00,922][INFO]: Audio Loader - Sound pack Ashes Of You added
+[2026-05-07 09:32:00,922][INFO]: Audio Loader - Analyzing sound pack Welcome To My Mind
+[2026-05-07 09:32:00,922][INFO]: Audio Loader - Sound pack Welcome To My Mind added
+[2026-05-07 09:32:00,922][INFO]: Audio Loader - Analyzing sound pack The Last Sigh Of Earth
+[2026-05-07 09:32:00,922][INFO]: Audio Loader - Sound pack The Last Sigh Of Earth added
+[2026-05-07 09:32:00,922][INFO]: Audio Loader - Analyzing sound pack Beneath My Frozen Skin
+[2026-05-07 09:32:00,922][INFO]: Audio Loader - Sound pack Beneath My Frozen Skin added
+[2026-05-07 09:32:00,922][INFO]: Audio Loader - Analyzing sound pack Gimme A Reason
+[2026-05-07 09:32:00,922][INFO]: Audio Loader - Sound pack Gimme A Reason added
+[2026-05-07 09:32:00,922][INFO]: Audio Loader - Analyzing sound pack The Devil Went Down To Georgia
+[2026-05-07 09:32:00,922][INFO]: Audio Loader - Sound pack The Devil Went Down To Georgia added
+[2026-05-07 09:32:00,922][INFO]: Audio Loader - Analyzing sound pack Release The Panic
+[2026-05-07 09:32:00,923][INFO]: Audio Loader - Sound pack Release The Panic added
+[2026-05-07 09:32:00,923][INFO]: Audio Loader - Analyzing sound pack PSVita Menu
+[2026-05-07 09:32:00,923][INFO]: Audio Loader - Sound pack PSVita Menu added
+[2026-05-07 09:32:00,923][INFO]: Audio Loader - Analyzing sound pack PsVita SFX
+[2026-05-07 09:32:00,923][INFO]: Audio Loader - Sound pack PsVita SFX added
+[2026-05-07 09:32:00,923][INFO]: Audio Loader - Analyzing sound pack PSP Sounds
+[2026-05-07 09:32:00,923][INFO]: Audio Loader - Sound pack PSP Sounds added
+[2026-05-07 09:32:00,923][INFO]: Audio Loader - Analyzing sound pack Done With Everything
+[2026-05-07 09:32:00,923][INFO]: Audio Loader - Sound pack Done With Everything added
+[2026-05-07 09:32:00,923][INFO]: Audio Loader - Analyzing sound pack GTA 6
+[2026-05-07 09:32:00,923][INFO]: Audio Loader - Sound pack GTA 6 added
+[2026-05-07 09:32:00,923][INFO]: Audio Loader - Analyzing sound pack IDGAF
+[2026-05-07 09:32:00,923][INFO]: Audio Loader - Sound pack IDGAF added
+[2026-05-07 09:32:00,923][INFO]: Audio Loader - Analyzing sound pack PS5_Sounds
+[2026-05-07 09:32:00,923][INFO]: Audio Loader - Sound pack PS5_Sounds added
+[2026-05-07 09:32:00,923][INFO]: Audio Loader - Analyzing sound pack Doomed
+[2026-05-07 09:32:00,924][INFO]: Audio Loader - Sound pack Doomed added
+[2026-05-07 09:32:00,924][INFO]: Audio Loader - Analyzing sound pack Circle With Me
+[2026-05-07 09:32:00,924][INFO]: Audio Loader - Sound pack Circle With Me added
+[2026-05-07 09:32:00,924][INFO]: Audio Loader - Analyzing sound pack Forever
+[2026-05-07 09:32:00,924][INFO]: Audio Loader - Sound pack Forever added
+[2026-05-07 09:32:09,130][INFO]: Audio Loader - Setting config file at /home/murderfrommars/homebrew/sounds/config.json
+[2026-05-07 09:32:09,131][INFO]: Audio Loader - Found config file
+[2026-05-07 09:32:10,908][INFO]: Audio Loader - Setting config file at /home/murderfrommars/homebrew/sounds/config.json
+[2026-05-07 09:32:10,909][INFO]: Audio Loader - Found config file
+[2026-05-07 09:32:11,309][INFO]: Audio Loader - Setting config file at /home/murderfrommars/homebrew/sounds/config.json
+[2026-05-07 09:32:11,309][INFO]: Audio Loader - Found config file
+[2026-05-07 09:32:11,360][INFO]: Audio Loader - Setting config file at /home/murderfrommars/homebrew/sounds/config.json
+[2026-05-07 09:32:11,360][INFO]: Audio Loader - Found config file
+[2026-05-07 09:32:11,410][INFO]: Audio Loader - Setting config file at /home/murderfrommars/homebrew/sounds/config.json
+[2026-05-07 09:32:11,410][INFO]: Audio Loader - Found config file
+[2026-05-07 09:32:11,463][INFO]: Audio Loader - Setting config file at /home/murderfrommars/homebrew/sounds/config.json
+[2026-05-07 09:32:11,463][INFO]: Audio Loader - Found config file
+[2026-05-07 09:32:11,509][INFO]: Audio Loader - Setting config file at /home/murderfrommars/homebrew/sounds/config.json
+[2026-05-07 09:32:11,509][INFO]: Audio Loader - Found config file
+[2026-05-07 09:32:11,559][INFO]: Audio Loader - Setting config file at /home/murderfrommars/homebrew/sounds/config.json
+[2026-05-07 09:32:11,559][INFO]: Audio Loader - Found config file
+[2026-05-07 09:32:11,610][INFO]: Audio Loader - Setting config file at /home/murderfrommars/homebrew/sounds/config.json
+[2026-05-07 09:32:11,610][INFO]: Audio Loader - Found config file
+[2026-05-07 09:32:11,663][INFO]: Audio Loader - Setting config file at /home/murderfrommars/homebrew/sounds/config.json
+[2026-05-07 09:32:11,663][INFO]: Audio Loader - Found config file
+[2026-05-07 09:32:11,710][INFO]: Audio Loader - Setting config file at /home/murderfrommars/homebrew/sounds/config.json
+[2026-05-07 09:32:11,710][INFO]: Audio Loader - Found config file
+[2026-05-07 09:32:11,763][INFO]: Audio Loader - Setting config file at /home/murderfrommars/homebrew/sounds/config.json
+[2026-05-07 09:32:11,763][INFO]: Audio Loader - Found config file
+[2026-05-07 09:32:11,810][INFO]: Audio Loader - Setting config file at /home/murderfrommars/homebrew/sounds/config.json
+[2026-05-07 09:32:11,810][INFO]: Audio Loader - Found config file
+[2026-05-07 09:32:11,860][INFO]: Audio Loader - Setting config file at /home/murderfrommars/homebrew/sounds/config.json
+[2026-05-07 09:32:11,860][INFO]: Audio Loader - Found config file
+[2026-05-07 09:32:11,910][INFO]: Audio Loader - Setting config file at /home/murderfrommars/homebrew/sounds/config.json
+[2026-05-07 09:32:11,910][INFO]: Audio Loader - Found config file
+[2026-05-07 09:32:11,960][INFO]: Audio Loader - Setting config file at /home/murderfrommars/homebrew/sounds/config.json
+[2026-05-07 09:32:11,960][INFO]: Audio Loader - Found config file
+[2026-05-07 09:32:12,011][INFO]: Audio Loader - Setting config file at /home/murderfrommars/homebrew/sounds/config.json
+[2026-05-07 09:32:12,011][INFO]: Audio Loader - Found config file
+[2026-05-07 09:32:12,060][INFO]: Audio Loader - Setting config file at /home/murderfrommars/homebrew/sounds/config.json
+[2026-05-07 09:32:12,060][INFO]: Audio Loader - Found config file
+[2026-05-07 09:32:12,111][INFO]: Audio Loader - Setting config file at /home/murderfrommars/homebrew/sounds/config.json
+[2026-05-07 09:32:12,111][INFO]: Audio Loader - Found config file
+[2026-05-07 09:32:12,494][INFO]: Audio Loader - Setting config file at /home/murderfrommars/homebrew/sounds/config.json
+[2026-05-07 09:32:12,494][INFO]: Audio Loader - Found config file
+[2026-05-07 09:32:12,714][INFO]: Audio Loader - Setting config file at /home/murderfrommars/homebrew/sounds/config.json
+[2026-05-07 09:32:12,714][INFO]: Audio Loader - Found config file
+[2026-05-07 09:32:13,115][INFO]: Audio Loader - Setting config file at /home/murderfrommars/homebrew/sounds/config.json
+[2026-05-07 09:32:13,115][INFO]: Audio Loader - Found config file
+[2026-05-07 09:32:13,169][INFO]: Audio Loader - Setting config file at /home/murderfrommars/homebrew/sounds/config.json
+[2026-05-07 09:32:13,169][INFO]: Audio Loader - Found config file
+[2026-05-07 09:32:13,216][INFO]: Audio Loader - Setting config file at /home/murderfrommars/homebrew/sounds/config.json
+[2026-05-07 09:32:13,216][INFO]: Audio Loader - Found config file
+[2026-05-07 09:32:13,266][INFO]: Audio Loader - Setting config file at /home/murderfrommars/homebrew/sounds/config.json
+[2026-05-07 09:32:13,266][INFO]: Audio Loader - Found config file
+[2026-05-07 09:32:13,316][INFO]: Audio Loader - Setting config file at /home/murderfrommars/homebrew/sounds/config.json
+[2026-05-07 09:32:13,316][INFO]: Audio Loader - Found config file
+[2026-05-07 09:32:13,367][INFO]: Audio Loader - Setting config file at /home/murderfrommars/homebrew/sounds/config.json
+[2026-05-07 09:32:13,367][INFO]: Audio Loader - Found config file
+[2026-05-07 09:32:13,416][INFO]: Audio Loader - Setting config file at /home/murderfrommars/homebrew/sounds/config.json
+[2026-05-07 09:32:13,416][INFO]: Audio Loader - Found config file
+[2026-05-07 09:32:13,468][INFO]: Audio Loader - Setting config file at /home/murderfrommars/homebrew/sounds/config.json
+[2026-05-07 09:32:13,469][INFO]: Audio Loader - Found config file
+[2026-05-07 09:32:13,516][INFO]: Audio Loader - Setting config file at /home/murderfrommars/homebrew/sounds/config.json
+[2026-05-07 09:32:13,516][INFO]: Audio Loader - Found config file
+[2026-05-07 09:32:13,566][INFO]: Audio Loader - Setting config file at /home/murderfrommars/homebrew/sounds/config.json
+[2026-05-07 09:32:13,566][INFO]: Audio Loader - Found config file
+[2026-05-07 09:32:13,615][INFO]: Audio Loader - Setting config file at /home/murderfrommars/homebrew/sounds/config.json
+[2026-05-07 09:32:13,616][INFO]: Audio Loader - Found config file
+[2026-05-07 09:32:13,666][INFO]: Audio Loader - Setting config file at /home/murderfrommars/homebrew/sounds/config.json
+[2026-05-07 09:32:13,666][INFO]: Audio Loader - Found config file
+[2026-05-07 09:32:13,716][INFO]: Audio Loader - Setting config file at /home/murderfrommars/homebrew/sounds/config.json
+[2026-05-07 09:32:13,716][INFO]: Audio Loader - Found config file
+[2026-05-07 09:32:13,767][INFO]: Audio Loader - Setting config file at /home/murderfrommars/homebrew/sounds/config.json
+[2026-05-07 09:32:13,768][INFO]: Audio Loader - Found config file
+[2026-05-07 09:32:13,815][INFO]: Audio Loader - Setting config file at /home/murderfrommars/homebrew/sounds/config.json
+[2026-05-07 09:32:13,816][INFO]: Audio Loader - Found config file
+[2026-05-07 09:32:13,866][INFO]: Audio Loader - Setting config file at /home/murderfrommars/homebrew/sounds/config.json
+[2026-05-07 09:32:13,866][INFO]: Audio Loader - Found config file
+[2026-05-07 09:32:13,919][INFO]: Audio Loader - Setting config file at /home/murderfrommars/homebrew/sounds/config.json
+[2026-05-07 09:32:13,919][INFO]: Audio Loader - Found config file
+[2026-05-07 09:32:13,968][INFO]: Audio Loader - Setting config file at /home/murderfrommars/homebrew/sounds/config.json
+[2026-05-07 09:32:13,968][INFO]: Audio Loader - Found config file
+[2026-05-07 09:32:14,018][INFO]: Audio Loader - Setting config file at /home/murderfrommars/homebrew/sounds/config.json
+[2026-05-07 09:32:14,018][INFO]: Audio Loader - Found config file
+[2026-05-07 09:32:14,067][INFO]: Audio Loader - Setting config file at /home/murderfrommars/homebrew/sounds/config.json
+[2026-05-07 09:32:14,068][INFO]: Audio Loader - Found config file
+[2026-05-07 09:37:47,097][INFO]: Audio Loader - Fetching config file at /home/murderfrommars/homebrew/sounds/config.json
+[2026-05-07 09:37:47,097][INFO]: Audio Loader - Found config file
+[2026-05-07 10:22:23,449][INFO]: Calling Loader unload function for Audio Loader.
+[2026-05-07 10:22:23,449][INFO]: Attempting to unload with plugin Audio Loader's "_unload" function.
+
+[2026-05-07 10:22:23,449][INFO]: Could not find "_unload" in Audio Loader's main.py
+

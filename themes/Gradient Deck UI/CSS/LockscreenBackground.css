@@ -1,0 +1,5 @@
+.lockscreen_Container_3rFFU {
+    background-image: var(--GradientDeckUI-Filter), var(--GradientDeckUI-Lockscreen-Background);
+    background-repeat: no-repeat;
+    background-size: cover;
+}

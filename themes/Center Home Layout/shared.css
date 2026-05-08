@@ -1,0 +1,126 @@
+/*Focused Game Center*/
+._2_cRkGdbegoIbiRsy_-I7 {
+	padding-right: calc(100% - 94.4%);
+}
+._3MdH5Czolhh5rC_nofUlcQ {
+    width: calc(100% + 6%) !important;
+}
+/*Bottom Buttons*/
+._1CJeU7emnRNSJ8Xk3Leavm {
+    margin-left: 16px;
+}
+
+/*Game Highlight*/
+._1HIFNGSxh4-jOhPiDynR4C._2eJEJmUJveWN1xIBo6qxQ_ ._1H3KfkJV5jxe2CR41DtUi0 {
+    margin-top: -12px;
+    transform: translateY(-200%) translateX(76px) scaleX(42) scaleY(6.5);
+}
+.gpfocuswithin ~ ._1H3KfkJV5jxe2CR41DtUi0, :hover ~ ._1H3KfkJV5jxe2CR41DtUi0 {
+    opacity: var(--shtgh);
+}
+
+/*Hide or Keep Tabs*/
+._2_cRkGdbegoIbiRsy_-I7 {
+    padding-top: var(--shtt, 54px);
+}
+
+/*Disables Recent Title*/
+._1KKWf5v5FhqL_NrtrGZPzG.k7EmlqotUre2gzQKi2Jll {
+    opacity: var(--shtrecent, 0.7);
+}
+._1KKWf5v5FhqL_NrtrGZPzG._1_JU4vTNQvAB3bKnUdS5Wr {
+    opacity: var(--shtrecent, 0.7);
+}
+
+/*Lowers banner from footer*/
+.cE1SaW6jrVUDxcqRtyMo1 ._1X4dtbZ_AMX_DXT-SGiK01 {
+    padding-top: 95px;
+}
+/*Raised Game Scroll */
+._282X0J4BtrSF1IXctmOe-X {
+    top:  var(--shttr);
+}
+
+
+
+
+
+
+/*Game Title Size*/
+.ZkD6We6MqGbOsa9K3yiY3 {
+    zoom: var(--shtts);
+}
+/*PlayTime font size*/
+._12eKcQAZM2bwKDDQhiBCPr._1BtXgm_u14cFdsGMjTpY59 {
+    font-size: 11px;
+}
+/*Lowers Game Title*/
+.ZkD6We6MqGbOsa9K3yiY3 {
+    padding-top: var(--shtgr);
+}
+/*PlayTime Pad*/
+._3gwMkKp82bb5aZj4EeQnpi._3DR9f2B3JQKviESgdrHp1u {
+    padding-top: 2px;
+}
+
+/*Background Padding*/
+.QNkOtW3xS-yj6LviWHvnd {
+    bottom: calc( var(--shtbp) + var(--shtbgh));
+}
+._30D-80Lg-Luy-KxOumBlaY {
+    bottom: calc( var(--shtbp) + var(--shtbgh));
+}
+
+
+
+.QNkOtW3xS-yj6LviWHvnd, ._30D-80Lg-Luy-KxOumBlaY {
+	-webkit-mask-image: var(--wbi, radial-gradient(75% 83% at 50% 18%, black 0%, rgba(0, 0, 0, 0.6) 76%, rgba(0, 0, 0, 0) 100%));
+}
+/*Obsidian Fix*/
+.cE1SaW6jrVUDxcqRtyMo1 .WDa0_WKNSWIa38S26gl_T {
+    background: transparent !important;
+}
+
+._30D-80Lg-Luy-KxOumBlaY ._1SRoxsfD-XkekIXfr0ofs3 {
+	animation: var(--shtbg-ani);
+}
+
+/*TV Screen Section*/
+@media (min-width: 900px) {._3PhGYbMWIcIaZCfllWN19N {
+	zoom: 117%;
+}}
+@media (min-width: 900px) {.cE1SaW6jrVUDxcqRtyMo1 {
+    margin-top: 7vh;
+}}
+@media (min-width: 900px) {.L_ehQkR9HaVr2cdS1P1lc {
+	top: 1vh;
+}}
+
+/*Game Title Size*/
+@media (min-width: 900px) {.ZkD6We6MqGbOsa9K3yiY3 {
+    zoom: var(--shtts-tv);
+}}
+/*Lowers Game Title*/
+@media (min-width: 900px) {.ZkD6We6MqGbOsa9K3yiY3 {
+    padding-top: var(--shtgr-tv);
+}}
+
+/*PlayTime Pad*/
+@media (min-width: 900px) {._3gwMkKp82bb5aZj4EeQnpi._3DR9f2B3JQKviESgdrHp1u {
+    padding-top: 2px;
+}}
+
+/*Raised Game Scroll */
+@media (min-width: 900px) {._282X0J4BtrSF1IXctmOe-X {
+    top: calc(var(--shttr) + var(--shttr-tv)); 
+}}
+
+/*Hide or Keep Tabs*/
+@media (min-width: 900px) {._2_cRkGdbegoIbiRsy_-I7 {
+    padding-top: calc(var(--shtt) + var(--shtt-tv));
+}}
+
+/*Background height*/
+@media (min-width: 900px) {.QNkOtW3xS-yj6LviWHvnd {
+    bottom: calc(var(--shtbp-tv) + var(--shtbgh-tv));
+}}

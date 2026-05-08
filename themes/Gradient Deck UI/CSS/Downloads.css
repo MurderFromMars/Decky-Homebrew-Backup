@@ -1,0 +1,221 @@
+/* Downloads Page */
+.downloads_ItemLists_1ugNi {
+    background: radial-gradient(155.42% 100% at 0% 0%, var(--GradientDeckUI-ColourMidtone_Low) 0 0%, var(--GradientDeckUI-ColourDark_High) 10%, #000000 100%);
+}
+/* Downloads Page Top Background */
+.downloadgraph_GraphAndStats_3KDkL {
+    background-color: var(--GradientDeckUI-ColourDark_Low);
+}
+/* Downloads Page Game Box Background Mouse Highlighted */
+.downloads_SectionItem_1VNuY:hover, .downloads_SectionItem_1VNuY.downloads_Dragging_3-SbB {
+    background: var(--GradientDeckUI-ColourMidtone_Mid);
+    opacity: 1;
+}
+/* Downloads Page Game Box Background Highlighted */
+.downloads_SectionItemWrapper_21P7c.gpfocus .downloads_SectionItem_1VNuY {
+    background: var(--GradientDeckUI-ColourLight_Mid);
+    animation-name: none;
+    z-index: 1;
+    animation-name: none;
+}
+/* Downloads Page Game Download Now Button Highlighted */
+.downloads_SectionItemWrapper_21P7c.gpfocus .downloads_SectionItem_1VNuY .downloads_Button_3oavR.DialogButton:enabled {
+    background-color: var(--GradientDeckUI-ColourLight_Mid);
+}
+/* Downloads Page Game Download Now Button Highlighted Arrow */
+.downloads_SectionItemWrapper_21P7c.gpfocus .downloads_SectionItem_1VNuY .downloads_Button_3oavR.DialogButton:enabled svg {
+    color: var(--GradientDeckUI-TextColour);
+}
+/* Downloads Page Game Download Now Button Active */
+.downloads_SectionItem_1VNuY:hover .downloads_Button_3oavR.DialogButton:enabled {
+    background: var(--GradientDeckUI-ColourLight_Low);
+}
+/* Downloads Page Game Download Now Button Mouse Highlighted */
+.downloads_SectionItem_1VNuY:hover .downloads_Button_3oavR.DialogButton:enabled:hover {
+    background: var(--GradientDeckUI-ColourLight_Mid);
+}
+/* Downloads Page Game Download Now Button Inactive */
+.downloads_SectionItem_1VNuY .downloads_Button_3oavR, .downloads_SectionItem_1VNuY .downloads_Button_3oavR:enabled, .downloads_SectionItem_1VNuY .downloads_Button_3oavR:active, .downloads_SectionItem_1VNuY .downloads_Button_3oavR:hover, .downloads_SectionItem_1VNuY .downloads_Button_3oavR:enabled:active:hover, .downloads_SectionItem_1VNuY .downloads_Button_3oavR.DialogButton:enabled {
+    background: var(--GradientDeckUI-ColourLight_Low);
+    color: var(--GradientDeckUI-TextColour);
+}
+/*Downloads Clear All Button*/
+.downloads_RemoveAllButton_1GdR5.downloads_RemoveAllButton_1GdR5.DialogButton:enabled {
+    background: var(--GradientDeckUI-ColourLight_Mid);
+    opacity: 1;
+}
+/*Downloads Clear All Button Highlighted*/
+.downloads_RemoveAllButton_1GdR5.downloads_RemoveAllButton_1GdR5:hover.DialogButton:enabled {
+    background: var(--GradientDeckUI-ColourLight_High);
+    color: var(--GradientDeckUI-TextColour);
+    box-shadow: none;
+}
+/* Downloads Currently Active Box Highlighted */
+.downloads_SectionItemWrapper_21P7c.gpfocus .downloads_SectionItem_1VNuY.downloads_Active_IbePL {
+    background-color: var(--GradientDeckUI-ColourLight_Mid);
+}
+/* Downloads Currently Active Box Active border */
+.BasicUI .downloads_Active_IbePL.gpfocuswithin .downloads_SectionList_OINnO {
+    animation-name: none;
+    border-color: var(--GradientDeckUI-ColourLight_Low);
+}
+/* Downloads Currently Active Box Inactive Border */
+.BasicUI .downloads_Active_IbePL .downloads_SectionList_OINnO {
+    margin-right: 0px;
+    border-width: 2px 2px;
+    border-color: var(--GradientDeckUI-ColourMidtone_Mid);
+}
+.downloads_Active_IbePL .downloads_SectionList_OINnO:hover {
+    border-color: var(--GradientDeckUI-ColourMidtone_Mid);
+}
+/* Downloads Currently Active Box Inactive */
+.downloads_SectionItem_1VNuY.downloads_Active_IbePL {
+    background-color: var(--GradientDeckUI-ColourMidtone_High);
+}
+/* Downloads Currently Active Box Play Button */
+.BasicUI .downloads_SectionItem_1VNuY.downloads_Active_IbePL .downloads_Button_3oavR.DialogButton:enabled {
+    background: var(--GradientDeckUI-ColourLight_Low);
+}
+/* Downloads Currently Active Box Highlighted Play Button */
+.downloads_SectionItemWrapper_21P7c.gpfocus .downloads_SectionItem_1VNuY.downloads_Active_IbePL .downloads_Button_3oavR.DialogButton:enabled {
+    background-color: var(--GradientDeckUI-ColourLight_Mid);
+}
+/* Downloads Currently Active Box Mouse Highlighted Play Button */
+.BasicUI .downloads_SectionItem_1VNuY.downloads_Active_IbePL .downloads_Button_3oavR.DialogButton:enabled:hover, .BasicUI .downloads_SectionItem_1VNuY.downloads_Active_IbePL .downloads_Button_3oavR.DialogButton:enabled:focus {
+    background: var(--GradientDeckUI-ColourLight_Mid);
+    color: var(--GradientDeckUI-TextColour);
+}
+/* Downloads Progress Line Active Mouse Highlighted */
+.downloads_SectionItem_1VNuY:hover .downloads_ProgressBar_1vMU1.downloads_NotActive_2Xedp div {
+    background-color: var(--GradientDeckUI-ColourLight_Mid);
+}
+/* Downloads Progress Line Inactive Mouse Highlighted */
+.downloads_SectionItem_1VNuY:hover .downloads_ProgressBar_1vMU1 {
+    background-color: var(--GradientDeckUI-ColourLight_Low);
+}
+/* Downloads Progress Line Active Selected */
+.GamepadMode .downloads_SectionItemWrapper_21P7c.gpfocus .downloads_SectionItemStatus_1Sygg .downloads_ProgressBar_1vMU1.downloads_NotActive_2Xedp div {
+    background-color: var(--GradientDeckUI-ColourLight_Mid);
+}
+/* Downloads Progress Line Inactive Selected */
+.GamepadMode .downloads_SectionItemWrapper_21P7c.gpfocus .downloads_SectionItemStatus_1Sygg .downloads_ProgressBar_1vMU1 {
+    background-color: var(--GradientDeckUI-ColourLight_Low);
+}
+/* Downloads Progress Line Active Highlighted */
+.downloads_SectionItemStatus_1Sygg .downloads_ProgressBar_1vMU1.downloads_NotActive_2Xedp div {
+    background-color: var(--GradientDeckUI-ColourLight_Mid);
+}
+/* Downloads Progress Line Inactive Highlighted */
+.downloads_SectionItemStatus_1Sygg .downloads_ProgressBar_1vMU1 {
+    background-color: var(--GradientDeckUI-ColourLight_Low);
+}
+/* Downloads Progress Line Current Download Inner */
+.BasicUI .appdetailsplaysection_DetailsProgressContainer_25YVD .appdetailsplaysection_DetailsProgressBar_1FnTq {
+    background-color: var(--GradientDeckUI-ColourLight_High);
+}
+/* Downloads Progress Line Current Download Outer */
+.appdetailsplaysection_DetailsProgressContainer_25YVD {
+    background-color: var(--GradientDeckUI-ColourLight_Low);
+}
+/* Downloads Division Line */
+.downloads_SectionTitle_qq2xI .downloads_Rule_1CTr1 {
+    background-color: var(--GradientDeckUI-ColourLight_High);
+}
+/* Downloads Mouse Hover Box */
+.tooltip_TextToolTip_29b2a {
+    background-color: var(--GradientDeckUI-ColourLight_Low);
+    color: var(--GradientDeckUI-TextColour);
+}
+/* Downloads Top Gradient */
+.downloadgraph_HeroAndLogo_3mZ2r.downloadgraph_Empty_pHDI1 {
+    background: linear-gradient(to right, #000000 0%, var(--GradientDeckUI-ColourDark_High) 100%);
+}
+/* Downloads Options Pause Button */
+.gamepadcontextmenu_contextMenuItem_1sdvo.gamepadcontextmenu_Focused_X813r.Pause {
+    background: var(--GradientDeckUI-ColourLight_Low);
+    color: var(--GradientDeckUI-TextColour);
+}
+/* Downloads Options Update Button */
+.gamepadcontextmenu_contextMenuItem_1sdvo.gamepadcontextmenu_Focused_X813r.Update {
+    background: var(--GradientDeckUI-ColourLight_Low);
+    color: var(--GradientDeckUI-TextColour);
+}
+/* Downloads Options Mouse Highlighted */
+.gamepadcontextmenu_contextMenuItem_1sdvo.gamepadcontextmenu_SubMenu_1_tPN.gamepadcontextmenu_active_2Pk-x {
+    background: var(--GradientDeckUI-ColourLight_High);
+    color: var(--GradientDeckUI-TextColour);
+}
+/* Downloads Patch Notes Text */
+.downloads_PatchNotes_3kXEp {
+    color: var(--GradientDeckUI-ColourLight_High);
+}
+/* Downloads Patch Notes Ratings Number */
+.discussionwidget_VoteCount_2dVe4, .discussionwidget_DiscussionCount_1GFRK {
+    color: var(--GradientDeckUI-ColourLight_High);
+}
+/* Downloads Patch Notes Ratings Icon */
+.discussionwidget_VoteUpStaticIcon_1g-En {
+    fill: var(--GradientDeckUI-ColourLight_High);
+}
+/* Downloads Patch Notes Discussion Icon */
+.discussionwidget_DiscussionCount_1GFRK>svg {
+    fill: var(--GradientDeckUI-ColourLight_High);
+}
+/* Downloads Patch Notes Ratings/Discussion Background */
+.discussionwidget_VoteContainer_1uhQY, .discussionwidget_ShareContainer_cLK_F, .discussionwidget_DiscussContainer_3tXYJ {
+    background-color: var(--GradientDeckUI-ColourMidtone_High);
+}
+/* Downloads Patch Notes List Header Text */
+.apppartnereventspage_EventTypeAndTimeRow_11C0z .apppartnereventspage_TimeandPostedBy_ElEkK .apppartnereventspage_EventType_30JUM {
+    color: var(--GradientDeckUI-ColourLight_High);
+}
+/* Downloads Currently Downloading Percentage Text */
+.downloads_SectionItemStatus_1Sygg .downloads_Downloading_33BlY .downloads_State_2ns4w {
+    color: var(--GradientDeckUI-TextColour);
+}
+/* Downloads Game Transfer Over LAN Banner */
+.downloads_LocalNetworkTransferBar_E77_o {
+    background: var(--GradientDeckUI-ColourLight_High);
+}
+/* Downloads Game Transfer Over LAN Banner */
+.downloads_TopBar_SEmVp {
+    background: var(--GradientDeckUI-ColourLight_High);
+}
+/* Downloads Game Transfer Over LAN Banner Stop Transfer Button Highlighted */
+button.gamepaddialog_Button_1kn70.DialogButton.gpfocus.BarButton, button.gamepaddialog_Button_1kn70.DialogButton:active.BarButton, button.gamepaddialog_Button_1kn70.DialogButton:enabled.gpfocus.BarButton, button.gamepaddialog_Button_1kn70.DialogButton:enabled:active.BarButton, button.gamepaddialog_Button_1kn70.DialogButton:active.gpfocus.BarButton, button.gamepaddialog_Button_1kn70.DialogButton:active:active.BarButton, button.gamepaddialog_Button_1kn70.DialogButton:enabled:active:hover.gpfocus.BarButton, button.gamepaddialog_Button_1kn70.DialogButton:enabled:active:hover:active.BarButton {
+    background: var(--GradientDeckUI-ColourLight_High);
+    color: var(--GradientDeckUI-TextColour);
+}
+/* Homepage Game Install Bar Interior */
+
+.appportrait_UninstalledBar_kX-tI .appportrait_UninstalledProgressBar_mA39H {
+    background-color: var(--GradientDeckUI-ColourLight_High);
+}
+/* Homepage Game Install Bar Outer */
+.appportrait_UninstalledBar_kX-tI {
+    background: var(--GradientDeckUI-ColourLight_Low);
+}
+/* Update 10/04/2025 */
+
+/* Downloads Page Download Border Box */
+.BasicUI ._373v1eWNyaPKhgnea9FZSt ._3Mbhnlk1Go2j8yCdjthzc7 {
+    box-sizing: border-box;
+    background-color: var(--GradientDeckUI-ColourMidtone_High);
+}
+/* Downloads Page Download Border Box Flash Animation */
+._21P7c4MWmsU2QSZeL-uyZo.gpfocus:not(._74yh4KBx-CqtDEw0dDxpH) ._1VNuYHM6BPBOJspC6zPf5r.IbePLaw-vSvhG1GTenYFg {
+    animation-name: none;
+    z-index: 1;
+    animation-name: none;
+    background-color: var(--GradientDeckUI-ColourLight_Mid);
+}
+/* Downloads Page Download Border Box Mouse Click Border */
+._2sCvZTD6ZTZz3p9_ekH_gI:hover ._3B3J2qtE6ozU_VXMMN2L51 {
+    border-color: var(--GradientDeckUI-ColourLight_Mid);
+}
+/* Downloads Page Que Download Selected by Controller/Keyboard */
+._21P7c4MWmsU2QSZeL-uyZo.gpfocus ._1VNuYHM6BPBOJspC6zPf5r:not(.IbePLaw-vSvhG1GTenYFg) {
+    animation-name: none;
+    z-index: 1;
+    animation-name: none;
+}

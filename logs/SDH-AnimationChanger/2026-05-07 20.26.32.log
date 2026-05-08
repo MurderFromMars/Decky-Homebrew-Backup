@@ -1,0 +1,9 @@
+[2026-05-07 20:26:33,013][INFO]: Migrating
+[2026-05-07 20:26:33,013][INFO]: Initializing...
+[2026-05-07 20:26:38,446][INFO]: Initialized
+[2026-05-08 00:16:18,615][INFO]: Calling Loader unload function for Animation Changer.
+[2026-05-08 00:16:18,615][INFO]: Attempting to unload with plugin Animation Changer's "_unload" function.
+
+[2026-05-08 00:16:18,615][INFO]: Unloaded
+[2026-05-08 00:16:18,615][INFO]: Unloaded Animation Changer
+

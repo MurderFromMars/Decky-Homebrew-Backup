@@ -1,0 +1,547 @@
+{
+  "name": "handheld-controller-glyphs",
+  "display_name": "Handheld Controller Glyphs",
+  "author": "victor-borges",
+  "version": "v1.9",
+  "manifest_version": 9,
+  "inject": {
+    "themes/shared/hhd.css": [
+      "QuickAccess"
+    ]
+  },
+  "tabs": {
+    "all": [
+      "bigpicture",
+      "QuickAccess",
+      "MainMenu"
+    ]
+  },
+  "patches": {
+    "Handheld": {
+      "type": "dropdown",
+      "values": {
+        "Anbernic Win600": {
+          "themes/anbernic/anbernic-win600.css": [
+            "all"
+          ],
+          "themes/shared/dpad.css": [
+            "all"
+          ],
+          "themes/shared/sticks.css": [
+            "all"
+          ],
+          "themes/shared/face-buttons.css": [
+            "all"
+          ],
+          "themes/shared/ps-shoulder-buttons.css": [
+            "all"
+          ],
+          "themes/shared/hide-trackpads.css": [
+            "all"
+          ],
+          "themes/shared/hide-all-back-buttons.css": [
+            "all"
+          ],
+          "themes/shared/hide-gyro.css": [
+            "all"
+          ]
+        },
+        "AOKZOE A1": {
+          "themes/aokzoe/aokzoe-a1.css": [
+            "all"
+          ],
+          "themes/shared/dpad.css": [
+            "all"
+          ],
+          "themes/shared/sticks.css": [
+            "all"
+          ],
+          "themes/shared/face-buttons.css": [
+            "all"
+          ],
+          "themes/shared/shoulder-buttons.css": [
+            "all"
+          ],
+          "themes/shared/hide-trackpads.css": [
+            "all"
+          ],
+          "themes/shared/hide-all-back-buttons.css": [
+            "all"
+          ]
+        },
+        "ASUS ROG Ally": {
+          "themes/asus/asus-rog-ally.css": [
+            "all"
+          ],
+          "themes/shared/dpad.css": [
+            "all"
+          ],
+          "themes/shared/sticks.css": [
+            "all"
+          ],
+          "themes/shared/shoulder-buttons.css": [
+            "all"
+          ],
+          "themes/shared/hide-trackpads.css": [
+            "all"
+          ],
+          "themes/shared/hide-back-buttons.css": [
+            "all"
+          ]
+        },
+        "AYANEO Air": {
+          "themes/ayaneo/ayaneo-air.css": [
+            "all"
+          ],
+          "themes/shared/dpad.css": [
+            "all"
+          ],
+          "themes/shared/sticks.css": [
+            "all"
+          ],
+          "themes/shared/face-buttons.css": [
+            "all"
+          ],
+          "themes/shared/shoulder-buttons.css": [
+            "all"
+          ],
+          "themes/shared/hide-trackpads.css": [
+            "all"
+          ],
+          "themes/shared/hide-back-buttons.css": [
+            "all"
+          ]
+        },
+        "AYANEO 2": {
+          "themes/ayaneo/ayaneo-2.css": [
+            "all"
+          ],
+          "themes/shared/dpad.css": [
+            "all"
+          ],
+          "themes/shared/sticks.css": [
+            "all"
+          ],
+          "themes/shared/face-buttons.css": [
+            "all"
+          ],
+          "themes/shared/shoulder-buttons.css": [
+            "all"
+          ],
+          "themes/shared/hide-trackpads.css": [
+            "all"
+          ],
+          "themes/shared/hide-back-buttons.css": [
+            "all"
+          ]
+        },
+        "AYANEO Kun": {
+          "themes/ayaneo/ayaneo-kun.css": [
+            "all"
+          ],
+          "themes/shared/dpad.css": [
+            "all"
+          ],
+          "themes/shared/sticks.css": [
+            "all"
+          ],
+          "themes/shared/face-buttons.css": [
+            "all"
+          ],
+          "themes/shared/shoulder-buttons.css": [
+            "all"
+          ],
+          "themes/shared/hide-back-buttons.css": [
+            "all"
+          ]
+        },
+        "AYANEO Neo": {
+          "themes/ayaneo/ayaneo-neo.css": [
+            "all"
+          ],
+          "themes/shared/ps-dpad.css": [
+            "all"
+          ],
+          "themes/shared/sticks.css": [
+            "all"
+          ],
+          "themes/shared/face-buttons.css": [
+            "all"
+          ],
+          "themes/shared/shoulder-buttons.css": [
+            "all"
+          ],
+          "themes/shared/hide-trackpads.css": [
+            "all"
+          ]
+        },
+        "AYANEO Next": {
+          "themes/ayaneo/ayaneo-next.css": [
+            "all"
+          ],
+          "themes/shared/dpad.css": [
+            "all"
+          ],
+          "themes/shared/sticks.css": [
+            "all"
+          ],
+          "themes/shared/face-buttons.css": [
+            "all"
+          ],
+          "themes/shared/shoulder-buttons.css": [
+            "all"
+          ],
+          "themes/shared/hide-trackpads.css": [
+            "all"
+          ],
+          "themes/shared/hide-all-back-buttons.css": [
+            "all"
+          ]
+        },
+        "AYANEO Slide": {
+          "themes/ayaneo/ayaneo-slide.css": [
+            "all"
+          ],
+          "themes/shared/dpad.css": [
+            "all"
+          ],
+          "themes/shared/sticks.css": [
+            "all"
+          ],
+          "themes/shared/face-buttons.css": [
+            "all"
+          ],
+          "themes/shared/shoulder-buttons.css": [
+            "all"
+          ],
+          "themes/shared/hide-trackpads.css": [
+            "all"
+          ],
+          "themes/shared/hide-back-buttons.css": [
+            "all"
+          ]
+        },
+        "AYN Loki": {
+          "themes/ayn/ayn-loki.css": [
+            "all"
+          ],
+          "themes/shared/dpad.css": [
+            "all"
+          ],
+          "themes/shared/sticks.css": [
+            "all"
+          ],
+          "themes/shared/face-buttons.css": [
+            "all"
+          ],
+          "themes/shared/ps-shoulder-buttons.css": [
+            "all"
+          ],
+          "themes/shared/hide-back-buttons.css": [
+            "all"
+          ],
+          "themes/shared/hide-trackpads.css": [
+            "all"
+          ]
+        },
+        "GPD Win 3": {
+          "themes/gpd/gpd-win-3.css": [
+            "all"
+          ],
+          "themes/shared/ps-dpad.css": [
+            "all"
+          ],
+          "themes/shared/sticks.css": [
+            "all"
+          ],
+          "themes/shared/face-buttons.css": [
+            "all"
+          ],
+          "themes/shared/ps-shoulder-buttons.css": [
+            "all"
+          ],
+          "themes/shared/hide-back-buttons.css": [
+            "all"
+          ],
+          "themes/shared/hide-gyro.css": [
+            "all"
+          ]
+        },
+        "GPD Win 4": {
+          "themes/gpd/gpd-win-4.css": [
+            "all"
+          ],
+          "themes/shared/ps-dpad.css": [
+            "all"
+          ],
+          "themes/shared/sticks.css": [
+            "all"
+          ],
+          "themes/shared/face-buttons.css": [
+            "all"
+          ],
+          "themes/shared/ps-shoulder-buttons.css": [
+            "all"
+          ],
+          "themes/shared/hide-back-buttons.css": [
+            "all"
+          ]
+        },
+        "GPD Win Mini": {
+          "themes/gpd/gpd-win-mini.css": [
+            "all"
+          ],
+          "themes/shared/ps-dpad.css": [
+            "all"
+          ],
+          "themes/shared/sticks.css": [
+            "all"
+          ],
+          "themes/shared/face-buttons.css": [
+            "all"
+          ],
+          "themes/shared/ps-shoulder-buttons.css": [
+            "all"
+          ],
+          "themes/shared/hide-back-buttons.css": [
+            "all"
+          ]
+        },
+        "GPD Win Max 2": {
+          "themes/gpd/gpd-win-max-2.css": [
+            "all"
+          ],
+          "themes/shared/ps-dpad.css": [
+            "all"
+          ],
+          "themes/shared/sticks.css": [
+            "all"
+          ],
+          "themes/shared/face-buttons.css": [
+            "all"
+          ],
+          "themes/shared/ps-shoulder-buttons.css": [
+            "all"
+          ],
+          "themes/shared/hide-back-buttons.css": [
+            "all"
+          ]
+        },
+        "Lenovo Legion Go": {
+          "themes/lenovo/lenovo-legion-go.css": [
+            "all"
+          ],
+          "themes/shared/dpad.css": [
+            "all"
+          ],
+          "themes/shared/sticks.css": [
+            "all"
+          ],
+          "themes/shared/face-buttons.css": [
+            "all"
+          ],
+          "themes/shared/shoulder-buttons.css": [
+            "all"
+          ]
+        },
+        "Lenovo Legion Go S": {
+          "themes/lenovo/lenovo-legion-go-s.css": [
+            "all"
+          ],
+          "themes/shared/dpad.css": [
+            "all"
+          ],
+          "themes/shared/sticks.css": [
+            "all"
+          ],
+          "themes/shared/face-buttons.css": [
+            "all"
+          ],
+          "themes/shared/shoulder-buttons.css": [
+            "all"
+          ],
+          "themes/shared/hide-back-buttons.css": [
+            "all"
+          ],
+          "themes/shared/hide-trackpads.css": [
+            "all"
+          ]
+        },
+        "MSI Claw": {
+          "themes/msi/msi-claw.css": [
+            "all"
+          ],
+          "themes/shared/dpad.css": [
+            "all"
+          ],
+          "themes/shared/sticks.css": [
+            "all"
+          ],
+          "themes/shared/face-buttons.css": [
+            "all"
+          ],
+          "themes/shared/shoulder-buttons.css": [
+            "all"
+          ],
+          "themes/shared/hide-back-buttons.css": [
+            "all"
+          ],
+          "themes/shared/hide-trackpads.css": [
+            "all"
+          ]
+        },
+        "ONEXPLAYER G1": {
+          "themes/onexplayer/onexplayer-g1.css": [
+            "all"
+          ],
+          "themes/shared/dpad.css": [
+            "all"
+          ],
+          "themes/shared/sticks.css": [
+            "all"
+          ],
+          "themes/shared/face-buttons.css": [
+            "all"
+          ],
+          "themes/shared/shoulder-buttons.css": [
+            "all"
+          ],
+          "themes/shared/hide-all-back-buttons.css": [
+            "all"
+          ],
+          "themes/shared/hide-trackpads.css": [
+            "all"
+          ]
+        },
+        "ONEXPLAYER X1": {
+          "themes/onexplayer/onexplayer-x1.css": [
+            "all"
+          ],
+          "themes/shared/dpad.css": [
+            "all"
+          ],
+          "themes/shared/sticks.css": [
+            "all"
+          ],
+          "themes/shared/face-buttons.css": [
+            "all"
+          ],
+          "themes/shared/shoulder-buttons.css": [
+            "all"
+          ],
+          "themes/shared/hide-back-buttons.css": [
+            "all"
+          ],
+          "themes/shared/hide-trackpads.css": [
+            "all"
+          ]
+        },
+        "ONEXPLAYER 2": {
+          "themes/onexplayer/onexplayer-2.css": [
+            "all"
+          ],
+          "themes/shared/dpad.css": [
+            "all"
+          ],
+          "themes/shared/sticks.css": [
+            "all"
+          ],
+          "themes/shared/face-buttons.css": [
+            "all"
+          ],
+          "themes/shared/shoulder-buttons.css": [
+            "all"
+          ],
+          "themes/shared/hide-back-buttons.css": [
+            "all"
+          ],
+          "themes/shared/hide-trackpads.css": [
+            "all"
+          ]
+        },
+        "ONEXFLY F1": {
+          "themes/onexplayer/onexfly-f1.css": [
+            "all"
+          ],
+          "themes/shared/dpad.css": [
+            "all"
+          ],
+          "themes/shared/sticks.css": [
+            "all"
+          ],
+          "themes/shared/face-buttons.css": [
+            "all"
+          ],
+          "themes/shared/shoulder-buttons.css": [
+            "all"
+          ],
+          "themes/shared/hide-back-buttons.css": [
+            "all"
+          ],
+          "themes/shared/hide-trackpads.css": [
+            "all"
+          ]
+        },
+        "TECNO Pocket Go": {
+          "themes/tecno/tecno-pocket-go.css": [
+            "all"
+          ],
+          "themes/shared/dpad.css": [
+            "all"
+          ],
+          "themes/shared/sticks.css": [
+            "all"
+          ],
+          "themes/shared/face-buttons.css": [
+            "all"
+          ],
+          "themes/shared/shoulder-buttons.css": [
+            "all"
+          ],
+          "themes/shared/hide-trackpads.css": [
+            "all"
+          ],
+          "themes/shared/hide-all-back-buttons.css": [
+            "all"
+          ],
+          "themes/shared/hide-gyro.css": [
+            "all"
+          ]
+        },
+        "Zotac Zone": {
+          "themes/zotac/zotac-zone.css": [
+            "all"
+          ],
+          "themes/shared/dpad.css": [
+            "all"
+          ],
+          "themes/shared/sticks.css": [
+            "all"
+          ],
+          "themes/shared/face-buttons.css": [
+            "all"
+          ],
+          "themes/shared/shoulder-buttons.css": [
+            "all"
+          ],
+          "themes/shared/hide-back-buttons.css": [
+            "all"
+          ]
+        }
+      }
+    },
+    "Swap View/Menu with Guide/QAM": {
+      "type": "checkbox",
+      "default": "No",
+      "values": {
+        "No": {},
+        "Yes": {
+          "themes/variables/swap-view-menu-guide-qam.css": [
+            "all"
+          ]
+        }
+      }
+    }
+  },
+  "id": "27d2dfb0-f58c-468f-81d5-f06534534133"
+}

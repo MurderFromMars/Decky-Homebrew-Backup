@@ -1,0 +1,5 @@
+[2026-05-08 00:16:18,615][INFO]: Calling Loader unload function for SteamGridDB.
+[2026-05-08 00:16:18,615][INFO]: Attempting to unload with plugin SteamGridDB's "_unload" function.
+
+[2026-05-08 00:16:18,615][INFO]: Unloaded SteamGridDB
+

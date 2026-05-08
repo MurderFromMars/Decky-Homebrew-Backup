@@ -1,0 +1,371 @@
+/* Settings Update Box */
+.updaterfield_PatchNotes_Evi7g {
+    background-color: var(--GradientDeckUI-ColourMidtone_Mid);
+}
+/* Settings Update Display Top */
+.partnereventdisplay_InLibraryView_3X6U9 .partnereventdisplay_EventDetailTitleContainer_35gM9 {
+    background: var(--GradientDeckUI-ColourMidtone_High);
+}
+/* Settings Update Display Middle */
+.partnereventdisplay_LibraryEventBodyContainer_2ZgLv.GamepadMode, .GamepadMode .partnereventdisplay_LibraryEventBodyContainer_2ZgLv {
+    background: var(--GradientDeckUI-ColourMidtone_Mid);
+}
+/* Settings Update Display Bottom */
+.discussionwidget_Container_3BVe_ {
+       background: var(--GradientDeckUI-ColourMidtone_Low);
+}
+/* Settings Update Display Bottom Buttons */
+.partnereventshared_Button_3P0Tm.partnereventshared_Icon_3p1Hj {
+    color: var(--GradientDeckUI-TextColour);
+    background: var(--GradientDeckUI-ColourLight_Mid);
+}
+/* Settings Right Panel */
+.gamepadpagedsettings_PagedSettingDialog_ContentColumn_3JPle {
+    background: var(--GradientDeckUI-ColourDark_Mid);
+    opacity: 1;
+}
+/* Settings Left Panel */
+.gamepadpagedsettings_PagedSettingsDialog_PageListColumn_2EZ3o {
+    background: var(--GradientDeckUI-ColourDark_High);
+    opacity: 1;
+    border-right: 1px solid var(--GradientDeckUI-ColourLight_Low);
+}
+/* Settings Highlighted */
+.gamepadpagedsettings_PagedSettingsDialog_PageListItem_1ix7r:focus {
+    background-color: var(--GradientDeckUI-ColourLight_High);
+    animation-name: none;
+    z-index: 1;
+    animation-name: none;
+}
+.gamepaddialog_Button_1kn70.DialogButton:enabled {
+    background: var(--GradientDeckUI-ColourDark_Low);
+    opacity: 1;
+}
+/* Settings Background */
+.gamepadpage_GamepadPage_2FqpD.gamepadpage_DialogBackground_2msTK {
+    background: radial-gradient(155.42% 100% at 0% 0%, var(--GradientDeckUI-ColourMidtone_Low) 0 0%, var(--GradientDeckUI-ColourDark_High) 10%, #000000 100%);
+}
+
+/* Settings Buttons */
+button.gamepaddialog_Button_1kn70.DialogButton, button.gamepaddialog_Button_1kn70.DialogButton.Primary, button.gamepaddialog_Button_1kn70.DialogButton:enabled, button.gamepaddialog_Button_1kn70.DialogButton:enabled.Primary, button.gamepaddialog_Button_1kn70.DialogButton:active, button.gamepaddialog_Button_1kn70.DialogButton:active.Primary, button.gamepaddialog_Button_1kn70.DialogButton:hover, button.gamepaddialog_Button_1kn70.DialogButton:hover.Primary, button.gamepaddialog_Button_1kn70.DialogButton:enabled:active:hover, button.gamepaddialog_Button_1kn70.DialogButton:enabled:active:hover.Primary {
+    background: var(--GradientDeckUI-ColourLight_Mid);
+}
+/* Settings Buttons Highlighted */
+.gamepadpagedsettings_PagedSettingsDialog_PageListItem_1ix7r.gamepadpagedsettings_Active_22LLB {
+    background: var(--GradientDeckUI-ColourLight_High);
+}
+/* Settings Buttons Interior Highlighted */
+.gamepaddialog_Field_S-_La.gamepaddialog_HighlightOnFocus_wE4V6.gpfocus, .gamepaddialog_Field_S-_La.gamepaddialog_HighlightOnFocus_wE4V6.gpfocuswithin {
+    outline: none;
+    background-color: var(--GradientDeckUI-ColourMidtone_Mid);
+    animation-name: none;
+    z-index: 1;
+    animation-name: none;
+}
+/* Settings Buttons Mouse Click */
+button.gamepaddialog_Button_1kn70.DialogButton.gpfocus, button.gamepaddialog_Button_1kn70.DialogButton:active, button.gamepaddialog_Button_1kn70.DialogButton:enabled.gpfocus, button.gamepaddialog_Button_1kn70.DialogButton:enabled:active, button.gamepaddialog_Button_1kn70.DialogButton:active.gpfocus, button.gamepaddialog_Button_1kn70.DialogButton:active:active, button.gamepaddialog_Button_1kn70.DialogButton:hover.gpfocus, button.gamepaddialog_Button_1kn70.DialogButton:hover:active, button.gamepaddialog_Button_1kn70.DialogButton:enabled:active:hover.gpfocus, button.gamepaddialog_Button_1kn70.DialogButton:enabled:active:hover:active {
+    background: var(--GradientDeckUI-ColourLight_High);
+    color: var(--GradientDeckUI-TextColour);
+}
+/* Settings Storage Background */
+.BasicUI .contentmanagement_ContentManagement_3wk64 {
+    background: var(--GradientDeckUI-ColourDark_Mid);
+}
+/* Settings Storage Highlighted */
+.contentmanagement_IsSelected_3VQeL {
+    background-color: var(--GradientDeckUI-ColourMidtone_High);
+}
+/* Settings Storage Mouse Highlighted */
+.contentmanagement_InstallFolder_12aBP:hover {
+    background-color: var(--GradientDeckUI-ColourMidtone_High);
+}
+/* Settings Storage Selected */
+.BasicUI .contentmanagement_InstallFolder_12aBP:focus {
+    background-color: var(--GradientDeckUI-ColourLight_High);
+}
+/* Settings Storage Selected Text */
+.BasicUI .contentmanagement_InstallFolder_12aBP:focus .contentmanagement_DriveName_1rihl, .BasicUI .contentmanagement_InstallFolder_12aBP:focus .contentmanagement_DriveSize_5bG9I, .BasicUI .contentmanagement_InstallFolder_12aBP:focus svg {
+    color: var(--GradientDeckUI-TextColour);
+}
+/* Settings Storage Games Text */
+.contentmanagement_AppsGrid_2n6FN .contentmanagement_AppHeader_3_uaa {
+    color: var(--GradientDeckUI-ColourLight_High);
+}
+/* Settings Storage Games Text Number */
+.contentmanagement_AppsGrid_2n6FN .contentmanagement_AppHeader_3_uaa .contentmanagement_AppHeaderValue_3X3BB {
+    color: var(--GradientDeckUI-ColourLight_High);
+}
+/* Settings Storage Size on Disk Highlighted */
+.sortingdropdowncontrolbutton_BasicHomeDropDownControlButton_17SQW:focus {
+    background: var(--GradientDeckUI-ColourLight_High);
+    color: var(--GradientDeckUI-TextColour);
+}
+/* Settings Storage Size on Disk Selected */
+.sortingdropdowncontrolbutton_BasicHomeDropDownControlButton_17SQW:hover, .sortingdropdowncontrolbutton_BasicHomeDropDownControlButton_17SQW:active {
+    background: var(--GradientDeckUI-ColourLight_Low);
+    color: var(--GradientDeckUI-TextColour);
+}
+/* Settings Storage Game Selected */
+.contentmanagement_AppsGrid_2n6FN .contentmanagement_AppBody_2RCSU:hover {
+    background-color: var(--GradientDeckUI-ColourLight_Low);
+}
+/* Settings Storage Game Highlighted */
+.BasicUI .contentmanagement_AppsGrid_2n6FN .contentmanagement_AppBody_2RCSU:focus {
+    background-color: var(--GradientDeckUI-ColourLight_High);
+}
+/* Settings Storage Drive Button */
+.contentmanagement_DriveSettingsButton_1WKUO {
+    background-color: var(--GradientDeckUI-ColourMidtone_High);
+}
+/* Settings Storage Drive Button Highlighted */
+.contentmanagement_DriveSettingsButton_1WKUO:hover, .contentmanagement_DriveSettingsButton_1WKUO:focus {
+    background-color: var(--GradientDeckUI-ColourLight_High);
+}
+/* Settings Storage Free Space */
+.contentmanagement_DriveUsageIndicator_1EubJ {
+    background-color: var(--GradientDeckUI-ColourMidtone_High);
+}
+/* Settings Storage Line */
+.contentmanagement_AppsGrid_2n6FN .contentmanagement_AppHeader_3_uaa .contentmanagement_Rule_2iZ4o {
+    background-color: var(--GradientDeckUI-ColourLight_High);
+}
+/* Settings Redeem a Game Background */
+.BasicUI .librarysettings_LibrarySettings_2nsOY {
+    background-color: var(--GradientDeckUI-ColourDark_Mid);
+}
+/* Settings Friends and Chat Size Box Interior */
+.radio_Button_3lwcR {
+    background-color: var(--GradientDeckUI-ColourLight_Mid);
+    border-radius: var(--round-radius-size);
+}
+/* Settings Friends and Chat Size Box Background */
+.radio_Group_2qYC3 {
+    background-color: var(--GradientDeckUI-ColourLight_Low);
+}
+/* Settings Friends and Chat Size Box Highlighted */
+.radio_Button_3lwcR.radio_Active_3ZBFo, .radio_Button_3lwcR.radio_Active_3ZBFo:hover {
+    background-color: var(--GradientDeckUI-ColourLight_High);
+}
+/* Settings Background Lines */
+.gamepaddialog_Field_S-_La.gamepaddialog_WithBottomSeparatorStandard_3s1Rk::after {
+    background: var(--GradientDeckUI-ColourLight_High);
+}
+.gamepadpagedsettings_Separator_3vV7l {
+    background: var(--GradientDeckUI-ColourLight_High);
+}
+.gamepaddialog_GamepadDialogContent_3joNk .DialogControlsSectionHeader {
+    border-bottom: var(--GradientDeckUI-ColourLight_High);
+}
+/* Enable/Disable Buttons Enabled */
+.gamepaddialog_ToggleRail_2JtC3::before {
+    background: var(--GradientDeckUI-ColourLight_Low);
+}
+/* Enable/Disable Buttons Disabled */
+.gamepaddialog_ToggleRail_2JtC3 {
+    background: var(--GradientDeckUI-ColourMidtone_Mid);
+}
+/* Enable/Disable Buttons Disabled Highlighted */
+.gamepaddialog_Field_S-_La.gpfocuswithin .gamepaddialog_ToggleRail_2JtC3 {
+    background: var(--GradientDeckUI-ColourMidtone_Mid);
+}
+/* Enable/Disable Buttons Highlighted Ring */
+.gamepaddialog_Toggle_24G4g.gpfocus:after {
+    background-color: var(--GradientDeckUI-ColourLight_High);
+}
+/* Enable/Disable Buttons Locked */
+.gamepaddialog_Toggle_24G4g.gamepaddialog_Disabled_1pmyx .gamepaddialog_ToggleRail_2JtC3 {
+    background: var(--GradientDeckUI-ColourMidtone_Low);
+}
+/* Enable/Disable Button Slider Trackpad Sensetivity */
+.gamepadslider_SliderTrack_Mq25N {
+    background: var(--GradientDeckUI-ColourLight_Low);
+    --left-track-color: var(--GradientDeckUI-ColourLight_Mid);
+}
+/* Enable/Disable Button Slider Trackpad Sensetivity Notch Highlighted */
+.gamepadslider_SliderNotchTick_Fv1Ht.gamepadslider_TickActive_1gnUV {
+    background-color: var(--GradientDeckUI-ColourLight_High);
+}
+/* Enable/Disable Button Slider Trackpad Sensetivity Notch */
+.gamepadslider_SliderNotchTick_Fv1Ht {
+    background-color: var(--GradientDeckUI-ColourLight_Low);
+}
+/* Settings Notifications Line */
+.notificationssettings_NotificationGroup_2KFeE {
+    border-bottom: 1px solid var(--GradientDeckUI-ColourLight_Low);
+}
+/* Settings Controller Gyro Bar */
+.gyroscopenoisebar_GyroBarField_2OnwI .gyroscopenoisebar_ProgressBar_2VCd- {
+    background: var(--GradientDeckUI-ColourLight_Low);
+}
+/* Settings Controller Gyro Bar Interior */
+.gyroscopenoisebar_GyroBarField_2OnwI .gyroscopenoisebar_ProgressBar_2VCd- .gyroscopenoisebar_Percent_2kHca {
+    background: var(--GradientDeckUI-ColourLight_High);
+}
+
+/* Update 12/09/2024 Steam Family Patch */
+
+/* Steam Settings Notifications Section Flash Window Inactive Box */
+.HijmccPB1BKyhOwhX1EVl {
+    background-color: var(--GradientDeckUI-ColourLight_Low);
+}
+/* Steam Settings Notifications Section Flash Window Active Box */
+.HijmccPB1BKyhOwhX1EVl._3-_jME_xsuvgT3Dvq4bw_q, .HijmccPB1BKyhOwhX1EVl._3-_jME_xsuvgT3Dvq4bw_q:hover {
+    background: var(--GradientDeckUI-ColourLight_Mid);
+    cursor: default;
+    color: var(--GradientDeckUI-TextColour);
+    border-right: none;
+}
+/* Steam Settings Notifications Section Flash Window Border and Box Shadow */
+._1ml4SNc3LIyBDHIf8ekVSw {
+    background-color: var(--GradientDeckUI-ColourMidtone_High);
+    box-shadow: var(--GradientDeckUI-ColourMidtone_Low);
+}
+/* Steam Settings Notifications Section Dropdown Box Top Section */
+._21Uc0N6TIRIw4LIZzQnsdE {
+    background-color: var(--GradientDeckUI-ColourMidtone_High);
+}
+/* Steam Settings Notifications Section Dropdown Box Bottom Section */
+._1u5y7VbwvOwncjMsMqnFUz {
+    background-color: var(--GradientDeckUI-ColourMidtone_Low);
+}
+/* Steam Settings In-Game Section Overlay and Screenshot Box */
+._28eIRmQ229ntDIyQXTn3Ub.QE3sHW9puNTAjiRDY71Xy {
+    background-color: var(--GradientDeckUI-ColourLight_Mid);
+    box-shadow: 0px 2px 4px 0px rgba(0,0,0,.25);
+}
+/* Steam Settings In-Game Section Overlay and Screenshot Box Highlighted */
+._28eIRmQ229ntDIyQXTn3Ub._32Lfwcdolc3ByZWItfR3ni.QE3sHW9puNTAjiRDY71Xy:hover, ._28eIRmQ229ntDIyQXTn3Ub._32Lfwcdolc3ByZWItfR3ni.QE3sHW9puNTAjiRDY71Xy.gpfocus {
+    background-color: var(--GradientDeckUI-ColourLight_High);
+    box-shadow: 0px 4px 4px 0px rgba(0,0,0,.25);
+}
+/* Steam Settings Family Section Box */
+._2LyGIHuQ8SFKb5T262YUvg {
+    display: flex;
+    flex-direction: column;
+    background-color: var(--GradientDeckUI-ColourMidtone_Low);
+    margin-top: 10px;
+    margin-bottom: 10px;
+    padding: 12px;
+    transition: height .5s;
+}
+/* Steam Settings Family Section ME Box */
+._2W_HQa5Rhf-hHITgV5H0bu {
+    color: var(--GradientDeckUI-TextColour);
+    background-color: var(--GradientDeckUI-ColourLight_High);
+}
+/* Steam Recordings Update 03/04/2025 */
+
+/* Steam Recordings Page "New" Text box */
+._3cowYQH1B8oj2_ls7YZ1aW ._2e63TrPvMKVUujM8SUB8X2 {
+    color: var(--GradientDeckUI-TextColour);
+    background: var(--GradientDeckUI-ColourLight_Mid);
+}
+
+/* Steam Recordings Box Background */
+._7EGqd8bdiXJBd2fj5Hh8r {
+    flex: 1;
+    background-color: var(--GradientDeckUI-ColourMidtone_High);
+    border-radius: 3px;
+    overflow: clip;
+    cursor: pointer;
+    border: 1px solid var(--GradientDeckUI-ColourLight_Low);
+    transition-property: none;
+    transition-duration: 300ms;
+    transition-timing-function: ease-out;
+    display: flex;
+    flex-direction: row;
+    padding: 16px 60px 16px 16px;
+    gap: 16px;
+}
+/* Steam Recordings Box Background Selected */
+._7EGqd8bdiXJBd2fj5Hh8r.MYyvJ6lNQZtM4MHwS-Y3g {
+    background-color: var(--GradientDeckUI-ColourLight_Low);
+    box-shadow: 0 6px 8px 0 rgba(0,0,0,.16);
+}
+
+/* Steam Recordings Box Background Highlighted */
+._7EGqd8bdiXJBd2fj5Hh8r:hover, ._7EGqd8bdiXJBd2fj5Hh8r.gpfocus {
+    background-color: var(--GradientDeckUI-ColourLight_Mid);
+    box-shadow: 0 6px 8px 0 rgba(0,0,0,.16);
+}
+/* Steam Recordings Grey Selected Dots */
+._7EGqd8bdiXJBd2fj5Hh8r ._2sQtvR60AbFF5UzDwY9hit {
+    background-color: var(--GradientDeckUI-ColourDark_High);
+}
+/* Steam Recordings Box Header Text */
+._7EGqd8bdiXJBd2fj5Hh8r ._3HgL0eRQXwU6dIEXXK6qba ._1RUoX0kTOBfqpwCaBZGDLJ {
+    color: var(--GradientDeckUI-TextColour);
+}
+/* Steam Recordings Box Header Description Text */
+._7EGqd8bdiXJBd2fj5Hh8r ._3HgL0eRQXwU6dIEXXK6qba ._2BdpWib8Zcj3QSkXzmGgIB {
+    color: var(--GradientDeckUI-TextColour);
+}
+/* Steam Recordings Off Background gradient, Header Text */
+._3Cqjn4ZCF_ooB9QdEA-tKi._1aBr4F-yYtm9OnDrnaLTae {
+    border: 1px solid var(--GradientDeckUI-ColourLight_Low);
+    background: radial-gradient(155.42% 100% at 0% 0%, var(--GradientDeckUI-ColourLight_Low) 0 0%, var(--GradientDeckUI-ColourMidtone_High) 10%, #000000 100%);
+    color: var(--GradientDeckUI-TextColour);
+}
+/* Steam Recordings Off Storage Capacity Text */
+._3Lw0_xiOn-_VGCOMi6NUVk ._2jiG8w8sVwGu2jwOMfyI92 {
+    color: var(--GradientDeckUI-TextColour);
+}
+
+/* Steam Recordings Off Storage Usage Text */
+._3Lw0_xiOn-_VGCOMi6NUVk ._3ecQ1hQjQoPVLsXOMrf0Ss {
+    color: var(--GradientDeckUI-TextColour);
+}
+/* Steam Recordings Off Description Text */
+._3Cqjn4ZCF_ooB9QdEA-tKi._1aBr4F-yYtm9OnDrnaLTae ._3uZxZMpdYwX9n7FfpbFttN ._28VIcjS3EY0OjoovbKmQmF {
+    color: var(--GradientDeckUI-TextColour);
+}
+/* Steam Recordings Game Specific Settings Header Text */
+.T6_c7Drjq_lR7R_4pBr0i ._1RUoX0kTOBfqpwCaBZGDLJ {
+    color: var(--GradientDeckUI-TextColour);
+    font-size: 12px;
+}
+
+/* Steam Recordings Game Specific Settings Box Background */
+.DialogTextInputBase, ._DialogInputContainer {
+    background: var(--GradientDeckUI-ColourLight_Mid);
+    color: var(--GradientDeckUI-TextColour);
+}
+/* Steam Recordings Game Specific Settings Box Background Highlighted */
+._16sYNwqxz6giarbVaRUl7R ._DialogInputContainer.gpfocus, ._16sYNwqxz6giarbVaRUl7R ._DialogInputContainer.Active {
+    background-color: var(--GradientDeckUI-ColourLight_High);
+    color: var(--GradientDeckUI-TextColour);
+}
+/* Steam Recordings Game Specific Settings Box x Sign */
+
+/* Steam Recordings Game Specific Settings Box = Sign */
+
+/* Steam Recordings Game Specific Settings Box Info Icon */
+._1cHyyyeO-rfD0IFU2bJuRg ._1CPrv4woAFAo_OHJEvZdQ2 {
+    width: 16px;
+    color: var(--GradientDeckUI-TextColour);
+}
+/* Steam Recordings Game Specific Settings Quality Settings Text Selected */
+.gpfocus ._2LsLgumx7NT9ZRATSxgxG9 {
+    color: var(--GradientDeckUI-TextColour);
+}
+/* Steam Recordings Game Specific Settings Quality Settings Text Selected Quality */
+.gpfocus ._2LsLgumx7NT9ZRATSxgxG9 ._2DPH_p-EuIcRdESFW1Of1E {
+    color: var(--GradientDeckUI-TextColour);
+}
+/* Steam Recordings Game Specific Settings Recording Duration Box Dot */
+.DialogRoundCheckboxField_Control {
+    width: 100%;
+    height: 100%;
+    border-radius: 50%;
+    margin: 0;
+    padding: 0;
+    background-color: var(--GradientDeckUI-ColourDark_Mid);
+}
+/* Steam Recordings Game Specific Settings Recording Duration Box Dot Highlighted */
+.DialogRoundCheckboxField_Container:hover .DialogRoundCheckboxField_OuterCircle {
+    background-color: var(--GradientDeckUI-ColourDark_High);
+}
+/* Steam Settings Family Section YOUR FAMILY: Text Colour  */
+._3RNLmzBdpcg55exL2SwhT1 ._3K8Afwm4bvd9vSIzAz9siX .H4JE-8OU0E7AeMZY3bEeM {
+    color: var(--GradientDeckUI-ColourLight_High);
+}

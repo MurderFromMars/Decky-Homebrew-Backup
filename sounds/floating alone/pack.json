@@ -1,0 +1,12 @@
+{
+  "name": "floating alone",
+  "author": "cadecomposer",
+  "version": "v1.0",
+  "manifest_version": 2,
+  "music": true,
+  "mappings": {},
+  "ignore": [
+    "intro_music.mp3"
+  ],
+  "id": "c5bf6e33-e175-412c-9256-2454ae47fbca"
+}

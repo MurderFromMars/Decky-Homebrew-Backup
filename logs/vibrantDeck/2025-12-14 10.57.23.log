@@ -1,0 +1,10 @@
+[2025-12-14 10:57:35,523][INFO]: Calling Loader unload function for vibrantDeck.
+[2025-12-14 10:57:35,523][INFO]: Attempting to unload with plugin vibrantDeck's "_unload" function.
+
+[2025-12-14 10:57:35,523][INFO]: Could not find "_unload" in vibrantDeck's main.py
+
+[2025-12-14 10:57:35,523][INFO]: Calling Loader uninstall function.
+[2025-12-14 10:57:35,523][INFO]: Attempting to uninstall with plugin vibrantDeck's "_uninstall" function.
+
+[2025-12-14 10:57:35,523][INFO]: Could not find "_uninstall" in vibrantDeck's main.py
+

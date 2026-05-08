@@ -1,0 +1,11 @@
+[2026-05-07 08:23:15,137][INFO]: Wine Cellar main.py https://github.com/FlashyReese/decky-wine-cellar
+[2026-05-07 08:23:15,137][INFO]: [backend] Settings path: /home/murderfrommars/homebrew/settings/decky-wine-cellar
+[2026-05-07 08:23:15,138][INFO]: Starting Wine Cask (the Wine Cellar backend)...
+[2026-05-07 08:23:15,139][INFO]: Wine Cask started with PID 1251
+[2026-05-07 10:22:23,449][INFO]: Calling Loader unload function for Wine Cellar.
+[2026-05-07 10:22:23,449][INFO]: Attempting to unload with plugin Wine Cellar's "_unload" function.
+
+[2026-05-07 10:22:23,449][INFO]: Terminating Wine Cask (the Wine Cellar backend)...
+[2026-05-07 10:22:23,449][INFO]: Unloaded Wine Cellar
+
+[2026-05-07 10:22:23,449][DEBUG]: Stopping event loop

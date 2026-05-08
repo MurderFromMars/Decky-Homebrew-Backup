@@ -1,0 +1,12 @@
+{
+  "name": "Green Room",
+  "author": "Civo1",
+  "version": "v1.0",
+  "manifest_version": 2,
+  "music": true,
+  "mappings": {},
+  "ignore": [
+    "intro_music.mp3"
+  ],
+  "id": "077501e0-bbc5-4fcf-abe3-0d6690cb9b18"
+}

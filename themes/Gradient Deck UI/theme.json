@@ -1,0 +1,349 @@
+{
+  "name": "Gradient Deck UI",
+  "version": "v1.8",
+  "author": "DisgrAce",
+  "manifest_version": 8,
+  "tabs": {
+    "all": [
+      "bigpictureoverlay",
+      "bigpicture",
+      "notificationtoasts.*"
+    ]
+  },
+  "inject": {
+    "CSS/Shared.css": [
+      "bigpicture"
+    ],
+    "CSS/Downloads.css": [
+      "bigpicture"
+    ],
+    "CSS/Friends.css": [
+      "bigpicture"
+    ],
+    "CSS/Gameview.css": [
+      "bigpicture"
+    ],
+    "CSS/ControllerMenus.css": [
+      "bigpicture"
+    ],
+    "CSS/Settings.css": [
+      "bigpicture"
+    ],
+    "CSS/BackgroundVariable.css": [
+      "bigpicture"
+    ],
+    "CSS/QuickAccessMenu.css": [
+      "bigpictureoverlay"
+    ],
+    "CSS/SideMenu.css": [
+      "bigpictureoverlay"
+    ],
+    "CSS/Notifications.css": [
+      "notificationtoasts.*"
+    ],
+    "CSS/MouseHighlights.css": [
+      "bigpicture",
+      "bigpictureoverlay"
+    ]
+  },
+  "dependencies": {
+    "Clean Gameview": {
+      "Show Steam Cloud": "Yes"
+    },
+    "Switch Like Home": {
+      "No Friends": "Yes"
+    },
+    "No Hero Gradient": {}
+  },
+  "patches": {
+    "Home Background": {
+      "type": "checkbox",
+      "default": "No",
+      "values": {
+        "Yes": {
+          "CSS/HomeBackground.css": [
+            "bigpicture"
+          ]
+        },
+        "No": {}
+      },
+      "components": [
+        {
+          "name": "Home Background",
+          "type": "image-picker",
+          "on": "Yes",
+          "default": "Gradient Deck UI/assets/Blank.png",
+          "css_variable": "GradientDeckUI-Home-Background",
+          "tabs": [
+            "bigpicture"
+          ]
+        }
+      ]
+    },
+    "Library Background": {
+      "type": "checkbox",
+      "default": "No",
+      "values": {
+        "Yes": {
+          "CSS/LibraryBackground.css": [
+            "bigpicture"
+          ]
+        },
+        "No": {}
+      },
+      "components": [
+        {
+          "name": "Library Background",
+          "type": "image-picker",
+          "on": "Yes",
+          "default": "Gradient Deck UI/assets/Blank.png",
+          "css_variable": "GradientDeckUI-Library-Background",
+          "tabs": [
+            "bigpicture"
+          ]
+        }
+      ]
+    },
+    "Lockscreen Background": {
+      "type": "checkbox",
+      "default": "No",
+      "values": {
+        "Yes": {
+          "CSS/LockscreenBackground.css": [
+            "bigpicture"
+          ]
+        },
+        "No": {}
+      },
+      "components": [
+        {
+          "name": "Lockscreen Background",
+          "type": "image-picker",
+          "on": "Yes",
+          "default": "Gradient Deck UI/assets/Blank.png",
+          "css_variable": "GradientDeckUI-Lockscreen-Background",
+          "tabs": [
+            "bigpicture"
+          ]
+        }
+      ]
+    },
+    "Coloured Toggles": {
+      "default": "Blue",
+      "type": "dropdown",
+      "values": {
+        "Red": {
+          "ToggleColours/Red.css": [
+            "all"
+          ]
+        },
+        "Blue": {
+          "ToggleColours/Blue.css": [
+            "all"
+          ]
+        },
+        "Yellow": {
+          "ToggleColours/Yellow.css": [
+            "all"
+          ]
+        },
+        "Green": {
+          "ToggleColours/Green.css": [
+            "all"
+          ]
+        },
+        "Orange": {
+          "ToggleColours/Orange.css": [
+            "all"
+          ]
+        },
+        "Cyan": {
+          "ToggleColours/Cyan.css": [
+            "all"
+          ]
+        },
+        "Purple": {
+          "ToggleColours/Purple.css": [
+            "all"
+          ]
+        },
+        "Pink": {
+          "ToggleColours/Pink.css": [
+            "all"
+          ]
+        },
+        "Dark Red": {
+          "ToggleColours/DarkRed.css": [
+            "all"
+          ]
+        },
+        "Dark Blue": {
+          "ToggleColours/DarkBlue.css": [
+            "all"
+          ]
+        },
+        "Dark Yellow": {
+          "ToggleColours/DarkYellow.css": [
+            "all"
+          ]
+        },
+        "Dark Green": {
+          "ToggleColours/DarkGreen.css": [
+            "all"
+          ]
+        },
+        "Dark Orange": {
+          "ToggleColours/DarkOrange.css": [
+            "all"
+          ]
+        },
+        "Dark Cyan": {
+          "ToggleColours/DarkCyan.css": [
+            "all"
+          ]
+        },
+        "Dark Purple": {
+          "ToggleColours/DarkPurple.css": [
+            "all"
+          ]
+        },
+        "Dark Pink": {
+          "ToggleColours/DarkPink.css": [
+            "all"
+          ]
+        },
+        "Silver": {
+          "ToggleColours/Silver.css": [
+            "all"
+          ]
+        },
+        "Black": {
+          "ToggleColours/Black.css": [
+            "all"
+          ]
+        },
+        "OLED Black": {
+          "ToggleColours/OLEDBlack.css": [
+            "all"
+          ]
+        },
+        "Custom": {
+          "ToggleColours/Custom.css": [
+            "all"
+          ]
+        }
+      },
+      "components": [
+        {
+          "name": "Colour Light High",
+          "type": "color-picker",
+          "on": "Custom",
+          "default": "#356aee",
+          "css_variable": "--GradientDeckUI-ColourLight_High",
+          "tabs": [
+            "bigpicture",
+            "bigpictureoverlay",
+            "notificationtoasts.*"
+          ]
+        },
+        {
+          "name": "Colour Light Mid",
+          "type": "color-picker",
+          "on": "Custom",
+          "default": "#2c56ca",
+          "css_variable": "--GradientDeckUI-ColourLight_Mid",
+          "tabs": [
+            "bigpicture",
+            "bigpictureoverlay",
+            "notificationtoasts.*"
+          ]
+        },
+        {
+          "name": "Colour Light Low",
+          "type": "color-picker",
+          "on": "Custom",
+          "default": "#213f94",
+          "css_variable": "--GradientDeckUI-ColourLight_Low",
+          "tabs": [
+            "bigpicture",
+            "bigpictureoverlay",
+            "notificationtoasts.*"
+          ]
+        },
+        {
+          "name": "Colour Midtone High",
+          "type": "color-picker",
+          "on": "Custom",
+          "default": "#1a3074",
+          "css_variable": "--GradientDeckUI-ColourMidtone_High",
+          "tabs": [
+            "bigpicture",
+            "bigpictureoverlay",
+            "notificationtoasts.*"
+          ]
+        },
+        {
+          "name": "Colour Midtone Mid",
+          "type": "color-picker",
+          "on": "Custom",
+          "default": "#182d6c",
+          "css_variable": "--GradientDeckUI-ColourMidtone_Mid",
+          "tabs": [
+            "bigpicture",
+            "bigpictureoverlay",
+            "notificationtoasts.*"
+          ]
+        },
+        {
+          "name": "Colour Midtone Low",
+          "type": "color-picker",
+          "on": "Custom",
+          "default": "#162963",
+          "css_variable": "--GradientDeckUI-ColourMidtone_Low",
+          "tabs": [
+            "bigpicture",
+            "bigpictureoverlay",
+            "notificationtoasts.*"
+          ]
+        },
+        {
+          "name": "Colour Dark High",
+          "type": "color-picker",
+          "on": "Custom",
+          "default": "#142559",
+          "css_variable": "--GradientDeckUI-ColourDark_High",
+          "tabs": [
+            "bigpicture",
+            "bigpictureoverlay",
+            "notificationtoasts.*"
+          ]
+        },
+        {
+          "name": "Colour Dark Mid",
+          "type": "color-picker",
+          "on": "Custom",
+          "default": "#122150",
+          "css_variable": "--GradientDeckUI-ColourDark_Mid",
+          "tabs": [
+            "bigpicture",
+            "bigpictureoverlay",
+            "notificationtoasts.*"
+          ]
+        },
+        {
+          "name": "Colour Dark Low",
+          "type": "color-picker",
+          "on": "Custom",
+          "default": "#0f1c44",
+          "css_variable": "--GradientDeckUI-ColourDark_Low",
+          "tabs": [
+            "bigpicture",
+            "bigpictureoverlay",
+            "notificationtoasts.*"
+          ]
+        }
+      ]
+    }
+  },
+  "id": "d59974b3-ad78-45dd-bd0b-c3e0bc67edbb"
+}

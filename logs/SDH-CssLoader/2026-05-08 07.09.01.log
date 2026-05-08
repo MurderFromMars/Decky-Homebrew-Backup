@@ -1,0 +1,331 @@
+[2026-05-08 07:09:01,097][INFO]: [CSS_Loader] Initializing css loader...
+[2026-05-08 07:09:01,118][INFO]: [CSS_Loader] Loaded 49216 css translations from local file
+[2026-05-08 07:09:01,118][INFO]: [CSS_Loader] Max supported manifest version: 9
+[2026-05-08 07:09:01,118][INFO]: [CSS_Loader] Loading themes...
+[2026-05-08 07:09:01,120][INFO]: [CSS_Loader] Found theme Gradient Deck UI
+[2026-05-08 07:09:01,120][INFO]: [CSS_Loader] Found theme Switch Like Home
+[2026-05-08 07:09:01,120][INFO]: [CSS_Loader] Found theme No Hero Gradient
+[2026-05-08 07:09:01,121][INFO]: [CSS_Loader] Found theme Clean Gameview
+[2026-05-08 07:09:01,121][INFO]: [CSS_Loader] Found theme Clean Game Launch
+[2026-05-08 07:09:01,121][INFO]: [CSS_Loader] Found theme Better Blur
+[2026-05-08 07:09:01,121][INFO]: [CSS_Loader] Found theme Hero Zoom Eradication
+[2026-05-08 07:09:01,121][INFO]: [CSS_Loader] Found theme Round
+[2026-05-08 07:09:01,121][INFO]: [CSS_Loader] Found theme Colored Toggles
+[2026-05-08 07:09:01,122][INFO]: [CSS_Loader] Found theme handheld-controller-glyphs
+[2026-05-08 07:09:01,122][INFO]: [CSS_Loader] Found theme Full Suspend
+[2026-05-08 07:09:01,122][INFO]: [CSS_Loader] Found theme blurple.profile
+[2026-05-08 07:09:01,122][INFO]: [CSS_Loader] Found theme VerticalVolumeSlider
+[2026-05-08 07:09:01,122][INFO]: [CSS_Loader] Found theme Pip-Boy
+[2026-05-08 07:09:01,122][INFO]: [CSS_Loader] Found theme No Home Edge Fade
+[2026-05-08 07:09:01,123][INFO]: [CSS_Loader] Found theme Colored Compatibility Icons
+[2026-05-08 07:09:01,123][INFO]: [CSS_Loader] Found theme 8bitdo-controller-glyphs
+[2026-05-08 07:09:01,123][INFO]: [CSS_Loader] Found theme Center Home Layout
+[2026-05-08 07:09:01,123][INFO]: [CSS_Loader] Found theme Centered Game Text
+[2026-05-08 07:09:01,123][INFO]: [CSS_Loader] {'Gradient Deck UI': -1, 'Clean Gameview': -3, 'Switch Like Home': -3, 'No Hero Gradient': -3, 'Clean Game Launch': -1, 'Better Blur': -1, 'Hero Zoom Eradication': -1, 'Round': -1, 'Colored Toggles': -2, 'handheld-controller-glyphs': 0, 'Full Suspend': -1, 'blurple.profile': 0, '8bitdo-controller-glyphs': -1, 'Centered Game Text': -2, 'Colored Compatibility Icons': -2, 'No Home Edge Fade': -2, 'VerticalVolumeSlider': 0, 'Pip-Boy': 0, 'Center Home Layout': 0}
+[2026-05-08 07:09:01,123][INFO]: [CSS_Loader] Loading theme Switch Like Home
+[2026-05-08 07:09:01,123][INFO]: [CSS_Loader] Injecting theme 'Switch Like Home'
+[2026-05-08 07:09:01,123][INFO]: [CSS_Loader] Injecting patch 'No Friends' of theme 'Switch Like Home'
+[2026-05-08 07:09:01,123][INFO]: [CSS_Loader] Injecting patch 'Lift Hero' of theme 'Switch Like Home'
+[2026-05-08 07:09:01,124][INFO]: [CSS_Loader] Loading theme No Hero Gradient
+[2026-05-08 07:09:01,124][INFO]: [CSS_Loader] Injecting theme 'No Hero Gradient'
+[2026-05-08 07:09:01,124][INFO]: [CSS_Loader] Loading theme Clean Gameview
+[2026-05-08 07:09:01,124][INFO]: [CSS_Loader] Injecting theme 'Clean Gameview'
+[2026-05-08 07:09:01,124][INFO]: [CSS_Loader] Injecting patch 'Play Bar Style' of theme 'Clean Gameview'
+[2026-05-08 07:09:01,124][INFO]: [CSS_Loader] Injecting patch 'Alignment' of theme 'Clean Gameview'
+[2026-05-08 07:09:01,124][INFO]: [CSS_Loader] Injecting patch 'Show Steam Cloud' of theme 'Clean Gameview'
+[2026-05-08 07:09:01,124][INFO]: [CSS_Loader] Injecting patch 'Ignore Footer' of theme 'Clean Gameview'
+[2026-05-08 07:09:01,125][INFO]: [CSS_Loader] Injecting patch 'Lock Logo' of theme 'Clean Gameview'
+[2026-05-08 07:09:01,125][INFO]: [CSS_Loader] Loading theme Colored Toggles
+[2026-05-08 07:09:01,125][INFO]: [CSS_Loader] Injecting theme 'Colored Toggles'
+[2026-05-08 07:09:01,125][INFO]: [CSS_Loader] Injecting patch 'Theme Color' of theme 'Colored Toggles'
+[2026-05-08 07:09:01,125][INFO]: [CSS_Loader] Loading theme No Home Edge Fade
+[2026-05-08 07:09:01,126][INFO]: [CSS_Loader] Injecting theme 'No Home Edge Fade'
+[2026-05-08 07:09:01,126][INFO]: [CSS_Loader] Loading theme Colored Compatibility Icons
+[2026-05-08 07:09:01,126][INFO]: [CSS_Loader] Injecting theme 'Colored Compatibility Icons'
+[2026-05-08 07:09:01,126][INFO]: [CSS_Loader] Injecting patch 'Deck Icon Color' of theme 'Colored Compatibility Icons'
+[2026-05-08 07:09:01,126][INFO]: [CSS_Loader] Injecting patch 'Verified Icon Color' of theme 'Colored Compatibility Icons'
+[2026-05-08 07:09:01,126][INFO]: [CSS_Loader] Injecting patch 'Playable Icon Color' of theme 'Colored Compatibility Icons'
+[2026-05-08 07:09:01,127][INFO]: [CSS_Loader] Injecting patch 'Unsupported Icon Color' of theme 'Colored Compatibility Icons'
+[2026-05-08 07:09:01,127][INFO]: [CSS_Loader] Injecting patch 'Unknown Icon Color' of theme 'Colored Compatibility Icons'
+[2026-05-08 07:09:01,127][INFO]: [CSS_Loader] Loading theme Centered Game Text
+[2026-05-08 07:09:01,127][INFO]: [CSS_Loader] Injecting theme 'Centered Game Text'
+[2026-05-08 07:09:01,127][INFO]: [CSS_Loader] Loading theme Gradient Deck UI
+[2026-05-08 07:09:01,128][INFO]: [CSS_Loader] Injecting theme 'Gradient Deck UI'
+[2026-05-08 07:09:01,128][INFO]: [CSS_Loader] Injecting patch 'Home Background' of theme 'Gradient Deck UI'
+[2026-05-08 07:09:01,128][INFO]: [CSS_Loader] Injecting patch 'Library Background' of theme 'Gradient Deck UI'
+[2026-05-08 07:09:01,129][INFO]: [CSS_Loader] Injecting patch 'Lockscreen Background' of theme 'Gradient Deck UI'
+[2026-05-08 07:09:01,129][INFO]: [CSS_Loader] Injecting patch 'Coloured Toggles' of theme 'Gradient Deck UI'
+[2026-05-08 07:09:01,129][INFO]: [CSS_Loader] Loading theme Clean Game Launch
+[2026-05-08 07:09:01,129][INFO]: [CSS_Loader] Injecting theme 'Clean Game Launch'
+[2026-05-08 07:09:01,129][INFO]: [CSS_Loader] Loading theme Better Blur
+[2026-05-08 07:09:01,129][INFO]: [CSS_Loader] Injecting theme 'Better Blur'
+[2026-05-08 07:09:01,129][INFO]: [CSS_Loader] Injecting patch 'Blur Strength' of theme 'Better Blur'
+[2026-05-08 07:09:01,129][INFO]: [CSS_Loader] Injecting patch 'Opacity' of theme 'Better Blur'
+[2026-05-08 07:09:01,130][INFO]: [CSS_Loader] Loading theme Hero Zoom Eradication
+[2026-05-08 07:09:01,130][INFO]: [CSS_Loader] Injecting theme 'Hero Zoom Eradication'
+[2026-05-08 07:09:01,130][INFO]: [CSS_Loader] Loading theme Round
+[2026-05-08 07:09:01,130][INFO]: [CSS_Loader] Injecting theme 'Round'
+[2026-05-08 07:09:01,130][INFO]: [CSS_Loader] Injecting patch 'Intensity' of theme 'Round'
+[2026-05-08 07:09:01,130][INFO]: [CSS_Loader] Injecting patch 'Outlines' of theme 'Round'
+[2026-05-08 07:09:01,131][INFO]: [CSS_Loader] Loading theme Full Suspend
+[2026-05-08 07:09:01,131][INFO]: [CSS_Loader] Injecting theme 'Full Suspend'
+[2026-05-08 07:09:01,131][INFO]: [CSS_Loader] Loading theme 8bitdo-controller-glyphs
+[2026-05-08 07:09:01,131][INFO]: [CSS_Loader] Injecting theme '8bitdo-controller-glyphs'
+[2026-05-08 07:09:01,131][INFO]: [CSS_Loader] Loading theme handheld-controller-glyphs
+[2026-05-08 07:09:01,131][INFO]: [CSS_Loader] Loading theme blurple.profile
+[2026-05-08 07:09:01,131][INFO]: [CSS_Loader] Injecting theme 'blurple.profile'
+[2026-05-08 07:09:01,132][INFO]: [CSS_Loader] Loading theme VerticalVolumeSlider
+[2026-05-08 07:09:01,132][INFO]: [CSS_Loader] Loading theme Pip-Boy
+[2026-05-08 07:09:01,132][INFO]: [CSS_Loader] Loading theme Center Home Layout
+[2026-05-08 07:09:01,132][INFO]: [CSS_Loader] Not observing themes folder for file changes
+[2026-05-08 07:09:01,132][INFO]: [CSS_Loader] Initialized css loader. Found 19 themes. Total 391 injects, 43 injected
+[2026-05-08 07:09:01,132][INFO]: [CSS_Loader] Initializing hook
+[2026-05-08 07:09:01,132][INFO]: [CSS_Loader] No internet connection. Not fetching css translations
+[2026-05-08 07:09:04,135][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:437] [Health Check] Cannot connect to host 127.0.0.1:8080 ssl:default [Connect call failed ('127.0.0.1', 8080)]
+[2026-05-08 07:09:07,139][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:437] [Health Check] Cannot connect to host 127.0.0.1:8080 ssl:default [Connect call failed ('127.0.0.1', 8080)]
+[2026-05-08 07:09:10,142][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:437] [Health Check] Cannot connect to host 127.0.0.1:8080 ssl:default [Connect call failed ('127.0.0.1', 8080)]
+[2026-05-08 07:09:13,145][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:437] [Health Check] Cannot connect to host 127.0.0.1:8080 ssl:default [Connect call failed ('127.0.0.1', 8080)]
+[2026-05-08 07:09:16,485][INFO]: [CSS_Loader] Connected to Steam Browser
+[2026-05-08 07:09:16,495][INFO]: [CSS_Loader] Connected to tab: SharedJSContext
+[2026-05-08 07:09:16,495][INFO]: [CSS_Loader] Connected to tab: Steam Big Picture Mode
+[2026-05-08 07:09:16,499][INFO]: [CSS_Loader] Loaded css at /home/murderfrommars/homebrew/themes/Switch Like Home/shared.css
+[2026-05-08 07:09:16,499][INFO]: [CSS_Loader] Loaded css at /home/murderfrommars/homebrew/themes/Switch Like Home/nofriends.css
+[2026-05-08 07:09:16,500][INFO]: [CSS_Loader] Loaded css at /home/murderfrommars/homebrew/themes/No Hero Gradient/shared.css
+[2026-05-08 07:09:16,500][INFO]: [CSS_Loader] Loaded css at /home/murderfrommars/homebrew/themes/Clean Gameview/shared.css
+[2026-05-08 07:09:16,500][INFO]: [CSS_Loader] Loaded css at /home/murderfrommars/homebrew/themes/Clean Gameview/transparent.css
+[2026-05-08 07:09:16,501][INFO]: [CSS_Loader] Loaded css at /home/murderfrommars/homebrew/themes/Clean Gameview/steamcloud.css
+[2026-05-08 07:09:16,501][INFO]: [CSS_Loader] Loaded css at /home/murderfrommars/homebrew/themes/Clean Gameview/lockedlogo.css
+[2026-05-08 07:09:16,502][INFO]: [CSS_Loader] Loaded css at /home/murderfrommars/homebrew/themes/Colored Toggles/shared.css
+[2026-05-08 07:09:16,503][INFO]: [CSS_Loader] Loaded css at /home/murderfrommars/homebrew/themes/No Home Edge Fade/shared.css
+[2026-05-08 07:09:16,503][INFO]: [CSS_Loader] Loaded css at /home/murderfrommars/homebrew/themes/Colored Compatibility Icons/shared.css
+[2026-05-08 07:09:16,503][INFO]: [CSS_Loader] Loaded css at /home/murderfrommars/homebrew/themes/Colored Compatibility Icons/deckIcon/red.css
+[2026-05-08 07:09:16,503][INFO]: [CSS_Loader] Loaded css at /home/murderfrommars/homebrew/themes/Colored Compatibility Icons/verifiedIcon/red.css
+[2026-05-08 07:09:16,504][INFO]: [CSS_Loader] Loaded css at /home/murderfrommars/homebrew/themes/Colored Compatibility Icons/playableIcon/red.css
+[2026-05-08 07:09:16,504][INFO]: [CSS_Loader] Loaded css at /home/murderfrommars/homebrew/themes/Colored Compatibility Icons/unsupportedIcon/red.css
+[2026-05-08 07:09:16,504][INFO]: [CSS_Loader] Loaded css at /home/murderfrommars/homebrew/themes/Colored Compatibility Icons/unknownIcon/red.css
+[2026-05-08 07:09:16,505][INFO]: [CSS_Loader] Loaded css at /home/murderfrommars/homebrew/themes/Centered Game Text/shared.css
+[2026-05-08 07:09:16,505][INFO]: [CSS_Loader] Loaded css at /home/murderfrommars/homebrew/themes/Gradient Deck UI/CSS/Shared.css
+[2026-05-08 07:09:16,510][INFO]: [CSS_Loader] Loaded css at /home/murderfrommars/homebrew/themes/Gradient Deck UI/CSS/Downloads.css
+[2026-05-08 07:09:16,513][INFO]: [CSS_Loader] Loaded css at /home/murderfrommars/homebrew/themes/Gradient Deck UI/CSS/Friends.css
+[2026-05-08 07:09:16,514][INFO]: [CSS_Loader] Loaded css at /home/murderfrommars/homebrew/themes/Gradient Deck UI/CSS/Gameview.css
+[2026-05-08 07:09:16,516][INFO]: [CSS_Loader] Loaded css at /home/murderfrommars/homebrew/themes/Gradient Deck UI/CSS/ControllerMenus.css
+[2026-05-08 07:09:16,516][INFO]: [CSS_Loader] Loaded css at /home/murderfrommars/homebrew/themes/Gradient Deck UI/CSS/Settings.css
+[2026-05-08 07:09:16,517][INFO]: [CSS_Loader] Loaded css at /home/murderfrommars/homebrew/themes/Gradient Deck UI/CSS/BackgroundVariable.css
+[2026-05-08 07:09:16,517][INFO]: [CSS_Loader] Loaded css at /home/murderfrommars/homebrew/themes/Gradient Deck UI/CSS/MouseHighlights.css
+[2026-05-08 07:09:16,517][INFO]: [CSS_Loader] Loaded css at /home/murderfrommars/homebrew/themes/Gradient Deck UI/ToggleColours/DarkRed.css
+[2026-05-08 07:09:16,518][INFO]: [CSS_Loader] Loaded css at /home/murderfrommars/homebrew/themes/Clean Game Launch/shared.css
+[2026-05-08 07:09:16,518][INFO]: [CSS_Loader] Loaded css at /home/murderfrommars/homebrew/themes/Better Blur/shared.css
+[2026-05-08 07:09:16,518][INFO]: [CSS_Loader] Loaded css at /home/murderfrommars/homebrew/themes/Hero Zoom Eradication/shared.css
+[2026-05-08 07:09:16,522][INFO]: [CSS_Loader] Loaded css at /home/murderfrommars/homebrew/themes/Round/shared.css
+[2026-05-08 07:09:16,522][INFO]: [CSS_Loader] Loaded css at /home/murderfrommars/homebrew/themes/Round/intensity/10px.css
+[2026-05-08 07:09:16,522][INFO]: [CSS_Loader] Loaded css at /home/murderfrommars/homebrew/themes/Round/round-outline.css
+[2026-05-08 07:09:16,523][INFO]: [CSS_Loader] Loaded css at /home/murderfrommars/homebrew/themes/Full Suspend/shared.css
+[2026-05-08 07:09:16,523][INFO]: [CSS_Loader] Loaded css at /home/murderfrommars/homebrew/themes/8bitdo-controller-glyphs/shared.css
+[2026-05-08 07:09:16,523][INFO]: [CSS_Loader] Committing css transaction on Steam Big Picture Mode +40 -0
+[2026-05-08 07:09:21,142][INFO]: [CSS_Loader] Connected to tab: QuickAccess_uid2
+[2026-05-08 07:09:21,142][INFO]: [CSS_Loader] Connected to tab: MainMenu_uid2
+[2026-05-08 07:09:21,143][INFO]: [CSS_Loader] Loaded css at /home/murderfrommars/homebrew/themes/Gradient Deck UI/CSS/QuickAccessMenu.css
+[2026-05-08 07:09:21,144][INFO]: [CSS_Loader] Loaded css at /home/murderfrommars/homebrew/themes/Gradient Deck UI/CSS/SideMenu.css
+[2026-05-08 07:09:21,145][INFO]: [CSS_Loader] Committing css transaction on QuickAccess_uid2 +11 -0
+[2026-05-08 07:09:21,147][INFO]: [CSS_Loader] Committing css transaction on MainMenu_uid2 +11 -0
+[2026-05-08 07:09:26,143][INFO]: [CSS_Loader] Connected to tab: notificationtoasts_uid2
+[2026-05-08 07:09:26,144][INFO]: [CSS_Loader] Loaded css at /home/murderfrommars/homebrew/themes/Gradient Deck UI/CSS/Notifications.css
+[2026-05-08 07:09:26,144][INFO]: [CSS_Loader] Committing css transaction on notificationtoasts_uid2 +2 -0
+[2026-05-08 07:10:01,149][INFO]: [CSS_Loader] Fetching CSS mappings from https://api.deckthemes.com/stable.json
+[2026-05-08 07:10:01,475][INFO]: [CSS_Loader] Fetched css translations from server
+[2026-05-08 07:10:01,489][INFO]: [CSS_Loader] Loaded 49216 css translations from local file
+[2026-05-08 07:10:01,490][INFO]: [CSS_Loader] Loading themes...
+[2026-05-08 07:10:01,492][INFO]: [CSS_Loader] Found theme Gradient Deck UI
+[2026-05-08 07:10:01,492][INFO]: [CSS_Loader] Found theme Switch Like Home
+[2026-05-08 07:10:01,492][INFO]: [CSS_Loader] Found theme No Hero Gradient
+[2026-05-08 07:10:01,492][INFO]: [CSS_Loader] Found theme Clean Gameview
+[2026-05-08 07:10:01,492][INFO]: [CSS_Loader] Found theme Clean Game Launch
+[2026-05-08 07:10:01,492][INFO]: [CSS_Loader] Found theme Better Blur
+[2026-05-08 07:10:01,492][INFO]: [CSS_Loader] Found theme Hero Zoom Eradication
+[2026-05-08 07:10:01,492][INFO]: [CSS_Loader] Found theme Round
+[2026-05-08 07:10:01,492][INFO]: [CSS_Loader] Found theme Colored Toggles
+[2026-05-08 07:10:01,492][INFO]: [CSS_Loader] Found theme handheld-controller-glyphs
+[2026-05-08 07:10:01,493][INFO]: [CSS_Loader] Found theme Full Suspend
+[2026-05-08 07:10:01,493][INFO]: [CSS_Loader] Found theme blurple.profile
+[2026-05-08 07:10:01,493][INFO]: [CSS_Loader] Found theme VerticalVolumeSlider
+[2026-05-08 07:10:01,493][INFO]: [CSS_Loader] Found theme Pip-Boy
+[2026-05-08 07:10:01,493][INFO]: [CSS_Loader] Found theme No Home Edge Fade
+[2026-05-08 07:10:01,493][INFO]: [CSS_Loader] Found theme Colored Compatibility Icons
+[2026-05-08 07:10:01,493][INFO]: [CSS_Loader] Found theme 8bitdo-controller-glyphs
+[2026-05-08 07:10:01,494][INFO]: [CSS_Loader] Found theme Center Home Layout
+[2026-05-08 07:10:01,494][INFO]: [CSS_Loader] Found theme Centered Game Text
+[2026-05-08 07:10:01,494][INFO]: [CSS_Loader] {'Gradient Deck UI': -1, 'Clean Gameview': -3, 'Switch Like Home': -3, 'No Hero Gradient': -3, 'Clean Game Launch': -1, 'Better Blur': -1, 'Hero Zoom Eradication': -1, 'Round': -1, 'Colored Toggles': -2, 'handheld-controller-glyphs': 0, 'Full Suspend': -1, 'blurple.profile': 0, '8bitdo-controller-glyphs': -1, 'Centered Game Text': -2, 'Colored Compatibility Icons': -2, 'No Home Edge Fade': -2, 'VerticalVolumeSlider': 0, 'Pip-Boy': 0, 'Center Home Layout': 0}
+[2026-05-08 07:10:01,494][INFO]: [CSS_Loader] Loading theme Switch Like Home
+[2026-05-08 07:10:01,494][INFO]: [CSS_Loader] Injecting theme 'Switch Like Home'
+[2026-05-08 07:10:01,494][INFO]: [CSS_Loader] Loaded css at /home/murderfrommars/homebrew/themes/Switch Like Home/shared.css
+[2026-05-08 07:10:01,494][INFO]: [CSS_Loader] Injecting patch 'No Friends' of theme 'Switch Like Home'
+[2026-05-08 07:10:01,494][INFO]: [CSS_Loader] Loaded css at /home/murderfrommars/homebrew/themes/Switch Like Home/nofriends.css
+[2026-05-08 07:10:01,495][INFO]: [CSS_Loader] Injecting patch 'Lift Hero' of theme 'Switch Like Home'
+[2026-05-08 07:10:01,495][INFO]: [CSS_Loader] Loading theme No Hero Gradient
+[2026-05-08 07:10:01,495][INFO]: [CSS_Loader] Injecting theme 'No Hero Gradient'
+[2026-05-08 07:10:01,495][INFO]: [CSS_Loader] Loaded css at /home/murderfrommars/homebrew/themes/No Hero Gradient/shared.css
+[2026-05-08 07:10:01,496][INFO]: [CSS_Loader] Loading theme Clean Gameview
+[2026-05-08 07:10:01,496][INFO]: [CSS_Loader] Injecting theme 'Clean Gameview'
+[2026-05-08 07:10:01,496][INFO]: [CSS_Loader] Loaded css at /home/murderfrommars/homebrew/themes/Clean Gameview/shared.css
+[2026-05-08 07:10:01,497][INFO]: [CSS_Loader] Injecting patch 'Play Bar Style' of theme 'Clean Gameview'
+[2026-05-08 07:10:01,497][INFO]: [CSS_Loader] Loaded css at /home/murderfrommars/homebrew/themes/Clean Gameview/transparent.css
+[2026-05-08 07:10:01,497][INFO]: [CSS_Loader] Injecting patch 'Alignment' of theme 'Clean Gameview'
+[2026-05-08 07:10:01,497][INFO]: [CSS_Loader] Injecting patch 'Show Steam Cloud' of theme 'Clean Gameview'
+[2026-05-08 07:10:01,497][INFO]: [CSS_Loader] Loaded css at /home/murderfrommars/homebrew/themes/Clean Gameview/steamcloud.css
+[2026-05-08 07:10:01,498][INFO]: [CSS_Loader] Injecting patch 'Ignore Footer' of theme 'Clean Gameview'
+[2026-05-08 07:10:01,498][INFO]: [CSS_Loader] Injecting patch 'Lock Logo' of theme 'Clean Gameview'
+[2026-05-08 07:10:01,499][INFO]: [CSS_Loader] Loaded css at /home/murderfrommars/homebrew/themes/Clean Gameview/lockedlogo.css
+[2026-05-08 07:10:01,499][INFO]: [CSS_Loader] Loading theme Colored Toggles
+[2026-05-08 07:10:01,499][INFO]: [CSS_Loader] Injecting theme 'Colored Toggles'
+[2026-05-08 07:10:01,500][INFO]: [CSS_Loader] Loaded css at /home/murderfrommars/homebrew/themes/Colored Toggles/shared.css
+[2026-05-08 07:10:01,500][INFO]: [CSS_Loader] Injecting patch 'Theme Color' of theme 'Colored Toggles'
+[2026-05-08 07:10:01,502][INFO]: [CSS_Loader] Loading theme No Home Edge Fade
+[2026-05-08 07:10:01,502][INFO]: [CSS_Loader] Injecting theme 'No Home Edge Fade'
+[2026-05-08 07:10:01,502][INFO]: [CSS_Loader] Loaded css at /home/murderfrommars/homebrew/themes/No Home Edge Fade/shared.css
+[2026-05-08 07:10:01,503][INFO]: [CSS_Loader] Loading theme Colored Compatibility Icons
+[2026-05-08 07:10:01,503][INFO]: [CSS_Loader] Injecting theme 'Colored Compatibility Icons'
+[2026-05-08 07:10:01,503][INFO]: [CSS_Loader] Loaded css at /home/murderfrommars/homebrew/themes/Colored Compatibility Icons/shared.css
+[2026-05-08 07:10:01,504][INFO]: [CSS_Loader] Injecting patch 'Deck Icon Color' of theme 'Colored Compatibility Icons'
+[2026-05-08 07:10:01,504][INFO]: [CSS_Loader] Loaded css at /home/murderfrommars/homebrew/themes/Colored Compatibility Icons/deckIcon/red.css
+[2026-05-08 07:10:01,504][INFO]: [CSS_Loader] Injecting patch 'Verified Icon Color' of theme 'Colored Compatibility Icons'
+[2026-05-08 07:10:01,504][INFO]: [CSS_Loader] Loaded css at /home/murderfrommars/homebrew/themes/Colored Compatibility Icons/verifiedIcon/red.css
+[2026-05-08 07:10:01,505][INFO]: [CSS_Loader] Injecting patch 'Playable Icon Color' of theme 'Colored Compatibility Icons'
+[2026-05-08 07:10:01,505][INFO]: [CSS_Loader] Loaded css at /home/murderfrommars/homebrew/themes/Colored Compatibility Icons/playableIcon/red.css
+[2026-05-08 07:10:01,505][INFO]: [CSS_Loader] Injecting patch 'Unsupported Icon Color' of theme 'Colored Compatibility Icons'
+[2026-05-08 07:10:01,505][INFO]: [CSS_Loader] Loaded css at /home/murderfrommars/homebrew/themes/Colored Compatibility Icons/unsupportedIcon/red.css
+[2026-05-08 07:10:01,506][INFO]: [CSS_Loader] Injecting patch 'Unknown Icon Color' of theme 'Colored Compatibility Icons'
+[2026-05-08 07:10:01,506][INFO]: [CSS_Loader] Loaded css at /home/murderfrommars/homebrew/themes/Colored Compatibility Icons/unknownIcon/red.css
+[2026-05-08 07:10:01,507][INFO]: [CSS_Loader] Loading theme Centered Game Text
+[2026-05-08 07:10:01,507][INFO]: [CSS_Loader] Injecting theme 'Centered Game Text'
+[2026-05-08 07:10:01,507][INFO]: [CSS_Loader] Loaded css at /home/murderfrommars/homebrew/themes/Centered Game Text/shared.css
+[2026-05-08 07:10:01,507][INFO]: [CSS_Loader] Loading theme Gradient Deck UI
+[2026-05-08 07:10:01,508][INFO]: [CSS_Loader] Injecting theme 'Gradient Deck UI'
+[2026-05-08 07:10:01,508][INFO]: [CSS_Loader] Loaded css at /home/murderfrommars/homebrew/themes/Gradient Deck UI/CSS/Shared.css
+[2026-05-08 07:10:01,509][INFO]: [CSS_Loader] Loaded css at /home/murderfrommars/homebrew/themes/Gradient Deck UI/CSS/Downloads.css
+[2026-05-08 07:10:01,510][INFO]: [CSS_Loader] Loaded css at /home/murderfrommars/homebrew/themes/Gradient Deck UI/CSS/Friends.css
+[2026-05-08 07:10:01,510][INFO]: [CSS_Loader] Loaded css at /home/murderfrommars/homebrew/themes/Gradient Deck UI/CSS/Gameview.css
+[2026-05-08 07:10:01,511][INFO]: [CSS_Loader] Loaded css at /home/murderfrommars/homebrew/themes/Gradient Deck UI/CSS/ControllerMenus.css
+[2026-05-08 07:10:01,511][INFO]: [CSS_Loader] Loaded css at /home/murderfrommars/homebrew/themes/Gradient Deck UI/CSS/Settings.css
+[2026-05-08 07:10:01,512][INFO]: [CSS_Loader] Loaded css at /home/murderfrommars/homebrew/themes/Gradient Deck UI/CSS/BackgroundVariable.css
+[2026-05-08 07:10:01,512][INFO]: [CSS_Loader] Loaded css at /home/murderfrommars/homebrew/themes/Gradient Deck UI/CSS/QuickAccessMenu.css
+[2026-05-08 07:10:01,513][INFO]: [CSS_Loader] Loaded css at /home/murderfrommars/homebrew/themes/Gradient Deck UI/CSS/SideMenu.css
+[2026-05-08 07:10:01,513][INFO]: [CSS_Loader] Loaded css at /home/murderfrommars/homebrew/themes/Gradient Deck UI/CSS/Notifications.css
+[2026-05-08 07:10:01,514][INFO]: [CSS_Loader] Loaded css at /home/murderfrommars/homebrew/themes/Gradient Deck UI/CSS/MouseHighlights.css
+[2026-05-08 07:10:01,514][INFO]: [CSS_Loader] Injecting patch 'Home Background' of theme 'Gradient Deck UI'
+[2026-05-08 07:10:01,515][INFO]: [CSS_Loader] Injecting patch 'Library Background' of theme 'Gradient Deck UI'
+[2026-05-08 07:10:01,515][INFO]: [CSS_Loader] Injecting patch 'Lockscreen Background' of theme 'Gradient Deck UI'
+[2026-05-08 07:10:01,515][INFO]: [CSS_Loader] Injecting patch 'Coloured Toggles' of theme 'Gradient Deck UI'
+[2026-05-08 07:10:01,515][INFO]: [CSS_Loader] Loaded css at /home/murderfrommars/homebrew/themes/Gradient Deck UI/ToggleColours/DarkRed.css
+[2026-05-08 07:10:01,516][INFO]: [CSS_Loader] Loading theme Clean Game Launch
+[2026-05-08 07:10:01,516][INFO]: [CSS_Loader] Injecting theme 'Clean Game Launch'
+[2026-05-08 07:10:01,516][INFO]: [CSS_Loader] Loaded css at /home/murderfrommars/homebrew/themes/Clean Game Launch/shared.css
+[2026-05-08 07:10:01,517][INFO]: [CSS_Loader] Loading theme Better Blur
+[2026-05-08 07:10:01,517][INFO]: [CSS_Loader] Injecting theme 'Better Blur'
+[2026-05-08 07:10:01,517][INFO]: [CSS_Loader] Loaded css at /home/murderfrommars/homebrew/themes/Better Blur/shared.css
+[2026-05-08 07:10:01,517][INFO]: [CSS_Loader] Injecting patch 'Blur Strength' of theme 'Better Blur'
+[2026-05-08 07:10:01,518][INFO]: [CSS_Loader] Injecting patch 'Opacity' of theme 'Better Blur'
+[2026-05-08 07:10:01,518][INFO]: [CSS_Loader] Loading theme Hero Zoom Eradication
+[2026-05-08 07:10:01,518][INFO]: [CSS_Loader] Injecting theme 'Hero Zoom Eradication'
+[2026-05-08 07:10:01,518][INFO]: [CSS_Loader] Loaded css at /home/murderfrommars/homebrew/themes/Hero Zoom Eradication/shared.css
+[2026-05-08 07:10:01,519][INFO]: [CSS_Loader] Loading theme Round
+[2026-05-08 07:10:01,519][INFO]: [CSS_Loader] Injecting theme 'Round'
+[2026-05-08 07:10:01,519][INFO]: [CSS_Loader] Loaded css at /home/murderfrommars/homebrew/themes/Round/shared.css
+[2026-05-08 07:10:01,520][INFO]: [CSS_Loader] Injecting patch 'Intensity' of theme 'Round'
+[2026-05-08 07:10:01,520][INFO]: [CSS_Loader] Loaded css at /home/murderfrommars/homebrew/themes/Round/intensity/10px.css
+[2026-05-08 07:10:01,521][INFO]: [CSS_Loader] Injecting patch 'Outlines' of theme 'Round'
+[2026-05-08 07:10:01,521][INFO]: [CSS_Loader] Loaded css at /home/murderfrommars/homebrew/themes/Round/round-outline.css
+[2026-05-08 07:10:01,522][INFO]: [CSS_Loader] Loading theme Full Suspend
+[2026-05-08 07:10:01,522][INFO]: [CSS_Loader] Injecting theme 'Full Suspend'
+[2026-05-08 07:10:01,522][INFO]: [CSS_Loader] Loaded css at /home/murderfrommars/homebrew/themes/Full Suspend/shared.css
+[2026-05-08 07:10:01,523][INFO]: [CSS_Loader] Loading theme 8bitdo-controller-glyphs
+[2026-05-08 07:10:01,523][INFO]: [CSS_Loader] Injecting theme '8bitdo-controller-glyphs'
+[2026-05-08 07:10:01,523][INFO]: [CSS_Loader] Loaded css at /home/murderfrommars/homebrew/themes/8bitdo-controller-glyphs/shared.css
+[2026-05-08 07:10:01,524][INFO]: [CSS_Loader] Loading theme handheld-controller-glyphs
+[2026-05-08 07:10:01,524][INFO]: [CSS_Loader] Loading theme blurple.profile
+[2026-05-08 07:10:01,524][INFO]: [CSS_Loader] Injecting theme 'blurple.profile'
+[2026-05-08 07:10:01,524][INFO]: [CSS_Loader] Loading theme VerticalVolumeSlider
+[2026-05-08 07:10:01,524][INFO]: [CSS_Loader] Loading theme Pip-Boy
+[2026-05-08 07:10:01,524][INFO]: [CSS_Loader] Loading theme Center Home Layout
+[2026-05-08 07:10:01,525][INFO]: [CSS_Loader] Committing css transaction on Steam Big Picture Mode +40 -0
+[2026-05-08 07:10:01,525][INFO]: [CSS_Loader] Committing css transaction on QuickAccess_uid2 +11 -0
+[2026-05-08 07:10:01,526][INFO]: [CSS_Loader] Committing css transaction on MainMenu_uid2 +11 -0
+[2026-05-08 07:10:01,526][INFO]: [CSS_Loader] Committing css transaction on notificationtoasts_uid2 +2 -0
+[2026-05-08 07:53:10,705][INFO]: [CSS_Loader] Disconnected from tab: MainMenu_uid2
+[2026-05-08 07:53:10,709][INFO]: [CSS_Loader] Disconnected from tab: QuickAccess_uid2
+[2026-05-08 07:53:10,716][INFO]: [CSS_Loader] Disconnected from tab: notificationtoasts_uid2
+[2026-05-08 07:53:12,177][INFO]: [CSS_Loader] Disconnected from tab: SharedJSContext
+[2026-05-08 07:53:15,615][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:437] [Health Check] Cannot connect to host 127.0.0.1:8080 ssl:default [Connect call failed ('127.0.0.1', 8080)]
+[2026-05-08 07:53:18,618][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:437] [Health Check] Cannot connect to host 127.0.0.1:8080 ssl:default [Connect call failed ('127.0.0.1', 8080)]
+[2026-05-08 07:53:21,620][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:437] [Health Check] Cannot connect to host 127.0.0.1:8080 ssl:default [Connect call failed ('127.0.0.1', 8080)]
+[2026-05-08 07:53:24,884][INFO]: [CSS_Loader] Connected to Steam Browser
+[2026-05-08 07:53:24,894][INFO]: [CSS_Loader] Connected to tab: Steam Big Picture Mode
+[2026-05-08 07:53:24,894][INFO]: [CSS_Loader] Connected to tab: SharedJSContext
+[2026-05-08 07:53:24,904][INFO]: [CSS_Loader] Committing css transaction on Steam Big Picture Mode +40 -0
+[2026-05-08 07:53:27,639][INFO]: [CSS_Loader] Connected to tab: QuickAccess_uid2
+[2026-05-08 07:53:27,639][INFO]: [CSS_Loader] Connected to tab: MainMenu_uid2
+[2026-05-08 07:53:27,653][INFO]: [CSS_Loader] Committing css transaction on QuickAccess_uid2 +11 -0
+[2026-05-08 07:53:27,655][INFO]: [CSS_Loader] Committing css transaction on MainMenu_uid2 +11 -0
+[2026-05-08 07:53:32,619][INFO]: [CSS_Loader] Connected to tab: notificationtoasts_uid2
+[2026-05-08 07:53:32,620][INFO]: [CSS_Loader] Committing css transaction on notificationtoasts_uid2 +2 -0
+[2026-05-08 08:03:23,370][INFO]: [CSS_Loader] Disconnected from tab: MainMenu_uid2
+[2026-05-08 08:03:23,374][INFO]: [CSS_Loader] Disconnected from tab: QuickAccess_uid2
+[2026-05-08 08:03:23,383][INFO]: [CSS_Loader] Disconnected from tab: notificationtoasts_uid2
+[2026-05-08 08:03:24,775][INFO]: [CSS_Loader] Disconnected from tab: SharedJSContext
+[2026-05-08 08:03:28,532][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:437] [Health Check] Cannot connect to host 127.0.0.1:8080 ssl:default [Connect call failed ('127.0.0.1', 8080)]
+[2026-05-08 08:03:31,537][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:437] [Health Check] Cannot connect to host 127.0.0.1:8080 ssl:default [Connect call failed ('127.0.0.1', 8080)]
+[2026-05-08 08:03:34,542][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:437] [Health Check] Cannot connect to host 127.0.0.1:8080 ssl:default [Connect call failed ('127.0.0.1', 8080)]
+[2026-05-08 08:03:37,547][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:437] [Health Check] Cannot connect to host 127.0.0.1:8080 ssl:default [Connect call failed ('127.0.0.1', 8080)]
+[2026-05-08 08:03:40,550][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:437] [Health Check] Cannot connect to host 127.0.0.1:8080 ssl:default [Connect call failed ('127.0.0.1', 8080)]
+[2026-05-08 08:03:43,553][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:437] [Health Check] Cannot connect to host 127.0.0.1:8080 ssl:default [Connect call failed ('127.0.0.1', 8080)]
+[2026-05-08 08:03:46,557][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:437] [Health Check] Cannot connect to host 127.0.0.1:8080 ssl:default [Connect call failed ('127.0.0.1', 8080)]
+[2026-05-08 08:03:49,560][INFO]: [CSS_Loader] Connected to Steam Browser
+[2026-05-08 08:03:49,561][INFO]: [CSS_Loader] Connected to tab: SharedJSContext
+[2026-05-08 08:03:52,962][INFO]: [CSS_Loader] Connected to tab: QuickAccess_uid2
+[2026-05-08 08:03:52,962][INFO]: [CSS_Loader] Connected to tab: Steam Big Picture Mode
+[2026-05-08 08:03:52,962][INFO]: [CSS_Loader] Connected to tab: MainMenu_uid2
+[2026-05-08 08:03:52,964][INFO]: [CSS_Loader] Committing css transaction on QuickAccess_uid2 +11 -0
+[2026-05-08 08:03:52,971][INFO]: [CSS_Loader] Committing css transaction on Steam Big Picture Mode +40 -0
+[2026-05-08 08:03:52,973][INFO]: [CSS_Loader] Committing css transaction on MainMenu_uid2 +11 -0
+[2026-05-08 08:04:02,967][INFO]: [CSS_Loader] Connected to tab: notificationtoasts_uid2
+[2026-05-08 08:04:02,969][INFO]: [CSS_Loader] Committing css transaction on notificationtoasts_uid2 +2 -0
+[2026-05-08 08:18:31,625][INFO]: [CSS_Loader] Disconnected from tab: MainMenu_uid2
+[2026-05-08 08:18:31,629][INFO]: [CSS_Loader] Disconnected from tab: QuickAccess_uid2
+[2026-05-08 08:18:31,634][INFO]: [CSS_Loader] Disconnected from tab: notificationtoasts_uid2
+[2026-05-08 08:18:32,652][INFO]: [CSS_Loader] Disconnected from tab: SharedJSContext
+[2026-05-08 08:18:36,465][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:437] [Health Check] Cannot connect to host 127.0.0.1:8080 ssl:default [Connect call failed ('127.0.0.1', 8080)]
+[2026-05-08 08:18:39,468][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:437] [Health Check] Cannot connect to host 127.0.0.1:8080 ssl:default [Connect call failed ('127.0.0.1', 8080)]
+[2026-05-08 08:18:42,471][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:437] [Health Check] Cannot connect to host 127.0.0.1:8080 ssl:default [Connect call failed ('127.0.0.1', 8080)]
+[2026-05-08 08:18:45,478][INFO]: [CSS_Loader] Connected to Steam Browser
+[2026-05-08 08:18:45,482][INFO]: [CSS_Loader] Connected to tab: SharedJSContext
+[2026-05-08 08:18:48,449][INFO]: [CSS_Loader] Connected to tab: QuickAccess_uid2
+[2026-05-08 08:18:48,450][INFO]: [CSS_Loader] Connected to tab: Steam Big Picture Mode
+[2026-05-08 08:18:48,450][INFO]: [CSS_Loader] Connected to tab: MainMenu_uid2
+[2026-05-08 08:18:48,457][INFO]: [CSS_Loader] Committing css transaction on QuickAccess_uid2 +11 -0
+[2026-05-08 08:18:48,471][INFO]: [CSS_Loader] Committing css transaction on Steam Big Picture Mode +40 -0
+[2026-05-08 08:18:48,473][INFO]: [CSS_Loader] Committing css transaction on MainMenu_uid2 +11 -0
+[2026-05-08 08:18:58,454][INFO]: [CSS_Loader] Connected to tab: notificationtoasts_uid2
+[2026-05-08 08:18:58,456][INFO]: [CSS_Loader] Committing css transaction on notificationtoasts_uid2 +2 -0
+[2026-05-08 08:43:09,800][INFO]: [CSS_Loader] Disconnected from tab: MainMenu_uid2
+[2026-05-08 08:43:09,801][INFO]: [CSS_Loader] Disconnected from tab: QuickAccess_uid2
+[2026-05-08 08:43:09,802][INFO]: [CSS_Loader] Disconnected from tab: notificationtoasts_uid2
+[2026-05-08 08:43:11,092][INFO]: [CSS_Loader] Disconnected from tab: SharedJSContext
+[2026-05-08 08:43:14,597][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:437] [Health Check] Cannot connect to host 127.0.0.1:8080 ssl:default [Connect call failed ('127.0.0.1', 8080)]
+[2026-05-08 08:43:17,601][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:437] [Health Check] Cannot connect to host 127.0.0.1:8080 ssl:default [Connect call failed ('127.0.0.1', 8080)]
+[2026-05-08 08:43:20,603][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:437] [Health Check] Cannot connect to host 127.0.0.1:8080 ssl:default [Connect call failed ('127.0.0.1', 8080)]
+[2026-05-08 08:43:23,608][INFO]: [CSS_Loader] Connected to Steam Browser
+[2026-05-08 08:43:23,614][INFO]: [CSS_Loader] Connected to tab: SharedJSContext
+[2026-05-08 08:44:16,180][INFO]: [CSS_Loader] Disconnected from tab: SharedJSContext
+[2026-05-08 08:44:19,248][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:437] [Health Check] Cannot connect to host 127.0.0.1:8080 ssl:default [Connect call failed ('127.0.0.1', 8080)]
+[2026-05-08 08:44:22,250][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:437] [Health Check] Cannot connect to host 127.0.0.1:8080 ssl:default [Connect call failed ('127.0.0.1', 8080)]
+[2026-05-08 08:44:25,252][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:437] [Health Check] Cannot connect to host 127.0.0.1:8080 ssl:default [Connect call failed ('127.0.0.1', 8080)]
+[2026-05-08 08:44:29,338][INFO]: [CSS_Loader] Connected to Steam Browser
+[2026-05-08 08:44:29,350][INFO]: [CSS_Loader] Committing css transaction on about:blank?createflags=6292754&minwidth=853&minheight=534&pid=0&browser=-1&browserType=3&useragent=Valve Steam Gamepad +40 -0
+[2026-05-08 08:44:29,350][INFO]: [CSS_Loader] Connected to tab: Steam Big Picture Mode
+[2026-05-08 08:44:29,350][INFO]: [CSS_Loader] Connected to tab: SharedJSContext
+[2026-05-08 08:44:29,360][INFO]: [CSS_Loader] Committing css transaction on Steam Big Picture Mode +40 -0
+[2026-05-08 08:44:34,325][INFO]: [CSS_Loader] Connected to tab: QuickAccess_uid2
+[2026-05-08 08:44:34,325][INFO]: [CSS_Loader] Connected to tab: MainMenu_uid2
+[2026-05-08 08:44:34,327][INFO]: [CSS_Loader] Committing css transaction on QuickAccess_uid2 +11 -0
+[2026-05-08 08:44:34,329][INFO]: [CSS_Loader] Committing css transaction on MainMenu_uid2 +11 -0
+[2026-05-08 08:44:39,327][INFO]: [CSS_Loader] Connected to tab: notificationtoasts_uid2
+[2026-05-08 08:44:39,328][INFO]: [CSS_Loader] Committing css transaction on notificationtoasts_uid2 +2 -0

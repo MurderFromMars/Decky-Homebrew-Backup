@@ -1,0 +1,765 @@
+/* Friends Chat Background */
+.gamepadui_BasicHome_3LYP1.gamepadui_OpaqueBackground_b084m {
+    background: radial-gradient(155.42% 100% at 0% 0%, var(--GradientDeckUI-ColourMidtone_Low) 0 0%, var(--GradientDeckUI-ColourDark_High) 10%, #000000 100%);
+}
+/* Friends List Box Top */
+.TabPanelHeader {
+    background: var(--GradientDeckUI-ColourMidtone_Low);
+    opacity: 1;
+}
+/* Friends List Box Top Interior */
+.FriendsListSteamDeckTabs {
+    background: var(--GradientDeckUI-ColourMidtone_Low);
+}
+/* Friends List Box */
+.FriendsListTabPanelContainer {
+    background: var(--GradientDeckUI-ColourDark_Mid);
+    opacity: 1;
+}
+/* Friends List Favourites Friends Menu Highlighted */
+.favoriteElement.gpfocuswithin {
+    background: var(--GradientDeckUI-ColourLight_Low);
+    animation:none;
+}
+/* Friends List Highlighted */
+.friendStatusHover.gpfocuswithin {
+    background: var(--GradientDeckUI-ColourLight_Low);
+    color: var(--GradientDeckUI-TextColour);
+    animation: none;
+}
+/* Friends List Favourites Friends Menu Ingame Options */
+.contextMenuUnselectable.GamepadMode, .GamepadMode .contextMenuUnselectable, .contextMenuUnselectable.disabled.GamepadMode, .GamepadMode .contextMenuUnselectable.disabled, .contextMenuGameTitle.GamepadMode, .GamepadMode .contextMenuGameTitle, .contextMenuBroadcast.GamepadMode, .GamepadMode .contextMenuBroadcast, .contextMenuGameOptions.GamepadMode, .GamepadMode .contextMenuGameOptions {
+    background: var(--GradientDeckUI-ColourDark_High);
+    border: var(--GradientDeckUI-ColourMidtone_High);
+}
+
+/* Friends List Friend Invite Notification */
+.GamepadMode.friendlist .TabPanelHeader .FriendsInvitesButton .PendingInviteCount {
+    background-color: var(--GradientDeckUI-ColourLight_Mid);
+    color: var(--GradientDeckUI-TextColour);
+}
+/* Friends List Friend Invite Notification Highlighted */
+.GamepadMode.friendlist .TabPanelHeader .FriendsInvitesButton.gpfocus .PendingInviteCount {
+    color: var(--GradientDeckUI-TextColour);
+}
+/* Friends List Friend Invite Notification Page Background */
+.friendinvites_InvitesList_3i8Fo {
+    background: radial-gradient(155.42% 100% at 0% 0%, var(--GradientDeckUI-ColourMidtone_Low) 0 0%, var(--GradientDeckUI-ColourDark_High) 10%, #000000 100%);
+}
+/* Friends List Friend Invite Notification Page Friend Code Box Background */
+.friendinvites_FriendCodeSection_39nte .friendinvites_FriendCode_27408 {
+    background-color: var(--GradientDeckUI-ColourMidtone_Mid);
+}
+/* Friends List Friend Invite Notification Page Friend Code Box Text*/
+.friendinvites_FriendCodeSection_39nte .friendinvites_Code_1-bTQ {
+    color: var(--GradientDeckUI-ColourLight_High);
+}
+/* Friends List Friend Invite Notification Page Friend Highlighted */
+.friendinvites_InvitesRow_35_aF.gpfocuswithin {
+    background-color: var(--GradientDeckUI-ColourMidtone_Mid);
+}
+/* Friends List Friend Invite Notification Page Lines */
+.DialogHBar {
+    background: var(--GradientDeckUI-ColourLight_High);
+}
+
+/* Friends List Friend Message Notification Highlighted */
+.friendslist_RecentChatIcon_2mQc_ .friendslist_UnreadAlert_1RSzq.GamepadMode, .GamepadMode .friendslist_RecentChatIcon_2mQc_ .friendslist_UnreadAlert_1RSzq {
+    background: var(--GradientDeckUI-ColourLight_High);
+    box-shadow: 0 0 8px 1px var(--GradientDeckUI-ColourLight_Mid);
+    color: var(--GradientDeckUI-TextColour);
+}
+/* Friends List Friend Message Notification Highlighted Recent Chat */
+.ChatRoomListGroupItem .FriendMessageCount.GamepadMode, .GamepadMode .ChatRoomListGroupItem .FriendMessageCount, .unreadFriend .FriendMessageCount.GamepadMode, .GamepadMode .unreadFriend .FriendMessageCount {
+    background: var(--GradientDeckUI-ColourLight_High);
+    box-shadow: 0 0 14px 1px var(--GradientDeckUI-ColourLight_Mid);
+    color: var(--GradientDeckUI-TextColour);
+}
+
+/* Friends List Favourites Friends Menu Ingame Selected */
+.friendStatusHover.ingame:hover, .friendStatusHover.ingame.Friend_ContextMenuActive {
+    background-color: var(--GradientDeckUI-ColourMidtone_Low);
+}
+
+/* Friends List Favourites Friends Offline Menu Selected */
+.friendStatusHover.offline:hover, .friendStatusHover.offline.Friend_ContextMenuActive {
+    background-color: var(--GradientDeckUI-ColourMidtone_Low);
+}
+/* Friends List Favourites Friends Online Menu Selected */
+.friendStatusHover.online:hover, .friendStatusHover.online.Friend_ContextMenuActive {
+    background-color: var(--GradientDeckUI-ColourMidtone_Low);
+}
+
+/* Friends Chat Box */
+.multiChatDialog.GamepadMode.Panel {
+    background: radial-gradient( var(--GradientDeckUI-ColourDark_High)15%, rgb(0,0,0));
+}
+/* Friends Chat Box Overlay*/
+.ChatHistoryContainer.gpfocus .ChatHistorySelector {
+    background: radial-gradient(var(--GradientDeckUI-ColourLight_High), #000000);
+    opacity: 0.1;
+}
+/* Friends Chat Controls Ui Box */
+.gamepaddialog_ModalPosition_30VHl>.gamepaddialog_GamepadDialogContent_3joNk {
+    background-color: var(--GradientDeckUI-ColourDark_High);
+    border: 2px solid var(--GradientDeckUI-ColourMidtone_High);
+}
+/* Friends Group Chat Members Box Search Box */
+.friendSearchInput[type=text].GamepadMode, .friendSearchInput[type=text].GamepadMode:not(.disabled):not(.gpfocus):hover, .GamepadMode .friendSearchInput[type=text], .GamepadMode .friendSearchInput[type=text]:not(.disabled):not(.gpfocus):hover {
+    background: var(--GradientDeckUI-ColourLight_Low);
+}
+/* Friends Group Chat Members Box Search Box Highlighted */
+.friendSearchInput[type=text].GamepadMode.gpfocus, .friendSearchInput[type=text].GamepadMode.gpfocus:hover, .GamepadMode .friendSearchInput[type=text].gpfocus, .GamepadMode .friendSearchInput[type=text].gpfocus:hover {
+    background: var(--GradientDeckUI-ColourLight_High);
+    color: var(--GradientDeckUI-TextColour);
+}
+/* Friends Group Chat Members Box Friends List Highlighted */
+.chatRoomMembers.groupMemberList .chatroomBucket_regular.gpfocus {
+    animation-name: none;
+    background: var(--GradientDeckUI-ColourLight_High);
+}
+/* Friends Group Chat Channels List Highlighted */
+.DialogContent_InnerWidth .chatRoomVoiceChannel.gpfocus, .DialogContent_InnerWidth .chatRoomTextChannel.gpfocus {
+    animation-name: none;
+    background: var(--GradientDeckUI-ColourLight_High);
+}
+/* Friends Group Chat Voice Channels List Highlighted */
+.chatroom_ManageVoiceChannels_ojO_e .chatroom_AddVoiceChannelBtn_1t6E6.gpfocus,
+.quickaccessvoicecontrolssteamdeck_GroupRoomContainer_2MbsP.gpfocus {
+    animation-name: none;
+    background: var(--GradientDeckUI-ColourLight_High);
+}
+/* Friends Group Chat Voice Channels List Border */
+.quickaccessvoicecontrolssteamdeck_GroupRoomContainer_2MbsP.quickaccessvoicecontrolssteamdeck_ActiveVoiceRoom_xHmjh {
+    border: 2px solid var(--GradientDeckUI-ColourLight_Mid);
+}
+/* Friends Group Chat Voice Channels List Voice Icon */
+.quickaccessvoicecontrolssteamdeck_GroupRoomContainer_2MbsP.quickaccessvoicecontrolssteamdeck_ActiveVoiceRoom_xHmjh.quickaccessvoicecontrolssteamdeck_UserInRoom_1hpKh .quickaccessvoicecontrolssteamdeck_RoomHeader_1lbdO .SVGIcon_Button.SVGIcon_VoiceRoom {
+    color: var(--TextColour);
+}
+/* Friends Group Chat Voice Channels List Voice Gradient */
+.quickaccessvoicecontrolssteamdeck_GroupRoomContainer_2MbsP.quickaccessvoicecontrolssteamdeck_UserInRoom_1hpKh .quickaccessvoicecontrolssteamdeck_RoomHeader_1lbdO:after {
+    background: radial-gradient(84% 84% at 24% 24%, var(--GradientDeckUI-ColourLight_High), var(--GradientDeckUI-ColourLight_Mid) 20%, var(--GradientDeckUI-ColourLight_Low) 40%, rgba(0, 0, 0, 0) 60%);
+}
+/* Friends Group Chat Voice Channels List Inactive */
+.quickaccessvoicecontrolssteamdeck_GroupRoomContainer_2MbsP.gpfocus {
+    animation-name: none;
+    background: var(--GradientDeckUI-ColourLight_Low);
+}
+/* Friends Group Chat Add Friends List Search Bar Highlighted */
+.GamepadMode.ChatRoomGroupInviteDialog ._DialogInputContainer.Active {
+    background-color: var(--GradientDeckUI-ColourLight_Mid);
+}
+/* Friends Group Chat Add Friends List Search Bar Highlighted Text */
+.GamepadMode.ChatRoomGroupInviteDialog ._DialogInputContainer.Active .DialogListBuilderInput_Input.DialogInputPlaceholder {
+    color: var(--GradientDeckUI-TextColour);
+}
+/* Friends Group Chat Add Friends List Search Bar Inactive */
+.DialogListBuilderInput ._DialogInputContainer {
+    background: var(--GradientDeckUI-ColourLight_Low);
+}
+/* Friends Group Chat Add Friends List Highlighted */
+.FriendPicker .FriendPickerFriendList.GamepadMode.gpfocus, .GamepadMode .FriendPicker .FriendPickerFriendList.gpfocus {
+    background: var(--GradientDeckUI-ColourLight_Mid);
+}
+/* Friends Group Chat Add Friends List Interior Highlighted */
+.FriendPicker_SuggestedFriend.gpfocus .friend {
+    animation-name: none;
+    background: var(--GradientDeckUI-ColourLight_High);
+}
+/* Friends Group Chat Notifications Highlighted */
+.gamepadcontextmenu_contextMenuItem_1sdvo.gamepadcontextmenu_Focused_X813r {
+    background: var(--GradientDeckUI-ColourLight_High);
+    color: var(--GradientDeckUI-TextColour);
+}
+/* Friends Group Chat Notifications Active */
+.gamepadcontextmenu_contextMenuItem_1sdvo.gamepadcontextmenu_Selected_1PnET {
+    background: var(--GradientDeckUI-ColourLight_Low);
+}
+/* Friends Group Chat Notifications Inactive */
+.gamepadcontextmenu_contextMenuItem_1sdvo {
+    background: var(--GradientDeckUI-ColourMidtone_High);
+}
+/* Friends Group Chat Edit Group Settings Menu Description Box */
+.gamepaddialog_BasicTextInput_3GCBi, .gamepaddialog_BasicTextInput_3GCBi:not(.disabled):not(.gpfocus):hover {
+    background: var(--GradientDeckUI-ColourMidtone_High);
+}
+/* Friends Group Chat Edit Group Settings Menu Description Highlighted */
+.gamepaddialog_BasicTextInput_3GCBi.gpfocus, .gamepaddialog_BasicTextInput_3GCBi.gpfocus:hover {
+    background: var(--GradientDeckUI-ColourLight_High);
+    color: var(--GradientDeckUI-TextColour);
+}
+/* Friends Group Chat Edit Group Settings Menu Side Menu Highlighted */
+.pagedcontent_Nav_1Vqsn .pagedcontent_NavItems_1ce4K .pagedcontent_NavItem_-GYTF.gpfocus {
+    color: var(--GradientDeckUI-TextColour);
+    background-color: var(--GradientDeckUI-ColourLight_High);
+}
+/* Friends Chat Text Colour */
+/*.offline .personanameandstatus_playerName_r62qz.GamepadMode, .GamepadMode .offline .personanameandstatus_playerName_r62qz {
+    color: var(--GradientDeckUI-TextColour);
+}
+/* Friends Chat Text Colour Inactive */
+/*.offline .personanameandstatus_richPresenceLabel_1k82N, .offline .personanameandstatus_gameName_2wpap.personanameandstatus_richPresenceLabel_1k82N a, .offline .personanameandstatus_gameName_2wpap.personanameandstatus_richPresenceLabel_1k82N a:hover, .offline .personanameandstatus_gameName_2wpap.personanameandstatus_richPresenceLabel_1k82N a:active, .offline .personanameandstatus_gameName_2wpap.personanameandstatus_richPresenceLabel_1k82N a:visited {
+    color: var(--GradientDeckUI-TextColourInactive);
+}
+/* Friends Chat Text Box Top */
+.chattabs_ChatTab_2Vrcp.no-drag.chattabs_Active_Lrqoj.Panel.Focusable.gpfocus.gpfocuswithin {
+    background: var(--GradientDeckUI-ColourDark_High);
+}
+/* Friends Chat Entry Text Box Active */
+.multiChatDialog.GamepadMode.gpfocuswithin .chatWindow .chatEntry>* {
+    background-color: var(--GradientDeckUI-ColourMidtone_High);
+}
+
+/* Friends Chat Entry Text Box Inactive */
+.chatWindow .chatEntry>*.GamepadMode, .GamepadMode .chatWindow .chatEntry>* {
+    background-color: var(--GradientDeckUI-ColourDark_Low);
+    box-shadow: var(--GradientDeckUI-ColourLight_High);
+}
+/* Friends Chat Entry Text Box Animation Highlight */
+.chatWindow .chatEntry.GamepadMode.gpfocuswithin>*, .GamepadMode .chatWindow .chatEntry.gpfocuswithin>* {
+    animation-name: none;
+    z-index: 1;
+    animation-name: none;
+    background-color: var(--GradientDeckUI-ColourLight_High);
+    color: var(--GradientDeckUI-TextColour);
+}
+/* Friends Chat Entry Text Box Submit Button Highlighted Keyboard */
+.chatentry_chatEntryControls_2gP0D .chatentry_chatSubmitButton_1IEiK:not(.chatentry_disabled_2GM2k) {
+    background: linear-gradient(136deg, var(--GradientDeckUI-ColourLight_Low) 1%, var(--GradientDeckUI-ColourLight_Low) 60%);
+}
+
+/* Friends Chat Entry Text Box Submit Button Highlighted */
+.chatentry_chatEntryControls_2gP0D .chatentry_chatSubmitButton_1IEiK.GamepadMode:not(.chatentry_disabled_2GM2k).gpfocus, .GamepadMode .chatentry_chatEntryControls_2gP0D .chatentry_chatSubmitButton_1IEiK:not(.chatentry_disabled_2GM2k).gpfocus {
+    background-color: var(--GradientDeckUI-ColourMidtone_High);
+}
+/* Friends Chat Entry Text Box Submit Button Arrow */
+.chatentry_chatSubmitButton_1IEiK .SVGIcon_Submit path.GamepadMode, .GamepadMode .chatentry_chatSubmitButton_1IEiK .SVGIcon_Submit path {
+    fill: var(--GradientDeckUI-ColourLight_High);
+}
+/* Friends Chat Entry Text Box Submit Button Arrow Keyboard */
+.chatentry_chatSubmitButton_1IEiK:not(.chatentry_disabled_2GM2k):focus .SVGIcon_Button.SVGIcon_Submit path.GamepadMode, .GamepadMode .chatentry_chatSubmitButton_1IEiK:not(.chatentry_disabled_2GM2k):focus .SVGIcon_Button.SVGIcon_Submit path, .chatentry_chatSubmitButton_1IEiK:not(.chatentry_disabled_2GM2k):hover .SVGIcon_Button.SVGIcon_Submit path.GamepadMode, .GamepadMode .chatentry_chatSubmitButton_1IEiK:not(.chatentry_disabled_2GM2k):hover .SVGIcon_Button.SVGIcon_Submit path, .chatentry_chatSubmitButton_1IEiK:not(.chatentry_disabled_2GM2k) .SVGIcon_Button.SVGIcon_Submit path.GamepadMode, .GamepadMode .chatentry_chatSubmitButton_1IEiK:not(.chatentry_disabled_2GM2k) .SVGIcon_Button.SVGIcon_Submit path {
+    fill: var(--GradientDeckUI-ColourLight_High);
+}
+
+/* Friends Chat Box Interior Chat Messages User */
+.msg.gpfocus {
+    background: var(--GradientDeckUI-ColourMidtone_High);
+}
+/* Friends Chat Box Interior Chat Messages Other User */
+.messages_MsgWithAddons_32Uri:hover {
+    background-color: var(--GradientDeckUI-ColourMidtone_Mid);
+}
+
+/* Friends Chat Box Mention */
+span.mention {
+    background: var(--GradientDeckUI-ColourLight_Mid);
+    color: var(--GradientDeckUI-TextColour);
+}
+/* Friends Chat Box Room Effect */
+.bbcode_RoomEffectContainer_1JKUF {
+    background: radial-gradient(256px 256px at 20% 20%, var(--GradientDeckUI-ColourLight_Low) 0%, var(--GradientDeckUI-ColourMidtone_Mid) 50%, var(--GradientDeckUI-ColourDark_High) 100%);
+}
+/* Friends Chat Group Settings Menu Left */
+.pagedcontent_Nav_1Vqsn {
+    background: var(--GradientDeckUI-ColourDark_High);
+}
+/* Friends Chat Group Settings Menu Right */
+.pagedcontent_Content_2mJpA {
+    background: radial-gradient(155.42% 100% at 0% 0%, var(--GradientDeckUI-ColourMidtone_Low) 0 0%, var(--GradientDeckUI-ColourDark_High) 10%, #000000 100%);
+}
+
+/* Friends Text Box Right Add Friend Panel and Mic Interior */
+.RightSideButtonContainer .AddFriendButton, .RightSideButtonContainer .oneOnOneVoiceChatButton, .RightSideButtonContainer .inviteAnotherFriendButton {
+    color: var(--GradientDeckUI-ColourLight_High);
+}
+/* Friends Text Box Right Add Friend Panel and Mic Interior Highlighted */
+.SteamDeckChats.gpfocuswithin .RightSideButtonContainer .AddFriendButton.gpfocus, .SteamDeckChats.gpfocuswithin .RightSideButtonContainer .inviteAnotherFriendButton.gpfocus,
+.SteamDeckChats.gpfocuswithin .RightSideButtonContainer .oneOnOneVoiceChatButton.gpfocus {
+    background-color: var(--GradientDeckUI-ColourLight_Low);
+    animation-name: none;
+    z-index: 1;
+    animation-name: none;
+}
+/* Friends Recent Box Highlighted */
+.recentchatssteamdeck_RecentChatsList_2-4f0 .recentchatssteamdeck_RecentChatElement_1-Coz.gpfocus {
+    background-color: var(--GradientDeckUI-ColourLight_Low);
+    animation-name: none;
+    z-index: 1;
+    animation-name: none;
+}
+/* Friends Chat Date Line */
+.msg.timeDivision.GamepadMode, .GamepadMode .msg.timeDivision {
+    font-weight: bold;
+    text-transform: uppercase;
+    color: var(--GradientDeckUI-ColourLight_Mid);
+}
+.timeDivision .preHorizDivider {
+    background-color: var(--GradientDeckUI-ColourLight_Mid);
+}
+.timeDivision .horizDivider {
+    background-color: var(--GradientDeckUI-ColourLight_Mid);
+}
+/* Friends Chat Date Group Line */
+.ChatHistoryContainer.gpfocus .msg.timeDivision {
+    color: var(--GradientDeckUI-ColourLight_Mid);
+}
+.ChatHistoryContainer.gpfocus .msg.timeDivision .horizDivider, .ChatHistoryContainer.gpfocus .msg.timeDivision .preHorizDivider {
+    background-color: var(--GradientDeckUI-ColourLight_Mid);
+}
+/* Friends Group Navigation Panel */
+.groupName.Collapsed.Panel {
+    background: var(--GradientDeckUI-ColourMidtone_Low);
+    opacity: 1;
+}
+/* Friends Filter Box Interior */
+.groupHeaderContainer .SortByRecent .SVGIcon_SortBy {
+    stroke: var(--GradientDeckUI-ColourLight_High);
+    background-color: var(--GradientDeckUI-ColourMidtone_High);
+}
+.groupHeaderContainer.gpfocuswithin .SortByRecent.GamepadMode, .GamepadMode .groupHeaderContainer.gpfocuswithin .SortByRecent {
+    animation-name: none;
+    z-index: 1;
+    animation-name: none;
+}
+.SortByRecent.Panel.Focusable {
+    background: var(--GradientDeckUI-ColourMidtone_High);
+    color: var(--GradientDeckUI-ColourLight_High);
+}
+.groupHeaderContainer.gpfocuswithin .SortByRecent.GamepadMode.gpfocus, .GamepadMode .groupHeaderContainer.gpfocuswithin .SortByRecent.gpfocus {
+    animation-name: none;
+}
+/* Friends Group Chat Box Interior Top Ui */
+.SteamDeckChats.gpfocuswithin .chatRoomGroupHeader.GamepadMode, .SteamDeckChats.gpfocuswithin .GamepadMode .chatRoomGroupHeader {
+    background-color: var(--GradientDeckUI-ColourDark_Mid);
+}
+/* Friends Group Chat Box Interior Top Ui Highlighted */
+.chatRoomGroupHeader.GamepadMode, .GamepadMode .chatRoomGroupHeader {
+    background-color: var(--GradientDeckUI-ColourDark_Mid);
+}
+/* Chatroom Group Controls */
+.SteamDeckChats.gpfocuswithin .chatroom_ChatRoomGroupControlsSteamDeck_imObP>div {
+    background-color: var(--GradientDeckUI-ColourMidtone_Low);
+}
+/* Interior Group Controls */
+.chatroom_ChatRoomGroupControlsSteamDeck_imObP>div svg path {
+    color: var(--GradientDeckUI-ColourLight_High);
+}
+.SteamDeckChats.gpfocuswithin .chatroom_ChatRoomGroupControlsSteamDeck_imObP>div.gpfocus {
+    background-color: var(--GradientDeckUI-ColourLight_Low);
+    animation-name: none;
+    z-index: 1;
+    animation-name: none;
+}
+/* Interior Group Controls Border Line */
+.chatroom_ChatRoomGroupControlsSteamDeck_imObP {
+    border-left: 1px solid var(--GradientDeckUI-ColourLight_High);
+}
+/* Interior Friend Controls Border Line */
+.RightSideButtonContainer {
+    border-left: 1px solid var(--GradientDeckUI-ColourLight_High);
+}
+
+/* Friends Menu Tab Icons Active */
+.GamepadMode.friendlist .FriendsListTab.Active svg path {
+    color: var(--GradientDeckUI-ColourLight_High);
+}
+/* Friends Menu Tab Icons Highlighted */
+.GamepadMode.friendlist .FriendsListTab.gpfocus {
+    color: var(--GradientDeckUI-ColourLight_High);
+}
+/* Friends Menu Tab Icons Inactive */
+.GamepadMode.friendlist .FriendsListTab {
+    color: var(--GradientDeckUI-ColourLight_Low);
+}
+/* Friends Menu Tab Bumper Icons Inner */
+.friendslist_TabBumper_3Jr0A.GamepadMode svg path, .GamepadMode .friendslist_TabBumper_3Jr0A svg path {
+    fill: var(--GradientDeckUI-ColourLight_Mid);
+}
+
+/* Friends Menu Tab Bumper Icons Outer */
+.friendslist_TabBumper_3Jr0A.GamepadMode svg path:first-of-type, .GamepadMode .friendslist_TabBumper_3Jr0A svg path:first-of-type {
+    stroke: var(--GradientDeckUI-ColourLight_Mid);
+}
+.messages_MsgWithAddons_32Uri .messages_Addons_1pGgX.GamepadMode, .GamepadMode .messages_MsgWithAddons_32Uri .messages_Addons_1pGgX {
+    background-color: var(--GradientDeckUI-ColourMidtone_High);
+    border: 0px solid transparent;
+}
+
+/* Friends Menu Home Overlay */
+.chatRoomGroupActiveChat.GamepadMode.gpfocus, .GamepadMode .chatRoomGroupActiveChat.gpfocus {
+    background-color: var(--GradientDeckUI-ColourLight_Low);
+    animation-name: none;
+    z-index: 1;
+    animation-name: none;
+}
+.groupHeaderContainer.Panel.Focusable.gpfocuswithin {
+    background: var(--GradientDeckUI-ColourLight_Low);
+    color: var(--GradientDeckUI-TextColour);
+}
+.friendGroup .groupName.GamepadMode.gpfocus, .GamepadMode .friendGroup .groupName.gpfocus {
+    background-color: var(--GradientDeckUI-ColourLight_Low);
+    animation-name: none;
+    z-index: 1;
+    animation-name: none;
+}
+.ChatRoomListGroupItem.GamepadMode.gpfocus, .GamepadMode .ChatRoomListGroupItem.gpfocus {
+    background-color: var(--GradientDeckUI-ColourLight_Low);
+    animation-name: none;
+    z-index: 1;
+    animation-name: none;
+}
+.ChatRoomListGroupItem:hover .ChatRoomListGroupItem_header {
+    background-color: var(--GradientDeckUI-ColourLight_Low);
+}
+.ChatRoomListGroupItem:hover {
+    background-color: var(--GradientDeckUI-ColourMidtone_Low);
+}
+
+/* Add Friends and Add Group Icons */
+.GamepadMode.friendlist .TabPanelHeader .NewChatGroupButton, .GamepadMode.friendlist .TabPanelHeader .AddFriendButton, .GamepadMode.friendlist .TabPanelHeader .FriendsInvitesButton {
+    color: var(--GradientDeckUI-ColourLight_High);
+    background-color: var(--GradientDeckUI-ColourLight_Low);
+}
+/* Add Friends and Add Group Icons Highlighted */
+.GamepadMode.friendlist .TabPanelHeader .NewChatGroupButton.gpfocus, .GamepadMode.friendlist .TabPanelHeader .AddFriendButton.gpfocus, .GamepadMode.friendlist .TabPanelHeader .FriendsInvitesButton.gpfocus {
+    background-color: var(--GradientDeckUI-ColourLight_Mid);
+    color: var(--GradientDeckUI-TextColour);
+}
+/* Add Friends Inactive */
+.SteamDeckChats.gpfocuswithin .RightSideButtonContainer .AddFriendButton, .SteamDeckChats.gpfocuswithin .RightSideButtonContainer .inviteAnotherFriendButton {
+    background-color: var(--GradientDeckUI-ColourMidtone_Mid);
+}
+.voicesettings_MicrophoneTest_2Dptk .voicesettings_VolumeBar_Qeg4q {
+    background: var(--GradientDeckUI-ColourMidtone_High);
+}
+/* Chat Joined Voice Box Active */
+.chatroom_ChatRoomGroupControlsSteamDeck_imObP .chatroom_currentUserInVoiceChannel_2TAg1 {
+    background-color: transparent;
+    color: var(--GradientDeckUI-TextColour);
+}
+/* Chat Joined Voice Box Inactive */
+.SteamDeckChats.gpfocuswithin .chatroom_ChatRoomGroupControlsSteamDeck_imObP>div.chatroom_currentUserInVoiceChannel_2TAg1 {
+    background-color: var(--GradientDeckUI-ColourMidtone_High);
+    color: var(--GradientDeckUI-TextColour);
+}
+/* Chat Joined Voice Box Highlighted */
+.SteamDeckChats.gpfocuswithin .chatroom_ChatRoomGroupControlsSteamDeck_imObP>div.gpfocus.chatroom_currentUserInVoiceChannel_2TAg1 {
+    animation-name: none;
+    background-color: var(--GradientDeckUI-ColourLight_Low);
+    color: var(--GradientDeckUI-TextColour);
+}
+/* Chat Joined Voice Box Active Text */
+.chatroom_ChatRoomGroupControlsSteamDeck_imObP>div.chatroom_currentUserInVoiceChannel_2TAg1 .chatroom_HasActiveVoiceRoom_3leHQ {
+    color: var(--GradientDeckUI-TextColour);
+}
+/* Chat Joined Voice Corner Box */
+.voicechatheadersteamdeck_VoiceChatHeader_18snG.GamepadMode.voicechatheadersteamdeck_ActiveCall_1ln1Q .voicechatheadersteamdeck_VoiceChatStatusBackground_1zp0Z, .GamepadMode .voicechatheadersteamdeck_VoiceChatHeader_18snG.voicechatheadersteamdeck_ActiveCall_1ln1Q .voicechatheadersteamdeck_VoiceChatStatusBackground_1zp0Z {
+    background-color: var(--GradientDeckUI-ColourLight_Low);
+}
+/* Chat Joined Voice Corner Box Outer Icon Ring */
+.voicechatheadersteamdeck_VoiceChatHeader_18snG.GamepadMode .ChatRoomGroupAvatar, .GamepadMode .voicechatheadersteamdeck_VoiceChatHeader_18snG .ChatRoomGroupAvatar {
+    border-color: var(--GradientDeckUI-ColourLight_High);
+}
+/* Friends List Notification Dot */
+.ChatUnreadMessageIndicator {
+    background: radial-gradient(ellipse farthest-corner at 0% 50%, rgb(171 171 171 / 80%) 0%, rgb(171 171 171 / 20%) 40%, rgb(171 171 171 / 0%) 70%);
+}
+.ChatUnreadMessageIndicator .chatUnreadCircle {
+    background-color: #fff;
+}
+/* Friends Chat Notification Line */
+.timeDivision.new_messages .preHorizDivider, .timeDivision.new_messages .horizDivider {
+    background-color: var(--GradientDeckUI-ColourLight_High);
+}
+/* Friends List Recent Horizontal Line */
+.recentchatssteamdeck_RecentChatsList_2-4f0 .recentchatssteamdeck_RecentChatElement_1-Coz {
+    border-top: 1px solid var(--GradientDeckUI-ColourLight_Low);
+}
+/* Friends Chat Top Box Shadow Highlighted */
+.SteamDeckChats.gpfocuswithin .chattabs_ChatTab_2Vrcp {
+    box-shadow: 0 0 10px var(--GradientDeckUI-ColourLight_High);
+}
+/* Friends Chat Top Box Shadow */
+.SteamDeckChats .chattabs_ChatTab_2Vrcp {
+    box-shadow: 0 0 10px var(--GradientDeckUI-ColourLight_Mid);
+}
+/* Friends Group Chat Top Box Shadow Highlighted */
+.chatRoomGroupHeader.GamepadMode, .GamepadMode .chatRoomGroupHeader {
+    box-shadow: 0 0 14px var(--GradientDeckUI-ColourLight_Mid);
+}
+.GamepadMode.friendlist {
+    background: radial-gradient(155.42% 100% at 50% 0%, var(--GradientDeckUI-ColourLight_Low) 0%, rgba(14, 20, 27, 0.5) 60%, rgba(14, 20, 27, 0.2) 100%);
+    border-right: 1px solid var(--GradientDeckUI-ColourLight_Low);
+}
+/* Friends List Top Horizontal Line */
+.friendListHeaderContainer.GamepadMode, .GamepadMode .friendListHeaderContainer {
+    min-height: 0px;
+    background-color: var(--GradientDeckUI-ColourLight_Low);
+}
+/* Friends Chat Message Notification Dot */
+.chattabs_UnreadGlow_3oV47 {
+    background: radial-gradient(ellipse farthest-corner at 98% 90%, rgb(171 171 171 / 80%) 0%, rgb(171 171 171 / 20%) 40%, rgb(171 171 171 / 0%) 70%);
+}
+/* Friends Chat Message Notification Dot Interior */
+.chattabs_UnreadCircle_52cn_ {
+    background-color: #fff;
+}
+
+/* Friends Chat In-Voice Leave Voice Button */
+.SteamDeckChats.gpfocuswithin .RightSideButtonContainer .oneOnOneVoiceChatButton {
+    background-color: var(--GradientDeckUI-ColourMidtone_Mid);
+}
+/* Friends Chat In-Voice Menu Header */
+.chattabs_ChatTab_2Vrcp.chattabs_VoiceActive_33vMa.GamepadMode, .GamepadMode .chattabs_ChatTab_2Vrcp.chattabs_VoiceActive_33vMa {
+    background: radial-gradient(ellipse 80px 80px at 14px 24px, var(--GradientDeckUI-ColourLight_High) 0%, var(--GradientDeckUI-ColourLight_Mid, 0.5) 30%, var(--GradientDeckUI-ColourLight_Low, 0.3) 50%, var(--GradientDeckUI-ColourLight_Low, 0.25) 70%);
+}
+/* Friend Requests Page Add Friend Search Box Virtual Keyboard Inactive */
+.DesktopUI .DialogTextInputBase:focus, .DialogTextInputBase:focus-within {
+    background: var(--GradientDeckUI-ColourMidtone_High);
+}
+/* 08/12/2023 Ver 1.4 */
+
+/* Friends Page Friend Mic button */
+.friendsui-container .SVGIcon_TextRoom, .friendsui-container .SVGIcon_Button.SVGIcon_TextRoom, .friendsui-container .SVGIcon_VoiceRoom, .friendsui-container .SVGIcon_Button.SVGIcon_VoiceRoom {
+    color: var(--GradientDeckUI-ColourLight_High);
+}
+/* Friends Page Friend Mic Mouse Highlighted */
+.RightSideButtonContainer .AddFriendButton:hover, .RightSideButtonContainer .oneOnOneVoiceChatButton:hover, .RightSideButtonContainer .inviteAnotherFriendButton:hover {
+    background-color: var(--GradientDeckUI-ColourLight_High);
+}
+.FriendChatTypingNotification.GamepadMode, .GamepadMode .FriendChatTypingNotification {
+    background: linear-gradient(to top, var(--GradientDeckUI-ColourLight_Low) 0%, var(--GradientDeckUI-ColourMidtone_Low) 12px, transparent 80%);
+}
+/* Friends Page Chat Divison Line */
+.timeDivision.time_passes .preHorizDivider, .timeDivision.time_passes .horizDivider {
+    height: 0px;
+    border: 1px dashed #ffffff22;
+    background-color: transparent;
+    margin-right: 0px;
+}
+/* Friends Page Icon Transition */
+.GamepadMode.friendlist .FriendsListTab {
+    transition: none;
+}
+/* Update 03-04-2024 (Friends Fix) 1.6 */
+
+/* Friends Chat Group Side Menu Background */
+.SteamDeckChats.gpfocuswithin .chatroom_ChatRoomGroupControlsSteamDeck_3mdSl>div {
+    background-color: var(--GradientDeckUI-ColourMidtone_Mid);
+}
+/* Friends Chat Group Side Menu Interior Icons */
+.chatroom_ChatRoomGroupControlsSteamDeck_3mdSl>div {
+    color: var(--GradientDeckUI-ColourLight_Mid);
+}
+/* Friends Chat Group Side Menu Interior Icons Highlighted */
+.chatroom_ChatRoomGroupControlsSteamDeck_3mdSl>div.gpfocus svg {
+    color: var(--GradientDeckUI-ColourLight_High);
+}
+/* Friends Chat Group Side Menu Animation */
+.SteamDeckChats.gpfocuswithin .chatroom_ChatRoomGroupControlsSteamDeck_3mdSl>div.gpfocus {
+    animation-name: none;
+    z-index: 1;
+    animation-name: none;
+}
+/* Friends Chat Group Side Menu Left Border */
+.chatroom_ChatRoomGroupControlsSteamDeck_3mdSl {
+    border-left: 2px solid var(--GradientDeckUI-ColourLight_Low);
+}
+/* Friends Chat Group Side Mic Button In Voice Background Inactive */
+.chatroom_ChatRoomGroupControlsSteamDeck_3mdSl .chatroom_currentUserInVoiceChannel_BuJ0k {
+    background-color: var(--GradientDeckUI-ColourLight_Mid);
+}
+/* Friends Chat Group Side Mic Button In Voice Background Active */
+.SteamDeckChats.gpfocuswithin .chatroom_ChatRoomGroupControlsSteamDeck_3mdSl>div.chatroom_currentUserInVoiceChannel_BuJ0k {
+    background-color: var(--GradientDeckUI-ColourLight_Mid);
+}
+/* Friends Chat Group Side Mic Button In Voice Background Highlighted */
+.SteamDeckChats.gpfocuswithin .chatroom_ChatRoomGroupControlsSteamDeck_3mdSl>div.gpfocus.chatroom_currentUserInVoiceChannel_BuJ0k {
+    animation-name: none;
+    background-color: var(--GradientDeckUI-ColourLight_High);
+    color: #fff;
+}
+/* Friends Chat Group Side Mic Button In Voice Number Text Colour */
+.chatroom_ChatRoomGroupControlsSteamDeck_3mdSl>div.chatroom_currentUserInVoiceChannel_BuJ0k .chatroom_HasActiveVoiceRoom_3bXpl {
+    color: #fff;
+}
+/* Friends Chat Group Side Mic Button In Voice Number Text Colour Active */
+.chatroom_ChatRoomGroupControlsSteamDeck_3mdSl .chatroom_HasActiveVoiceRoom_3bXpl {
+    color: #fff;
+}
+/* Friends Chat Group Side Mic Button In Voice Top Right Background */
+.voicechatheadersteamdeck_VoiceChatHeader_2vdZf.GamepadMode.voicechatheadersteamdeck_ActiveCall_2oEUg .voicechatheadersteamdeck_VoiceChatStatusBackground_3h7r0, .GamepadMode .voicechatheadersteamdeck_VoiceChatHeader_2vdZf.voicechatheadersteamdeck_ActiveCall_2oEUg .voicechatheadersteamdeck_VoiceChatStatusBackground_3h7r0 {
+    background-color: var(--GradientDeckUI-ColourLight_Mid);
+}
+/* Friends Chat Group Side Menu Mic Button */
+.friendsui-container .SVGIcon_TextRoom.GamepadMode, .GamepadMode .friendsui-container .SVGIcon_TextRoom, .friendsui-container .SVGIcon_Button.SVGIcon_TextRoom.GamepadMode, .GamepadMode .friendsui-container .SVGIcon_Button.SVGIcon_TextRoom, .friendsui-container .SVGIcon_VoiceRoom.GamepadMode, .GamepadMode .friendsui-container .SVGIcon_VoiceRoom, .friendsui-container .SVGIcon_Button.SVGIcon_VoiceRoom.GamepadMode, .GamepadMode .friendsui-container .SVGIcon_Button.SVGIcon_VoiceRoom {
+    color: var(--GradientDeckUI-ColourLight_Mid);
+}
+/* Friends Chat Group Side Menu Voice Channel Menu Highlighted Animation */
+.chatroom_ManageVoiceChannels_3nrRG .chatroom_AddVoiceChannelBtn_BGWvz.gpfocus {
+    animation-name: none;
+    z-index: 1;
+    background-color: var(--GradientDeckUI-ColourLight_Low);
+}
+.quickaccessvoicecontrolssteamdeck_GroupRoomContainer_1T2Ld.gpfocus {
+    animation-name: none;
+    z-index: 1;
+    background-color: var(--GradientDeckUI-ColourLight_Low);
+}
+/* Friends Chat Group Side Menu Voice Channel In Voice Border */
+.quickaccessvoicecontrolssteamdeck_GroupRoomContainer_1T2Ld.quickaccessvoicecontrolssteamdeck_ActiveVoiceRoom_1-rHj {
+    border: 2px solid var(--GradientDeckUI-ColourMidtone_High);
+}
+/* Friends Chat Group Side Menu Voice Channel Mic Icon */
+.quickaccessvoicecontrolssteamdeck_GroupRoomContainer_1T2Ld.quickaccessvoicecontrolssteamdeck_ActiveVoiceRoom_1-rHj.quickaccessvoicecontrolssteamdeck_UserInRoom_1GyGQ .quickaccessvoicecontrolssteamdeck_RoomHeader_2RDl6 .SVGIcon_Button.SVGIcon_VoiceRoom {
+    color: #fff
+}
+/* Friends Chat Group Side Menu Voice Channel Mic Gradient */
+.quickaccessvoicecontrolssteamdeck_GroupRoomContainer_1T2Ld.quickaccessvoicecontrolssteamdeck_UserInRoom_1GyGQ .quickaccessvoicecontrolssteamdeck_RoomHeader_2RDl6:after {
+    background: radial-gradient(84% 84% at 24% 24%, var(--GradientDeckUI-ColourLight_High), var(--GradientDeckUI-ColourLight_Mid) 20%, var(--GradientDeckUI-ColourLight_Low) 40%, rgba(0, 0, 0, 0) 60%);
+}
+/* Friends Page L and R Border */
+.friendslist_TabBumper_38nLq.GamepadMode svg path:first-of-type, .GamepadMode .friendslist_TabBumper_38nLq svg path:first-of-type {
+    stroke: var(--GradientDeckUI-ColourLight_Low);
+}
+/* Friends Page L and R Interior */
+.friendslist_TabBumper_38nLq.GamepadMode svg path, .GamepadMode .friendslist_TabBumper_38nLq svg path {
+    fill: var(--GradientDeckUI-ColourLight_Low);
+}
+/* Friends Page Recent Chat Friend Highlighted Animation */
+.recentchatssteamdeck_RecentChatsList_pjdMQ .recentchatssteamdeck_RecentChatElement_3R0l_.gpfocus {
+    animation-name: none;
+    z-index: 1;
+    animation-name: none;
+    background-color: var(--GradientDeckUI-ColourLight_Low);
+}
+/* Friends Page Group Channel Highlighted */
+.DialogContent_InnerWidth .chatRoomTextChannel.ActiveTextChannel::after {
+    background: var(--GradientDeckUI-ColourLight_High);
+}
+/* Friends Page Group Channel Highlighted */
+.DialogHighlight {
+    color: var(--GradientDeckUI-ColourLight_High);
+}
+/* Friends Page Group Settings Menu Outer */
+.pagedcontent_Nav_3o6fv {
+    background: var(--GradientDeckUI-ColourDark_High);
+}
+/* Friends Page Group Settings Menu Inner */
+.pagedcontent_Content_APT8A {
+    background: radial-gradient(155.42% 100% at 0% 0%, var(--GradientDeckUI-ColourMidtone_Low) 0 0%, var(--GradientDeckUI-ColourDark_High) 10%, #000000 100%);
+}
+/* Friends Page Group Settings Section Highlighted */
+.pagedcontent_Nav_3o6fv .pagedcontent_NavItems_35rqZ .pagedcontent_NavItem_2tYha.gpfocus {
+    background-color: var(--GradientDeckUI-ColourLight_Low);
+}
+/* Friends Page Group Settings Member Ban Section */
+.DialogSpanningTable.BannedUsersTable tr.hoverRow, .DialogSpanningTable.InvitedUsersTable tr.hoverRow, .DialogSpanningTable.InviteLinksTable tbody tr {
+    background: linear-gradient(to right, var(--GradientDeckUI-ColourMidtone_High), var(--GradientDeckUI-ColourLight_Low));
+}
+/* Friends Page Friend Top Menu */
+.chattabs_ChatTab_X2iyw.chattabs_Active_1BNlZ.GamepadMode.gpfocus, .GamepadMode .chattabs_ChatTab_X2iyw.chattabs_Active_1BNlZ.gpfocus {
+    background-color: var(--GradientDeckUI-ColourMidtone_High);
+}
+/* Friends Page Group Search Members Box Mouse Highlighted */
+.friendSearchInput[type=text]:focus.GamepadMode, .GamepadMode .friendSearchInput[type=text]:focus {
+    background-color: var(--GradientDeckUI-ColourLight_Mid);
+    color: #fff;
+}
+/* Friends Chat Emote Menu Header Line */
+.addonpicker_Tabs_3DjoX {
+    border-bottom: 2px solid var(--GradientDeckUI-ColourLight_Mid);
+}
+/* Friends Chat Emote Menu Background */
+.BasicUIContextMenu .addonpicker_Picker_3acyH {
+    background-color: var(--GradientDeckUI-ColourLight_Low);
+}
+/* Friends Chat Text Mouse Highlighted */
+.messages_MsgWithAddons_3kEgI:hover {
+    background-color: var(--GradientDeckUI-ColourMidtone_High);
+}
+/* Friends Chat Text Mouse Highlighted Emote Addon Box */
+.messages_MsgWithAddons_3kEgI .messages_Addons_3nIwH.GamepadMode, .GamepadMode .messages_MsgWithAddons_3kEgI .messages_Addons_3nIwH {
+    background-color: var(--GradientDeckUI-ColourMidtone_High);
+}
+/* Friends Chat Text Mouse Highlighted Emote Addon Box Smiley */
+.messages_MsgWithAddons_3kEgI .messages_Addons_3nIwH .messages_Emoticon_x623f {
+    stroke: #fff;
+}
+/* Friends Chat Background/Link Image Overlay */
+.msg div.ChatMessageOpenGraph, .msg div.SteamPublishedFile {
+    background: linear-gradient(to right, var(--GradientDeckUI-ColourMidtone_Low) 40%, var(--GradientDeckUI-ColourLight_Low) 100%);
+}
+/* Friends Chat In-Voice User would like to Voice Chat Text */
+.chattabs_ChatTab_X2iyw .chattabs_VoiceStatusMessage_3ibcM.GamepadMode, .GamepadMode .chattabs_ChatTab_X2iyw .chattabs_VoiceStatusMessage_3ibcM {
+    color: var(--GradientDeckUI-ColourLight_High);
+}
+/* Friends Chat Text Box Animation */
+.chatWindow .chatEntry.GamepadMode.gpfocuswithin>*:not(.chatUploadContainer), .GamepadMode .chatWindow .chatEntry.gpfocuswithin>*:not(.chatUploadContainer) {
+    animation-name: none;
+    z-index: 1;
+    animation-name: none;
+}
+/* Friends Chat Text Box Animation */
+.chatWindow .chatEntry>*:not(.chatUploadContainer).GamepadMode, .GamepadMode .chatWindow .chatEntry>*:not(.chatUploadContainer) {
+    background-color: var(--GradientDeckUI-ColourMidtone_Low);
+}
+/* Friends Chat Recent Notification Yellow Marker */
+._1rqQuNOjXgJ1gIgQmxr_eZ ._1XZADtlzvuTvKjwRBZ2QMR.GamepadMode, .GamepadMode ._1rqQuNOjXgJ1gIgQmxr_eZ ._1XZADtlzvuTvKjwRBZ2QMR {
+    top: -4px;
+    right: calc(50% - 21px);
+    background: var(--GradientDeckUI-ColourLight_High);
+    box-shadow: var(--GradientDeckUI-ColourLight_Mid);
+    border-radius: 2px;
+    padding: 1px;
+    color: var(--GradientDeckUI-TextColour);
+}
+/* Friends Chat Add friends button */
+.GamepadMode.friendlist .TabPanelHeader .NewChatGroupButton, .GamepadMode.friendlist .TabPanelHeader .AddFriendButton, .GamepadMode.friendlist .TabPanelHeader .FriendsInvitesButton {
+    color: var(--GradientDeckUI-ColourLight_High);
+    background-color: var(--GradientDeckUI-ColourLight_Low);
+}
+/* Friends Chat Add friends Background */
+._16fuvFdbKA8jyFlPaKwaS0 {
+    background-color: radial-gradient(155.42% 100% at 0% 0%, var(--GradientDeckUI-ColourMidtone_Low) 0 0%, var(--GradientDeckUI-ColourDark_High) 10%, #000000 100%);;
+}
+/* Friends Chat Add friends Friendcode text */
+._2ZdoN7OVCz9bb-Wnv467t_ .w9qJcqHECyVU5TYGfnp1l {
+    color: var(--GradientDeckUI-TextColour);
+}
+
+/* Update 12/09/2024 Steam Family Patch */
+
+/* Friends Chat Add Friends Friend Highlighted */
+._1-SwyZw8fv8r23--767UPK.gpfocuswithin {
+    background-color: var(--GradientDeckUI-ColourMidtone_High);
+}
+/* Friends Chat Icon React/Delete Icon Background */
+._3qYm9oxf8MdyvQDJgbfCrF ._10OzYaCdn7cgVMec9ozEJG {
+    background: none;
+}
+/* Friends Chat Recent Top Border */
+._3-PbkfKv5iI-_arCCwDSNK ._356i2cRNfZnSGd79JSqaRr {
+    border-top: 1px solid var(--GradientDeckUI-ColourLight_Low);
+}
+/* Update 03/04/2025 */
+
+/* Friends Chat Friend Code Box Background */
+._1-U1GFF2TSG-3rvKnKM74M ._1MrDS_niy0eiKsFLXIt6Pg {
+    background-color: var(--GradientDeckUI-ColourMidtone_High);
+}
+/* Friends Chat Box Divider Left */
+.timeDivision.time_passes .preHorizDivider, .timeDivision.time_passes .horizDivider {
+    height: 0px;
+    border: 1px dashed var(--GradientDeckUI-ColourLight_High);
+    background-color: transparent;
+    margin-right: 0px;
+}
+/* Friends Chat Box Divider Right */
+.timeDivision.time_passes .preHorizDivider, .timeDivision.time_passes .horizDivider {
+    height: 0px;
+    border: 1px dashed var(--GradientDeckUI-ColourLight_High);
+    background-color: transparent;
+    margin-right: 0px;
+}

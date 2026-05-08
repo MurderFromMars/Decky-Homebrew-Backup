@@ -1,0 +1,12 @@
+{
+    "branch": 0,
+    "pluginOrder": [
+        "Animation Changer",
+        "CSS Loader",
+        "Audio Loader"
+    ],
+    "user_info.user_name": "murderfrommars",
+    "user_info.user_home": "/home/murderfrommars",
+    "store": 0,
+    "developer.enabled": true
+}

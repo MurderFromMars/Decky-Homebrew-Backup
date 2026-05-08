@@ -1,0 +1,13 @@
+[2025-12-14 10:58:36,795][INFO]: Starting Plugin
+[2025-12-14 10:58:36,796][INFO]: Starting WebSocket server...
+[2025-12-14 10:58:36,796][INFO]: WebSocket server is running on port 51212.
+[2025-12-14 10:58:38,792][INFO]: Got main tab with frontend id 38dd7362-c097-463b-9643-4ab9295a3444: ws://localhost:8080/devtools/page/291D8D30DFB6E87659DFAAB1B26AF1AC
+[2025-12-14 10:58:38,793][INFO]: Client connected to WebSocket. Assigned id: 1
+[2025-12-14 10:58:38,794][INFO]: Registered main target: 38dd7362-c097-463b-9643-4ab9295a3444
+[2025-12-14 11:02:17,815][INFO]: Calling Loader unload function for Web Browser.
+[2025-12-14 11:02:17,815][INFO]: Attempting to unload with plugin Web Browser's "_unload" function.
+
+[2025-12-14 11:02:17,815][INFO]: Unloading plugin
+[2025-12-14 11:02:17,816][INFO]: cancelling <Task pending name='ws_server' coro=<WSServer.run() running at /home/murderfrommars/homebrew/plugins/DeckWebBrowser/main.py:338> wait_for=<Future pending cb=[Task.task_wakeup()]>>
+[2025-12-14 11:02:17,894][ERROR]: Task was destroyed but it is pending!
+task: <Task pending name='Task-248' coro=<WSRouter._call_route() running at decky_loader/wsrouter.py:63> wait_for=<Future pending cb=[Task.task_wakeup()]>>

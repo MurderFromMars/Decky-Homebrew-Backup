@@ -1,0 +1,12 @@
+{
+  "name": "Dreamy Ambience",
+  "author": "datkat21",
+  "version": "v1.0",
+  "manifest_version": 2,
+  "music": true,
+  "mappings": {},
+  "ignore": [
+    "intro_music.mp3"
+  ],
+  "id": "f94601a6-9b41-48fb-85bc-c73f8800a40e"
+}

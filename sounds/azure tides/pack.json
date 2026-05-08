@@ -1,0 +1,12 @@
+{
+  "name": "azure tides",
+  "author": "cadecomposer",
+  "version": "v1.0",
+  "manifest_version": 2,
+  "music": true,
+  "mappings": {},
+  "ignore": [
+    "intro_music.mp3"
+  ],
+  "id": "2ede2ed6-0c29-4f89-9cfb-9a99b0947d2b"
+}

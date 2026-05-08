@@ -1,0 +1,11 @@
+{
+  "name": "Underwaterlivin 2.0",
+  "author": "Daytona500",
+  "version": "v1.0",
+  "manifest_version": 1,
+  "music": true,
+  "ignore": [
+    "intro_music.mp3"
+  ],
+  "id": "2e63a001-2c15-4152-b51b-a2fedc9642c7"
+}

@@ -1,0 +1,14 @@
+{
+  "name": "No Hero Gradient",
+  "author": "Metagawa",
+  "version": "v0.1",
+  "manifest_version": 5,
+  "inject": {
+    "shared.css": [
+      "SP"
+    ]
+  },
+  "dependencies": {},
+  "patches": {},
+  "id": "a55ecfab-a99d-43d5-8612-03ea0bf45ea0"
+}

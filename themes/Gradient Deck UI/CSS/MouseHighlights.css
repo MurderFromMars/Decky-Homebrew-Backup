@@ -1,0 +1,73 @@
+/* Quick Access Menu Icon Box Mouse Highlighted */
+.quickaccessmenu_Tab_1S76C:hover {
+    background-color: var(--GradientDeckUI-ColourLight_Low);
+    transition: none;
+}
+/* Quick Access Menu Icon Button Highlighted */
+button.gamepaddialog_Button_1kn70.DialogButton:hover, button.gamepaddialog_Button_1kn70.DialogButton:enabled:hover, button.gamepaddialog_Button_1kn70.DialogButton:active:hover, button.gamepaddialog_Button_1kn70.DialogButton:enabled:active:hover:hover {
+    background: var(--GradientDeckUI-ColourLight_High);
+    transition: none;
+}
+/* Quick Access Menu Toggle Slider Mouse Highlighted */
+.gamepaddialog_Toggle_24G4g:not(.gamepaddialog_Disabled_1pmyx):hover {
+    box-shadow: 0px 0px 0px 4px var(--GradientDeckUI-ColourLight_High);
+}
+/* Quick Access Menu Volume Bar Mouse Highlighted */
+.gamepadslider_SliderControl_3o137:hover .gamepadslider_SliderTrack_Mq25N {
+    background: var(--GradientDeckUI-ColourLight_Low);
+    --left-track-color: var(--GradientDeckUI-ColourLight_High);
+}
+/* Quick Access Menu Friends Icon Mouse Highlighted */
+.GamepadMode.friendlist .FriendsListTab:hover {
+    color: var(--GradientDeckUI-ColourLight_Mid);
+    transition: none;
+}
+/* Steam Settings Menu Box Mouse Highlighted */
+.gamepadpagedsettings_PagedSettingsDialog_PageListItem_1ix7r:hover {
+    background-color: var(--GradientDeckUI-ColourMidtone_High);
+}
+/* Steam Top Menu Search Bar Box Mouse Highlighted */
+.searchbar_SearchContainer_161Tj:not(.searchbar_VR_35hhe):hover {
+    background-color: var(--GradientDeckUI-ColourLight_Low);
+    transition: background-color 150ms ease-in;
+}
+/* Steam Game/Soundtrack Options Menu Box Mouse Highlighted */
+.gamepadcontextmenu_contextMenuItem_1sdvo:hover {
+    background: var(--GradientDeckUI-ColourLight_Low);
+    transition: background 100ms ease-in;
+}
+/* Steam Friends Group Chat Screenshot Preview Background */
+.bbcode_ImageModalBackground_1feGl {
+    background: radial-gradient(155.42% 100% at 0% 0%, var(--GradientDeckUI-ColourMidtone_Low) 0 0%, var(--GradientDeckUI-ColourDark_High) 10%, #000000 100%);
+}
+/* Steam Home Top Search Bar Mouse Highlighted */
+.searchbar_SearchAndTitleContainer_17M8g.searchbar_ShowingSearch_NMb_F:not(.searchbar_VR_35hhe):hover {
+    background-color: var(--GradientDeckUI-ColourLight_High);
+}
+/* Steam Home Top Search Bar Magnigying Glass Highlighted */
+.searchbar_SearchAndTitleContainer_17M8g .searchbar_SearchIconLeft_2Ya83.searchbar_WhiteBackground_1l8js {
+    color: var(--GradientDeckUI-TextColour);
+}
+/* Steam Home Top Search Bar Keyboard Highlighted */
+.searchbar_SearchAndTitleContainer_17M8g.searchbar_ForceExpanded_1bmuJ:not(.gpfocuswithin) .searchbar_SearchFieldBackground_3F4YR.searchbar_WhiteBackground_1l8js {
+    background-color: var(--GradientDeckUI-ColourLight_High);
+}
+/* Steam Home Top Search Bar Text Colour */
+.searchbar_SearchBox_2a1-s.gpfocus, .searchbar_SearchAndTitleContainer_17M8g.searchbar_ForceExpanded_1bmuJ .searchbar_SearchBox_2a1-s {
+    color: var(--GradientDeckUI-TextColour);
+    opacity: 1;
+    width: 100%;
+    min-width: 100%;
+    caret-color: var(--GradientDeckUI-TextColour);
+}
+/* Steam Home Top Profile Mouse Highlighted */
+.header_HeaderItem_2HnVd.header_Clickable_8sPcK:hover {
+    background-color: var(--GradientDeckUI-ColourLight_High);
+    transition: background-color 150ms ease-in;
+}
+/* Steam Settings System Info Mouse Highlighted */
+.gamepaddialog_Field_S-_La.gamepaddialog_HighlightOnFocus_wE4V6.gpfocus, .gamepaddialog_Field_S-_La.gamepaddialog_HighlightOnFocus_wE4V6.gpfocuswithin, .gamepaddialog_Field_S-_La.gamepaddialog_Clickable_27UVY:not(.gamepaddialog_Disabled_1pmyx):hover {
+    outline: none;
+    background: var(--GradientDeckUI-ColourMidtone_Mid);
+    color: var(--GradientDeckUI-TextColour);
+}

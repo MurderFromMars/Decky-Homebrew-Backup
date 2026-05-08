@@ -1,0 +1,1328 @@
+[2026-05-07 08:23:15,129][INFO]: [CSS_Loader] Initializing css loader...
+[2026-05-07 08:23:15,152][INFO]: [CSS_Loader] Loaded 49216 css translations from local file
+[2026-05-07 08:23:15,152][INFO]: [CSS_Loader] Max supported manifest version: 9
+[2026-05-07 08:23:15,152][INFO]: [CSS_Loader] Loading themes...
+[2026-05-07 08:23:15,154][INFO]: [CSS_Loader] Found theme Gradient Deck UI
+[2026-05-07 08:23:15,154][INFO]: [CSS_Loader] Found theme Switch Like Home
+[2026-05-07 08:23:15,154][INFO]: [CSS_Loader] Found theme No Hero Gradient
+[2026-05-07 08:23:15,154][INFO]: [CSS_Loader] Found theme Clean Gameview
+[2026-05-07 08:23:15,155][INFO]: [CSS_Loader] Found theme Clean Game Launch
+[2026-05-07 08:23:15,155][INFO]: [CSS_Loader] Found theme Better Blur
+[2026-05-07 08:23:15,155][INFO]: [CSS_Loader] Found theme Hero Zoom Eradication
+[2026-05-07 08:23:15,155][INFO]: [CSS_Loader] Found theme Round
+[2026-05-07 08:23:15,155][INFO]: [CSS_Loader] Found theme Colored Toggles
+[2026-05-07 08:23:15,156][INFO]: [CSS_Loader] Found theme handheld-controller-glyphs
+[2026-05-07 08:23:15,156][INFO]: [CSS_Loader] Found theme Full Suspend
+[2026-05-07 08:23:15,156][INFO]: [CSS_Loader] Found theme blurple.profile
+[2026-05-07 08:23:15,156][INFO]: [CSS_Loader] Found theme VerticalVolumeSlider
+[2026-05-07 08:23:15,156][INFO]: [CSS_Loader] Found theme Pip-Boy
+[2026-05-07 08:23:15,156][INFO]: [CSS_Loader] Found theme No Home Edge Fade
+[2026-05-07 08:23:15,157][INFO]: [CSS_Loader] Found theme Colored Compatibility Icons
+[2026-05-07 08:23:15,157][INFO]: [CSS_Loader] Found theme 8bitdo-controller-glyphs
+[2026-05-07 08:23:15,157][INFO]: [CSS_Loader] Found theme Center Home Layout
+[2026-05-07 08:23:15,157][INFO]: [CSS_Loader] Found theme Centered Game Text
+[2026-05-07 08:23:15,157][INFO]: [CSS_Loader] {'Gradient Deck UI': -1, 'Clean Gameview': -3, 'Switch Like Home': -3, 'No Hero Gradient': -3, 'Clean Game Launch': -1, 'Better Blur': -1, 'Hero Zoom Eradication': -1, 'Round': -1, 'Colored Toggles': -2, 'handheld-controller-glyphs': 0, 'Full Suspend': -1, 'blurple.profile': 0, '8bitdo-controller-glyphs': -1, 'Centered Game Text': -2, 'Colored Compatibility Icons': -2, 'No Home Edge Fade': -2, 'VerticalVolumeSlider': 0, 'Pip-Boy': 0, 'Center Home Layout': 0}
+[2026-05-07 08:23:15,157][INFO]: [CSS_Loader] Loading theme Switch Like Home
+[2026-05-07 08:23:15,157][INFO]: [CSS_Loader] Injecting theme 'Switch Like Home'
+[2026-05-07 08:23:15,157][INFO]: [CSS_Loader] Injecting patch 'No Friends' of theme 'Switch Like Home'
+[2026-05-07 08:23:15,157][INFO]: [CSS_Loader] Injecting patch 'Lift Hero' of theme 'Switch Like Home'
+[2026-05-07 08:23:15,158][INFO]: [CSS_Loader] Loading theme No Hero Gradient
+[2026-05-07 08:23:15,158][INFO]: [CSS_Loader] Injecting theme 'No Hero Gradient'
+[2026-05-07 08:23:15,158][INFO]: [CSS_Loader] Loading theme Clean Gameview
+[2026-05-07 08:23:15,158][INFO]: [CSS_Loader] Injecting theme 'Clean Gameview'
+[2026-05-07 08:23:15,158][INFO]: [CSS_Loader] Injecting patch 'Play Bar Style' of theme 'Clean Gameview'
+[2026-05-07 08:23:15,158][INFO]: [CSS_Loader] Injecting patch 'Alignment' of theme 'Clean Gameview'
+[2026-05-07 08:23:15,158][INFO]: [CSS_Loader] Injecting patch 'Show Steam Cloud' of theme 'Clean Gameview'
+[2026-05-07 08:23:15,158][INFO]: [CSS_Loader] Injecting patch 'Ignore Footer' of theme 'Clean Gameview'
+[2026-05-07 08:23:15,158][INFO]: [CSS_Loader] Injecting patch 'Lock Logo' of theme 'Clean Gameview'
+[2026-05-07 08:23:15,159][INFO]: [CSS_Loader] Loading theme Colored Toggles
+[2026-05-07 08:23:15,159][INFO]: [CSS_Loader] Injecting theme 'Colored Toggles'
+[2026-05-07 08:23:15,159][INFO]: [CSS_Loader] Injecting patch 'Theme Color' of theme 'Colored Toggles'
+[2026-05-07 08:23:15,159][INFO]: [CSS_Loader] Loading theme No Home Edge Fade
+[2026-05-07 08:23:15,159][INFO]: [CSS_Loader] Injecting theme 'No Home Edge Fade'
+[2026-05-07 08:23:15,160][INFO]: [CSS_Loader] Loading theme Colored Compatibility Icons
+[2026-05-07 08:23:15,160][INFO]: [CSS_Loader] Injecting theme 'Colored Compatibility Icons'
+[2026-05-07 08:23:15,160][INFO]: [CSS_Loader] Injecting patch 'Deck Icon Color' of theme 'Colored Compatibility Icons'
+[2026-05-07 08:23:15,160][INFO]: [CSS_Loader] Injecting patch 'Verified Icon Color' of theme 'Colored Compatibility Icons'
+[2026-05-07 08:23:15,160][INFO]: [CSS_Loader] Injecting patch 'Playable Icon Color' of theme 'Colored Compatibility Icons'
+[2026-05-07 08:23:15,160][INFO]: [CSS_Loader] Injecting patch 'Unsupported Icon Color' of theme 'Colored Compatibility Icons'
+[2026-05-07 08:23:15,160][INFO]: [CSS_Loader] Injecting patch 'Unknown Icon Color' of theme 'Colored Compatibility Icons'
+[2026-05-07 08:23:15,161][INFO]: [CSS_Loader] Loading theme Centered Game Text
+[2026-05-07 08:23:15,161][INFO]: [CSS_Loader] Injecting theme 'Centered Game Text'
+[2026-05-07 08:23:15,161][INFO]: [CSS_Loader] Loading theme Gradient Deck UI
+[2026-05-07 08:23:15,162][INFO]: [CSS_Loader] Injecting theme 'Gradient Deck UI'
+[2026-05-07 08:23:15,162][INFO]: [CSS_Loader] Injecting patch 'Home Background' of theme 'Gradient Deck UI'
+[2026-05-07 08:23:15,162][INFO]: [CSS_Loader] Injecting patch 'Library Background' of theme 'Gradient Deck UI'
+[2026-05-07 08:23:15,162][INFO]: [CSS_Loader] Injecting patch 'Lockscreen Background' of theme 'Gradient Deck UI'
+[2026-05-07 08:23:15,162][INFO]: [CSS_Loader] Injecting patch 'Coloured Toggles' of theme 'Gradient Deck UI'
+[2026-05-07 08:23:15,163][INFO]: [CSS_Loader] Loading theme Clean Game Launch
+[2026-05-07 08:23:15,163][INFO]: [CSS_Loader] Injecting theme 'Clean Game Launch'
+[2026-05-07 08:23:15,163][INFO]: [CSS_Loader] Loading theme Better Blur
+[2026-05-07 08:23:15,163][INFO]: [CSS_Loader] Injecting theme 'Better Blur'
+[2026-05-07 08:23:15,163][INFO]: [CSS_Loader] Injecting patch 'Blur Strength' of theme 'Better Blur'
+[2026-05-07 08:23:15,163][INFO]: [CSS_Loader] Injecting patch 'Opacity' of theme 'Better Blur'
+[2026-05-07 08:23:15,164][INFO]: [CSS_Loader] Loading theme Hero Zoom Eradication
+[2026-05-07 08:23:15,164][INFO]: [CSS_Loader] Injecting theme 'Hero Zoom Eradication'
+[2026-05-07 08:23:15,164][INFO]: [CSS_Loader] Loading theme Round
+[2026-05-07 08:23:15,164][INFO]: [CSS_Loader] Injecting theme 'Round'
+[2026-05-07 08:23:15,164][INFO]: [CSS_Loader] Injecting patch 'Intensity' of theme 'Round'
+[2026-05-07 08:23:15,164][INFO]: [CSS_Loader] Injecting patch 'Outlines' of theme 'Round'
+[2026-05-07 08:23:15,164][INFO]: [CSS_Loader] Loading theme Full Suspend
+[2026-05-07 08:23:15,164][INFO]: [CSS_Loader] Injecting theme 'Full Suspend'
+[2026-05-07 08:23:15,165][INFO]: [CSS_Loader] Loading theme 8bitdo-controller-glyphs
+[2026-05-07 08:23:15,165][INFO]: [CSS_Loader] Injecting theme '8bitdo-controller-glyphs'
+[2026-05-07 08:23:15,165][INFO]: [CSS_Loader] Loading theme handheld-controller-glyphs
+[2026-05-07 08:23:15,165][INFO]: [CSS_Loader] Loading theme blurple.profile
+[2026-05-07 08:23:15,165][INFO]: [CSS_Loader] Injecting theme 'blurple.profile'
+[2026-05-07 08:23:15,165][INFO]: [CSS_Loader] Loading theme VerticalVolumeSlider
+[2026-05-07 08:23:15,165][INFO]: [CSS_Loader] Loading theme Pip-Boy
+[2026-05-07 08:23:15,166][INFO]: [CSS_Loader] Loading theme Center Home Layout
+[2026-05-07 08:23:15,166][INFO]: [CSS_Loader] Not observing themes folder for file changes
+[2026-05-07 08:23:15,166][INFO]: [CSS_Loader] Initialized css loader. Found 19 themes. Total 391 injects, 43 injected
+[2026-05-07 08:23:15,166][INFO]: [CSS_Loader] Initializing hook
+[2026-05-07 08:23:15,166][INFO]: [CSS_Loader] No internet connection. Not fetching css translations
+[2026-05-07 08:23:18,169][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:437] [Health Check] Cannot connect to host 127.0.0.1:8080 ssl:default [Connect call failed ('127.0.0.1', 8080)]
+[2026-05-07 08:23:21,172][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:437] [Health Check] Cannot connect to host 127.0.0.1:8080 ssl:default [Connect call failed ('127.0.0.1', 8080)]
+[2026-05-07 08:23:24,176][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:437] [Health Check] Cannot connect to host 127.0.0.1:8080 ssl:default [Connect call failed ('127.0.0.1', 8080)]
+[2026-05-07 08:23:27,178][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:437] [Health Check] Cannot connect to host 127.0.0.1:8080 ssl:default [Connect call failed ('127.0.0.1', 8080)]
+[2026-05-07 08:23:30,480][INFO]: [CSS_Loader] Connected to Steam Browser
+[2026-05-07 08:23:30,488][INFO]: [CSS_Loader] Connected to tab: Steam Big Picture Mode
+[2026-05-07 08:23:30,488][INFO]: [CSS_Loader] Connected to tab: SharedJSContext
+[2026-05-07 08:23:30,493][INFO]: [CSS_Loader] Loaded css at /home/murderfrommars/homebrew/themes/Switch Like Home/shared.css
+[2026-05-07 08:23:30,493][INFO]: [CSS_Loader] Loaded css at /home/murderfrommars/homebrew/themes/Switch Like Home/nofriends.css
+[2026-05-07 08:23:30,494][INFO]: [CSS_Loader] Loaded css at /home/murderfrommars/homebrew/themes/No Hero Gradient/shared.css
+[2026-05-07 08:23:30,494][INFO]: [CSS_Loader] Loaded css at /home/murderfrommars/homebrew/themes/Clean Gameview/shared.css
+[2026-05-07 08:23:30,494][INFO]: [CSS_Loader] Loaded css at /home/murderfrommars/homebrew/themes/Clean Gameview/transparent.css
+[2026-05-07 08:23:30,494][INFO]: [CSS_Loader] Loaded css at /home/murderfrommars/homebrew/themes/Clean Gameview/steamcloud.css
+[2026-05-07 08:23:30,495][INFO]: [CSS_Loader] Loaded css at /home/murderfrommars/homebrew/themes/Clean Gameview/lockedlogo.css
+[2026-05-07 08:23:30,496][INFO]: [CSS_Loader] Loaded css at /home/murderfrommars/homebrew/themes/Colored Toggles/shared.css
+[2026-05-07 08:23:30,496][INFO]: [CSS_Loader] Loaded css at /home/murderfrommars/homebrew/themes/No Home Edge Fade/shared.css
+[2026-05-07 08:23:30,496][INFO]: [CSS_Loader] Loaded css at /home/murderfrommars/homebrew/themes/Colored Compatibility Icons/shared.css
+[2026-05-07 08:23:30,497][INFO]: [CSS_Loader] Loaded css at /home/murderfrommars/homebrew/themes/Colored Compatibility Icons/deckIcon/red.css
+[2026-05-07 08:23:30,497][INFO]: [CSS_Loader] Loaded css at /home/murderfrommars/homebrew/themes/Colored Compatibility Icons/verifiedIcon/red.css
+[2026-05-07 08:23:30,497][INFO]: [CSS_Loader] Loaded css at /home/murderfrommars/homebrew/themes/Colored Compatibility Icons/playableIcon/red.css
+[2026-05-07 08:23:30,498][INFO]: [CSS_Loader] Loaded css at /home/murderfrommars/homebrew/themes/Colored Compatibility Icons/unsupportedIcon/red.css
+[2026-05-07 08:23:30,498][INFO]: [CSS_Loader] Loaded css at /home/murderfrommars/homebrew/themes/Colored Compatibility Icons/unknownIcon/red.css
+[2026-05-07 08:23:30,498][INFO]: [CSS_Loader] Loaded css at /home/murderfrommars/homebrew/themes/Centered Game Text/shared.css
+[2026-05-07 08:23:30,499][INFO]: [CSS_Loader] Loaded css at /home/murderfrommars/homebrew/themes/Gradient Deck UI/CSS/Shared.css
+[2026-05-07 08:23:30,499][INFO]: [CSS_Loader] Loaded css at /home/murderfrommars/homebrew/themes/Gradient Deck UI/CSS/Downloads.css
+[2026-05-07 08:23:30,500][INFO]: [CSS_Loader] Loaded css at /home/murderfrommars/homebrew/themes/Gradient Deck UI/CSS/Friends.css
+[2026-05-07 08:23:30,501][INFO]: [CSS_Loader] Loaded css at /home/murderfrommars/homebrew/themes/Gradient Deck UI/CSS/Gameview.css
+[2026-05-07 08:23:30,501][INFO]: [CSS_Loader] Loaded css at /home/murderfrommars/homebrew/themes/Gradient Deck UI/CSS/ControllerMenus.css
+[2026-05-07 08:23:30,502][INFO]: [CSS_Loader] Loaded css at /home/murderfrommars/homebrew/themes/Gradient Deck UI/CSS/Settings.css
+[2026-05-07 08:23:30,502][INFO]: [CSS_Loader] Loaded css at /home/murderfrommars/homebrew/themes/Gradient Deck UI/CSS/BackgroundVariable.css
+[2026-05-07 08:23:30,502][INFO]: [CSS_Loader] Loaded css at /home/murderfrommars/homebrew/themes/Gradient Deck UI/CSS/MouseHighlights.css
+[2026-05-07 08:23:30,503][INFO]: [CSS_Loader] Loaded css at /home/murderfrommars/homebrew/themes/Gradient Deck UI/ToggleColours/DarkRed.css
+[2026-05-07 08:23:30,503][INFO]: [CSS_Loader] Loaded css at /home/murderfrommars/homebrew/themes/Clean Game Launch/shared.css
+[2026-05-07 08:23:30,503][INFO]: [CSS_Loader] Loaded css at /home/murderfrommars/homebrew/themes/Better Blur/shared.css
+[2026-05-07 08:23:30,504][INFO]: [CSS_Loader] Loaded css at /home/murderfrommars/homebrew/themes/Hero Zoom Eradication/shared.css
+[2026-05-07 08:23:30,504][INFO]: [CSS_Loader] Loaded css at /home/murderfrommars/homebrew/themes/Round/shared.css
+[2026-05-07 08:23:30,505][INFO]: [CSS_Loader] Loaded css at /home/murderfrommars/homebrew/themes/Round/intensity/10px.css
+[2026-05-07 08:23:30,505][INFO]: [CSS_Loader] Loaded css at /home/murderfrommars/homebrew/themes/Round/round-outline.css
+[2026-05-07 08:23:30,505][INFO]: [CSS_Loader] Loaded css at /home/murderfrommars/homebrew/themes/Full Suspend/shared.css
+[2026-05-07 08:23:30,506][INFO]: [CSS_Loader] Loaded css at /home/murderfrommars/homebrew/themes/8bitdo-controller-glyphs/shared.css
+[2026-05-07 08:23:30,506][INFO]: [CSS_Loader] Committing css transaction on Steam Big Picture Mode +40 -0
+[2026-05-07 08:23:35,176][INFO]: [CSS_Loader] Connected to tab: QuickAccess_uid2
+[2026-05-07 08:23:35,176][INFO]: [CSS_Loader] Connected to tab: MainMenu_uid2
+[2026-05-07 08:23:35,179][INFO]: [CSS_Loader] Loaded css at /home/murderfrommars/homebrew/themes/Gradient Deck UI/CSS/QuickAccessMenu.css
+[2026-05-07 08:23:35,184][INFO]: [CSS_Loader] Loaded css at /home/murderfrommars/homebrew/themes/Gradient Deck UI/CSS/SideMenu.css
+[2026-05-07 08:23:35,186][INFO]: [CSS_Loader] Committing css transaction on QuickAccess_uid2 +11 -0
+[2026-05-07 08:23:35,189][INFO]: [CSS_Loader] Committing css transaction on MainMenu_uid2 +11 -0
+[2026-05-07 08:23:40,177][INFO]: [CSS_Loader] Connected to tab: notificationtoasts_uid2
+[2026-05-07 08:23:40,177][INFO]: [CSS_Loader] Loaded css at /home/murderfrommars/homebrew/themes/Gradient Deck UI/CSS/Notifications.css
+[2026-05-07 08:23:40,178][INFO]: [CSS_Loader] Committing css transaction on notificationtoasts_uid2 +2 -0
+[2026-05-07 08:24:15,183][INFO]: [CSS_Loader] Fetching CSS mappings from https://api.deckthemes.com/stable.json
+[2026-05-07 08:24:15,475][INFO]: [CSS_Loader] Fetched css translations from server
+[2026-05-07 08:24:15,486][INFO]: [CSS_Loader] Loaded 49216 css translations from local file
+[2026-05-07 08:24:15,486][INFO]: [CSS_Loader] Loading themes...
+[2026-05-07 08:24:15,487][INFO]: [CSS_Loader] Found theme Gradient Deck UI
+[2026-05-07 08:24:15,487][INFO]: [CSS_Loader] Found theme Switch Like Home
+[2026-05-07 08:24:15,487][INFO]: [CSS_Loader] Found theme No Hero Gradient
+[2026-05-07 08:24:15,487][INFO]: [CSS_Loader] Found theme Clean Gameview
+[2026-05-07 08:24:15,488][INFO]: [CSS_Loader] Found theme Clean Game Launch
+[2026-05-07 08:24:15,488][INFO]: [CSS_Loader] Found theme Better Blur
+[2026-05-07 08:24:15,488][INFO]: [CSS_Loader] Found theme Hero Zoom Eradication
+[2026-05-07 08:24:15,488][INFO]: [CSS_Loader] Found theme Round
+[2026-05-07 08:24:15,488][INFO]: [CSS_Loader] Found theme Colored Toggles
+[2026-05-07 08:24:15,488][INFO]: [CSS_Loader] Found theme handheld-controller-glyphs
+[2026-05-07 08:24:15,488][INFO]: [CSS_Loader] Found theme Full Suspend
+[2026-05-07 08:24:15,488][INFO]: [CSS_Loader] Found theme blurple.profile
+[2026-05-07 08:24:15,488][INFO]: [CSS_Loader] Found theme VerticalVolumeSlider
+[2026-05-07 08:24:15,488][INFO]: [CSS_Loader] Found theme Pip-Boy
+[2026-05-07 08:24:15,489][INFO]: [CSS_Loader] Found theme No Home Edge Fade
+[2026-05-07 08:24:15,489][INFO]: [CSS_Loader] Found theme Colored Compatibility Icons
+[2026-05-07 08:24:15,489][INFO]: [CSS_Loader] Found theme 8bitdo-controller-glyphs
+[2026-05-07 08:24:15,489][INFO]: [CSS_Loader] Found theme Center Home Layout
+[2026-05-07 08:24:15,489][INFO]: [CSS_Loader] Found theme Centered Game Text
+[2026-05-07 08:24:15,489][INFO]: [CSS_Loader] {'Gradient Deck UI': -1, 'Clean Gameview': -3, 'Switch Like Home': -3, 'No Hero Gradient': -3, 'Clean Game Launch': -1, 'Better Blur': -1, 'Hero Zoom Eradication': -1, 'Round': -1, 'Colored Toggles': -2, 'handheld-controller-glyphs': 0, 'Full Suspend': -1, 'blurple.profile': 0, '8bitdo-controller-glyphs': -1, 'Centered Game Text': -2, 'Colored Compatibility Icons': -2, 'No Home Edge Fade': -2, 'VerticalVolumeSlider': 0, 'Pip-Boy': 0, 'Center Home Layout': 0}
+[2026-05-07 08:24:15,489][INFO]: [CSS_Loader] Loading theme Switch Like Home
+[2026-05-07 08:24:15,489][INFO]: [CSS_Loader] Injecting theme 'Switch Like Home'
+[2026-05-07 08:24:15,489][INFO]: [CSS_Loader] Loaded css at /home/murderfrommars/homebrew/themes/Switch Like Home/shared.css
+[2026-05-07 08:24:15,490][INFO]: [CSS_Loader] Injecting patch 'No Friends' of theme 'Switch Like Home'
+[2026-05-07 08:24:15,490][INFO]: [CSS_Loader] Loaded css at /home/murderfrommars/homebrew/themes/Switch Like Home/nofriends.css
+[2026-05-07 08:24:15,490][INFO]: [CSS_Loader] Injecting patch 'Lift Hero' of theme 'Switch Like Home'
+[2026-05-07 08:24:15,491][INFO]: [CSS_Loader] Loading theme No Hero Gradient
+[2026-05-07 08:24:15,491][INFO]: [CSS_Loader] Injecting theme 'No Hero Gradient'
+[2026-05-07 08:24:15,491][INFO]: [CSS_Loader] Loaded css at /home/murderfrommars/homebrew/themes/No Hero Gradient/shared.css
+[2026-05-07 08:24:15,492][INFO]: [CSS_Loader] Loading theme Clean Gameview
+[2026-05-07 08:24:15,492][INFO]: [CSS_Loader] Injecting theme 'Clean Gameview'
+[2026-05-07 08:24:15,492][INFO]: [CSS_Loader] Loaded css at /home/murderfrommars/homebrew/themes/Clean Gameview/shared.css
+[2026-05-07 08:24:15,492][INFO]: [CSS_Loader] Injecting patch 'Play Bar Style' of theme 'Clean Gameview'
+[2026-05-07 08:24:15,492][INFO]: [CSS_Loader] Loaded css at /home/murderfrommars/homebrew/themes/Clean Gameview/transparent.css
+[2026-05-07 08:24:15,493][INFO]: [CSS_Loader] Injecting patch 'Alignment' of theme 'Clean Gameview'
+[2026-05-07 08:24:15,493][INFO]: [CSS_Loader] Injecting patch 'Show Steam Cloud' of theme 'Clean Gameview'
+[2026-05-07 08:24:15,493][INFO]: [CSS_Loader] Loaded css at /home/murderfrommars/homebrew/themes/Clean Gameview/steamcloud.css
+[2026-05-07 08:24:15,493][INFO]: [CSS_Loader] Injecting patch 'Ignore Footer' of theme 'Clean Gameview'
+[2026-05-07 08:24:15,494][INFO]: [CSS_Loader] Injecting patch 'Lock Logo' of theme 'Clean Gameview'
+[2026-05-07 08:24:15,494][INFO]: [CSS_Loader] Loaded css at /home/murderfrommars/homebrew/themes/Clean Gameview/lockedlogo.css
+[2026-05-07 08:24:15,495][INFO]: [CSS_Loader] Loading theme Colored Toggles
+[2026-05-07 08:24:15,495][INFO]: [CSS_Loader] Injecting theme 'Colored Toggles'
+[2026-05-07 08:24:15,495][INFO]: [CSS_Loader] Loaded css at /home/murderfrommars/homebrew/themes/Colored Toggles/shared.css
+[2026-05-07 08:24:15,496][INFO]: [CSS_Loader] Injecting patch 'Theme Color' of theme 'Colored Toggles'
+[2026-05-07 08:24:15,498][INFO]: [CSS_Loader] Loading theme No Home Edge Fade
+[2026-05-07 08:24:15,498][INFO]: [CSS_Loader] Injecting theme 'No Home Edge Fade'
+[2026-05-07 08:24:15,498][INFO]: [CSS_Loader] Loaded css at /home/murderfrommars/homebrew/themes/No Home Edge Fade/shared.css
+[2026-05-07 08:24:15,498][INFO]: [CSS_Loader] Loading theme Colored Compatibility Icons
+[2026-05-07 08:24:15,499][INFO]: [CSS_Loader] Injecting theme 'Colored Compatibility Icons'
+[2026-05-07 08:24:15,499][INFO]: [CSS_Loader] Loaded css at /home/murderfrommars/homebrew/themes/Colored Compatibility Icons/shared.css
+[2026-05-07 08:24:15,499][INFO]: [CSS_Loader] Injecting patch 'Deck Icon Color' of theme 'Colored Compatibility Icons'
+[2026-05-07 08:24:15,499][INFO]: [CSS_Loader] Loaded css at /home/murderfrommars/homebrew/themes/Colored Compatibility Icons/deckIcon/red.css
+[2026-05-07 08:24:15,500][INFO]: [CSS_Loader] Injecting patch 'Verified Icon Color' of theme 'Colored Compatibility Icons'
+[2026-05-07 08:24:15,500][INFO]: [CSS_Loader] Loaded css at /home/murderfrommars/homebrew/themes/Colored Compatibility Icons/verifiedIcon/red.css
+[2026-05-07 08:24:15,500][INFO]: [CSS_Loader] Injecting patch 'Playable Icon Color' of theme 'Colored Compatibility Icons'
+[2026-05-07 08:24:15,500][INFO]: [CSS_Loader] Loaded css at /home/murderfrommars/homebrew/themes/Colored Compatibility Icons/playableIcon/red.css
+[2026-05-07 08:24:15,501][INFO]: [CSS_Loader] Injecting patch 'Unsupported Icon Color' of theme 'Colored Compatibility Icons'
+[2026-05-07 08:24:15,501][INFO]: [CSS_Loader] Loaded css at /home/murderfrommars/homebrew/themes/Colored Compatibility Icons/unsupportedIcon/red.css
+[2026-05-07 08:24:15,501][INFO]: [CSS_Loader] Injecting patch 'Unknown Icon Color' of theme 'Colored Compatibility Icons'
+[2026-05-07 08:24:15,501][INFO]: [CSS_Loader] Loaded css at /home/murderfrommars/homebrew/themes/Colored Compatibility Icons/unknownIcon/red.css
+[2026-05-07 08:24:15,502][INFO]: [CSS_Loader] Loading theme Centered Game Text
+[2026-05-07 08:24:15,502][INFO]: [CSS_Loader] Injecting theme 'Centered Game Text'
+[2026-05-07 08:24:15,502][INFO]: [CSS_Loader] Loaded css at /home/murderfrommars/homebrew/themes/Centered Game Text/shared.css
+[2026-05-07 08:24:15,503][INFO]: [CSS_Loader] Loading theme Gradient Deck UI
+[2026-05-07 08:24:15,504][INFO]: [CSS_Loader] Injecting theme 'Gradient Deck UI'
+[2026-05-07 08:24:15,504][INFO]: [CSS_Loader] Loaded css at /home/murderfrommars/homebrew/themes/Gradient Deck UI/CSS/Shared.css
+[2026-05-07 08:24:15,505][INFO]: [CSS_Loader] Loaded css at /home/murderfrommars/homebrew/themes/Gradient Deck UI/CSS/Downloads.css
+[2026-05-07 08:24:15,505][INFO]: [CSS_Loader] Loaded css at /home/murderfrommars/homebrew/themes/Gradient Deck UI/CSS/Friends.css
+[2026-05-07 08:24:15,506][INFO]: [CSS_Loader] Loaded css at /home/murderfrommars/homebrew/themes/Gradient Deck UI/CSS/Gameview.css
+[2026-05-07 08:24:15,507][INFO]: [CSS_Loader] Loaded css at /home/murderfrommars/homebrew/themes/Gradient Deck UI/CSS/ControllerMenus.css
+[2026-05-07 08:24:15,507][INFO]: [CSS_Loader] Loaded css at /home/murderfrommars/homebrew/themes/Gradient Deck UI/CSS/Settings.css
+[2026-05-07 08:24:15,508][INFO]: [CSS_Loader] Loaded css at /home/murderfrommars/homebrew/themes/Gradient Deck UI/CSS/BackgroundVariable.css
+[2026-05-07 08:24:15,508][INFO]: [CSS_Loader] Loaded css at /home/murderfrommars/homebrew/themes/Gradient Deck UI/CSS/QuickAccessMenu.css
+[2026-05-07 08:24:15,509][INFO]: [CSS_Loader] Loaded css at /home/murderfrommars/homebrew/themes/Gradient Deck UI/CSS/SideMenu.css
+[2026-05-07 08:24:15,509][INFO]: [CSS_Loader] Loaded css at /home/murderfrommars/homebrew/themes/Gradient Deck UI/CSS/Notifications.css
+[2026-05-07 08:24:15,510][INFO]: [CSS_Loader] Loaded css at /home/murderfrommars/homebrew/themes/Gradient Deck UI/CSS/MouseHighlights.css
+[2026-05-07 08:24:15,510][INFO]: [CSS_Loader] Injecting patch 'Home Background' of theme 'Gradient Deck UI'
+[2026-05-07 08:24:15,510][INFO]: [CSS_Loader] Injecting patch 'Library Background' of theme 'Gradient Deck UI'
+[2026-05-07 08:24:15,510][INFO]: [CSS_Loader] Injecting patch 'Lockscreen Background' of theme 'Gradient Deck UI'
+[2026-05-07 08:24:15,511][INFO]: [CSS_Loader] Injecting patch 'Coloured Toggles' of theme 'Gradient Deck UI'
+[2026-05-07 08:24:15,511][INFO]: [CSS_Loader] Loaded css at /home/murderfrommars/homebrew/themes/Gradient Deck UI/ToggleColours/DarkRed.css
+[2026-05-07 08:24:15,512][INFO]: [CSS_Loader] Loading theme Clean Game Launch
+[2026-05-07 08:24:15,512][INFO]: [CSS_Loader] Injecting theme 'Clean Game Launch'
+[2026-05-07 08:24:15,512][INFO]: [CSS_Loader] Loaded css at /home/murderfrommars/homebrew/themes/Clean Game Launch/shared.css
+[2026-05-07 08:24:15,513][INFO]: [CSS_Loader] Loading theme Better Blur
+[2026-05-07 08:24:15,513][INFO]: [CSS_Loader] Injecting theme 'Better Blur'
+[2026-05-07 08:24:15,513][INFO]: [CSS_Loader] Loaded css at /home/murderfrommars/homebrew/themes/Better Blur/shared.css
+[2026-05-07 08:24:15,513][INFO]: [CSS_Loader] Injecting patch 'Blur Strength' of theme 'Better Blur'
+[2026-05-07 08:24:15,514][INFO]: [CSS_Loader] Injecting patch 'Opacity' of theme 'Better Blur'
+[2026-05-07 08:24:15,514][INFO]: [CSS_Loader] Loading theme Hero Zoom Eradication
+[2026-05-07 08:24:15,514][INFO]: [CSS_Loader] Injecting theme 'Hero Zoom Eradication'
+[2026-05-07 08:24:15,514][INFO]: [CSS_Loader] Loaded css at /home/murderfrommars/homebrew/themes/Hero Zoom Eradication/shared.css
+[2026-05-07 08:24:15,515][INFO]: [CSS_Loader] Loading theme Round
+[2026-05-07 08:24:15,515][INFO]: [CSS_Loader] Injecting theme 'Round'
+[2026-05-07 08:24:15,515][INFO]: [CSS_Loader] Loaded css at /home/murderfrommars/homebrew/themes/Round/shared.css
+[2026-05-07 08:24:15,516][INFO]: [CSS_Loader] Injecting patch 'Intensity' of theme 'Round'
+[2026-05-07 08:24:15,516][INFO]: [CSS_Loader] Loaded css at /home/murderfrommars/homebrew/themes/Round/intensity/10px.css
+[2026-05-07 08:24:15,517][INFO]: [CSS_Loader] Injecting patch 'Outlines' of theme 'Round'
+[2026-05-07 08:24:15,517][INFO]: [CSS_Loader] Loaded css at /home/murderfrommars/homebrew/themes/Round/round-outline.css
+[2026-05-07 08:24:15,518][INFO]: [CSS_Loader] Loading theme Full Suspend
+[2026-05-07 08:24:15,518][INFO]: [CSS_Loader] Injecting theme 'Full Suspend'
+[2026-05-07 08:24:15,518][INFO]: [CSS_Loader] Loaded css at /home/murderfrommars/homebrew/themes/Full Suspend/shared.css
+[2026-05-07 08:24:15,519][INFO]: [CSS_Loader] Loading theme 8bitdo-controller-glyphs
+[2026-05-07 08:24:15,519][INFO]: [CSS_Loader] Injecting theme '8bitdo-controller-glyphs'
+[2026-05-07 08:24:15,519][INFO]: [CSS_Loader] Loaded css at /home/murderfrommars/homebrew/themes/8bitdo-controller-glyphs/shared.css
+[2026-05-07 08:24:15,520][INFO]: [CSS_Loader] Loading theme handheld-controller-glyphs
+[2026-05-07 08:24:15,520][INFO]: [CSS_Loader] Loading theme blurple.profile
+[2026-05-07 08:24:15,520][INFO]: [CSS_Loader] Injecting theme 'blurple.profile'
+[2026-05-07 08:24:15,520][INFO]: [CSS_Loader] Loading theme VerticalVolumeSlider
+[2026-05-07 08:24:15,520][INFO]: [CSS_Loader] Loading theme Pip-Boy
+[2026-05-07 08:24:15,520][INFO]: [CSS_Loader] Loading theme Center Home Layout
+[2026-05-07 08:24:15,521][INFO]: [CSS_Loader] Committing css transaction on Steam Big Picture Mode +40 -0
+[2026-05-07 08:24:15,521][INFO]: [CSS_Loader] Committing css transaction on QuickAccess_uid2 +11 -0
+[2026-05-07 08:24:15,521][INFO]: [CSS_Loader] Committing css transaction on MainMenu_uid2 +11 -0
+[2026-05-07 08:24:15,522][INFO]: [CSS_Loader] Committing css transaction on notificationtoasts_uid2 +2 -0
+[2026-05-07 08:43:15,727][INFO]: [CSS_Loader] Connected to tab: QuickAccess_uid7
+[2026-05-07 08:43:15,727][INFO]: [CSS_Loader] Connected to tab: MainMenu_uid7
+[2026-05-07 08:43:15,727][INFO]: [CSS_Loader] Connected to tab: SP Overlay: 8704/393221/0
+[2026-05-07 08:43:15,727][INFO]: [CSS_Loader] Connected to tab: notificationtoasts_uid7
+[2026-05-07 08:43:15,731][INFO]: [CSS_Loader] Committing css transaction on QuickAccess_uid7 +11 -0
+[2026-05-07 08:43:15,733][INFO]: [CSS_Loader] Committing css transaction on MainMenu_uid7 +11 -0
+[2026-05-07 08:43:15,740][INFO]: [CSS_Loader] Committing css transaction on SP Overlay: 8704/393221/0 +40 -0
+[2026-05-07 08:43:15,741][INFO]: [CSS_Loader] Committing css transaction on notificationtoasts_uid7 +2 -0
+[2026-05-07 08:43:20,727][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 08:43:20,727][INFO]: [CSS_Loader] Failed to connect to tab with id E6DD3C88876250F9827D3B3AF90FE88A
+[2026-05-07 08:43:25,730][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 08:43:25,731][INFO]: [CSS_Loader] Failed to connect to tab with id E6DD3C88876250F9827D3B3AF90FE88A
+[2026-05-07 08:43:30,732][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 08:43:30,733][INFO]: [CSS_Loader] Failed to connect to tab with id E6DD3C88876250F9827D3B3AF90FE88A
+[2026-05-07 08:43:35,736][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 08:43:35,736][INFO]: [CSS_Loader] Failed to connect to tab with id E6DD3C88876250F9827D3B3AF90FE88A
+[2026-05-07 08:43:40,738][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 08:43:40,738][INFO]: [CSS_Loader] Failed to connect to tab with id E6DD3C88876250F9827D3B3AF90FE88A
+[2026-05-07 08:43:45,740][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 08:43:45,740][INFO]: [CSS_Loader] Failed to connect to tab with id E6DD3C88876250F9827D3B3AF90FE88A
+[2026-05-07 08:43:50,745][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 08:43:50,745][INFO]: [CSS_Loader] Failed to connect to tab with id E6DD3C88876250F9827D3B3AF90FE88A
+[2026-05-07 08:43:55,747][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 08:43:55,747][INFO]: [CSS_Loader] Failed to connect to tab with id E6DD3C88876250F9827D3B3AF90FE88A
+[2026-05-07 08:44:00,748][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 08:44:00,748][INFO]: [CSS_Loader] Failed to connect to tab with id E6DD3C88876250F9827D3B3AF90FE88A
+[2026-05-07 08:44:05,752][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 08:44:05,752][INFO]: [CSS_Loader] Failed to connect to tab with id E6DD3C88876250F9827D3B3AF90FE88A
+[2026-05-07 08:44:10,754][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 08:44:10,754][INFO]: [CSS_Loader] Failed to connect to tab with id E6DD3C88876250F9827D3B3AF90FE88A
+[2026-05-07 08:44:15,756][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 08:44:15,756][INFO]: [CSS_Loader] Failed to connect to tab with id E6DD3C88876250F9827D3B3AF90FE88A
+[2026-05-07 08:44:20,759][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 08:44:20,760][INFO]: [CSS_Loader] Failed to connect to tab with id E6DD3C88876250F9827D3B3AF90FE88A
+[2026-05-07 08:44:25,761][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 08:44:25,761][INFO]: [CSS_Loader] Failed to connect to tab with id E6DD3C88876250F9827D3B3AF90FE88A
+[2026-05-07 08:44:30,765][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 08:44:30,765][INFO]: [CSS_Loader] Failed to connect to tab with id E6DD3C88876250F9827D3B3AF90FE88A
+[2026-05-07 08:44:35,768][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 08:44:35,769][INFO]: [CSS_Loader] Failed to connect to tab with id E6DD3C88876250F9827D3B3AF90FE88A
+[2026-05-07 08:44:38,615][INFO]: [CSS_Loader] Disconnected from tab: MainMenu_uid7
+[2026-05-07 08:44:38,619][INFO]: [CSS_Loader] Disconnected from tab: QuickAccess_uid7
+[2026-05-07 08:44:38,620][INFO]: [CSS_Loader] Disconnected from tab: notificationtoasts_uid7
+[2026-05-07 08:44:38,621][INFO]: [CSS_Loader] Disconnected from tab: SP Overlay: 8704/393221/0
+[2026-05-07 08:44:39,614][INFO]: [CSS_Loader] Disconnected from tab: 
+[2026-05-07 08:44:40,770][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (5)
+[2026-05-07 08:44:40,770][INFO]: [CSS_Loader] Failed to connect to tab with id E6DD3C88876250F9827D3B3AF90FE88A
+[2026-05-07 08:44:40,771][ERROR]: Task exception was never retrieved
+future: <Task finished name='Task-77' coro=<BrowserTabHook._init() done, defined at /home/murderfrommars/homebrew/plugins/SDH-CssLoader/css_browserhook.py:22> exception=ValueError('list.remove(x): x not in list')>
+Traceback (most recent call last):
+  File "/home/murderfrommars/homebrew/plugins/SDH-CssLoader/css_browserhook.py", line 30, in _init
+    self.hook.connected_tabs.remove(self)
+ValueError: list.remove(x): x not in list
+[2026-05-07 08:48:30,885][INFO]: [CSS_Loader] Connected to tab: MainMenu_uid12
+[2026-05-07 08:48:30,885][INFO]: [CSS_Loader] Connected to tab: notificationtoasts_uid12
+[2026-05-07 08:48:30,885][INFO]: [CSS_Loader] Connected to tab: SP Overlay: 10268/720901/0
+[2026-05-07 08:48:30,885][INFO]: [CSS_Loader] Connected to tab: QuickAccess_uid12
+[2026-05-07 08:48:30,888][INFO]: [CSS_Loader] Committing css transaction on MainMenu_uid12 +11 -0
+[2026-05-07 08:48:30,889][INFO]: [CSS_Loader] Committing css transaction on notificationtoasts_uid12 +2 -0
+[2026-05-07 08:48:30,897][INFO]: [CSS_Loader] Committing css transaction on SP Overlay: 10268/720901/0 +40 -0
+[2026-05-07 08:48:30,899][INFO]: [CSS_Loader] Committing css transaction on QuickAccess_uid12 +11 -0
+[2026-05-07 08:48:35,887][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 08:48:35,888][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 08:48:40,890][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 08:48:40,890][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 08:48:45,892][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 08:48:45,892][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 08:48:50,895][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 08:48:50,895][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 08:48:55,896][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 08:48:55,897][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 08:49:00,898][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 08:49:00,898][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 08:49:05,901][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 08:49:05,901][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 08:49:10,903][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 08:49:10,904][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 08:49:15,905][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 08:49:15,905][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 08:49:20,908][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 08:49:20,908][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 08:49:25,911][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 08:49:25,911][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 08:49:30,913][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 08:49:30,913][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 08:49:35,915][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 08:49:35,916][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 08:49:40,918][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 08:49:40,918][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 08:49:45,918][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 08:49:45,919][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 08:49:50,921][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 08:49:50,922][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 08:49:55,924][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 08:49:55,924][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 08:50:00,927][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 08:50:00,927][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 08:50:05,929][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 08:50:05,929][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 08:50:10,931][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 08:50:10,932][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 08:50:15,933][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 08:50:15,933][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 08:50:20,936][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 08:50:20,937][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 08:50:25,938][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 08:50:25,939][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 08:50:30,940][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 08:50:30,940][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 08:50:35,943][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 08:50:35,943][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 08:50:40,944][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 08:50:40,945][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 08:50:45,946][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 08:50:45,946][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 08:50:50,949][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 08:50:50,950][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 08:50:55,951][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 08:50:55,952][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 08:51:00,952][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 08:51:00,952][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 08:51:05,955][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 08:51:05,955][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 08:51:10,958][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 08:51:10,959][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 08:51:15,959][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 08:51:15,960][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 08:51:20,963][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 08:51:20,963][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 08:51:25,965][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 08:51:25,965][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 08:51:30,967][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 08:51:30,967][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 08:51:35,970][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 08:51:35,970][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 08:51:40,973][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 08:51:40,973][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 08:51:45,973][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 08:51:45,973][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 08:51:50,976][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 08:51:50,976][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 08:51:55,978][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 08:51:55,978][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 08:52:00,980][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 08:52:00,980][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 08:52:05,982][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 08:52:05,982][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 08:52:10,984][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 08:52:10,984][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 08:52:15,986][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 08:52:15,986][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 08:52:20,990][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 08:52:20,990][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 08:52:25,993][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 08:52:25,993][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 08:52:30,995][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 08:52:30,995][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 08:52:36,000][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 08:52:36,000][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 08:52:41,004][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 08:52:41,004][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 08:52:46,006][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 08:52:46,006][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 08:52:51,010][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 08:52:51,010][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 08:52:56,012][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 08:52:56,012][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 08:53:01,015][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 08:53:01,015][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 08:53:06,018][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 08:53:06,018][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 08:53:11,020][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 08:53:11,020][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 08:53:16,022][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 08:53:16,022][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 08:53:21,026][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 08:53:21,026][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 08:53:26,028][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 08:53:26,028][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 08:53:31,030][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 08:53:31,030][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 08:53:36,033][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 08:53:36,033][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 08:53:41,035][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 08:53:41,035][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 08:53:46,036][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 08:53:46,036][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 08:53:51,039][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 08:53:51,039][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 08:53:56,043][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 08:53:56,043][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 08:54:01,044][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 08:54:01,044][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 08:54:06,047][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 08:54:06,047][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 08:54:11,049][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 08:54:11,049][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 08:54:16,051][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 08:54:16,051][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 08:54:21,054][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 08:54:21,054][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 08:54:26,056][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 08:54:26,056][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 08:54:31,059][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 08:54:31,059][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 08:54:36,062][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 08:54:36,062][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 08:54:41,064][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 08:54:41,064][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 08:54:46,066][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 08:54:46,066][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 08:54:51,070][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 08:54:51,070][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 08:54:56,073][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 08:54:56,073][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 08:55:01,075][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 08:55:01,075][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 08:55:06,078][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 08:55:06,078][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 08:55:11,080][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 08:55:11,080][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 08:55:16,081][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 08:55:16,081][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 08:55:21,085][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 08:55:21,085][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 08:55:26,087][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 08:55:26,087][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 08:55:31,091][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 08:55:31,091][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 08:55:36,095][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 08:55:36,095][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 08:55:41,098][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 08:55:41,098][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 08:55:46,102][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 08:55:46,102][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 08:55:51,104][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 08:55:51,104][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 08:55:56,106][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 08:55:56,106][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 08:56:01,108][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 08:56:01,109][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 08:56:06,111][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 08:56:06,111][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 08:56:11,112][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 08:56:11,113][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 08:56:16,114][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 08:56:16,114][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 08:56:21,117][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 08:56:21,117][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 08:56:26,118][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 08:56:26,118][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 08:56:31,121][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 08:56:31,122][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 08:56:36,123][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 08:56:36,124][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 08:56:41,126][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 08:56:41,126][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 08:56:46,129][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 08:56:46,130][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 08:56:51,131][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 08:56:51,131][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 08:56:56,133][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 08:56:56,133][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 08:57:01,137][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 08:57:01,137][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 08:57:06,140][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 08:57:06,140][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 08:57:11,142][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 08:57:11,143][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 08:57:16,145][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 08:57:16,145][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 08:57:21,147][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 08:57:21,148][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 08:57:26,149][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 08:57:26,150][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 08:57:31,154][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 08:57:31,154][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 08:57:36,155][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 08:57:36,155][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 08:57:41,156][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 08:57:41,157][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 08:57:46,160][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 08:57:46,161][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 08:57:51,164][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 08:57:51,164][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 08:57:56,166][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 08:57:56,166][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 08:58:01,170][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 08:58:01,170][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 08:58:06,172][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 08:58:06,172][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 08:58:11,174][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 08:58:11,174][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 08:58:16,176][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 08:58:16,176][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 08:58:21,179][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 08:58:21,179][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 08:58:26,181][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 08:58:26,181][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 08:58:31,184][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 08:58:31,184][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 08:58:36,186][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 08:58:36,187][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 08:58:41,188][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 08:58:41,189][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 08:58:46,192][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 08:58:46,193][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 08:58:51,195][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 08:58:51,195][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 08:58:56,197][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 08:58:56,197][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 08:59:01,201][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 08:59:01,201][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 08:59:06,204][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 08:59:06,204][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 08:59:11,206][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 08:59:11,206][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 08:59:16,208][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 08:59:16,208][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 08:59:21,210][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 08:59:21,210][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 08:59:26,212][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 08:59:26,212][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 08:59:31,215][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 08:59:31,215][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 08:59:36,217][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 08:59:36,218][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 08:59:41,219][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 08:59:41,219][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 08:59:46,221][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 08:59:46,221][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 08:59:51,224][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 08:59:51,224][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 08:59:56,225][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 08:59:56,225][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 09:00:01,229][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 09:00:01,230][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 09:00:06,233][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 09:00:06,233][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 09:00:11,234][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 09:00:11,234][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 09:00:16,235][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 09:00:16,236][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 09:00:21,237][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 09:00:21,238][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 09:00:26,239][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 09:00:26,240][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 09:00:31,243][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 09:00:31,243][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 09:00:36,246][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 09:00:36,246][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 09:00:41,247][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 09:00:41,247][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 09:00:46,251][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 09:00:46,251][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 09:00:51,254][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 09:00:51,254][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 09:00:56,256][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 09:00:56,256][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 09:01:01,259][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 09:01:01,260][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 09:01:06,263][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 09:01:06,263][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 09:01:11,264][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 09:01:11,264][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 09:01:16,266][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 09:01:16,266][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 09:01:21,268][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 09:01:21,269][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 09:01:26,269][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 09:01:26,269][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 09:01:31,272][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 09:01:31,273][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 09:01:36,276][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 09:01:36,276][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 09:01:41,278][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 09:01:41,278][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 09:01:46,281][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 09:01:46,281][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 09:01:51,283][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 09:01:51,283][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 09:01:56,285][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 09:01:56,285][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 09:02:01,288][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 09:02:01,288][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 09:02:06,291][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 09:02:06,292][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 09:02:11,293][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 09:02:11,293][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 09:02:16,295][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 09:02:16,295][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 09:02:21,297][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 09:02:21,297][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 09:02:26,299][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 09:02:26,300][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 09:02:31,302][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 09:02:31,303][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 09:02:36,304][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 09:02:36,305][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 09:02:41,306][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 09:02:41,306][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 09:02:46,309][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 09:02:46,309][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 09:02:51,311][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 09:02:51,312][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 09:02:56,313][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 09:02:56,313][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 09:03:01,315][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 09:03:01,316][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 09:03:06,317][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 09:03:06,318][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 09:03:11,319][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 09:03:11,319][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 09:03:16,321][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 09:03:16,321][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 09:03:21,323][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 09:03:21,324][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 09:03:26,324][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 09:03:26,324][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 09:03:31,329][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 09:03:31,329][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 09:03:36,330][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 09:03:36,331][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 09:03:41,332][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 09:03:41,332][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 09:03:46,335][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 09:03:46,336][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 09:03:51,337][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 09:03:51,337][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 09:03:56,338][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 09:03:56,339][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 09:04:01,341][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 09:04:01,342][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 09:04:06,344][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 09:04:06,344][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 09:04:11,346][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 09:04:11,346][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 09:04:16,347][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 09:04:16,347][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 09:04:21,349][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 09:04:21,350][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 09:04:26,351][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 09:04:26,351][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 09:04:31,354][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 09:04:31,354][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 09:04:36,356][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 09:04:36,357][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 09:04:41,357][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 09:04:41,357][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 09:04:46,360][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 09:04:46,360][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 09:04:51,361][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 09:04:51,362][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 09:04:56,362][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 09:04:56,363][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 09:05:01,366][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 09:05:01,367][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 09:05:06,368][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 09:05:06,368][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 09:05:11,368][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 09:05:11,369][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 09:05:16,370][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 09:05:16,370][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 09:05:21,372][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 09:05:21,373][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 09:05:26,373][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 09:05:26,373][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 09:05:31,376][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 09:05:31,376][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 09:05:36,378][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 09:05:36,379][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 09:05:41,380][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 09:05:41,380][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 09:05:46,383][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 09:05:46,384][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 09:05:51,385][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 09:05:51,385][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 09:05:56,386][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 09:05:56,386][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 09:06:01,389][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 09:06:01,390][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 09:06:06,392][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 09:06:06,392][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 09:06:11,393][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 09:06:11,393][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 09:06:16,395][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 09:06:16,395][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 09:06:21,396][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 09:06:21,396][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 09:06:26,398][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 09:06:26,398][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 09:06:31,401][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 09:06:31,401][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 09:06:36,402][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 09:06:36,402][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 09:06:41,404][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 09:06:41,404][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 09:06:46,406][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 09:06:46,406][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 09:06:51,408][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 09:06:51,408][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 09:06:56,409][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 09:06:56,409][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 09:07:01,412][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 09:07:01,412][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 09:07:06,415][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 09:07:06,415][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 09:07:11,417][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 09:07:11,417][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 09:07:16,419][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 09:07:16,420][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 09:07:21,420][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 09:07:21,420][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 09:07:26,422][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 09:07:26,422][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 09:07:31,425][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 09:07:31,426][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 09:07:36,426][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 09:07:36,427][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 09:07:41,427][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 09:07:41,428][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 09:07:46,431][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 09:07:46,431][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 09:07:51,434][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 09:07:51,434][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 09:07:56,435][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 09:07:56,435][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 09:08:01,438][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 09:08:01,439][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 09:08:06,440][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 09:08:06,440][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 09:08:11,441][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 09:08:11,441][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 09:08:16,443][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 09:08:16,443][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 09:08:21,444][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 09:08:21,444][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 09:08:26,445][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 09:08:26,445][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 09:08:31,447][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 09:08:31,448][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 09:08:36,448][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 09:08:36,448][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 09:08:41,449][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 09:08:41,449][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 09:08:46,451][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 09:08:46,451][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 09:08:51,453][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 09:08:51,453][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 09:08:56,457][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 09:08:56,457][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 09:09:01,459][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 09:09:01,459][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 09:09:06,461][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 09:09:06,461][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 09:09:11,465][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 09:09:11,465][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 09:09:16,465][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 09:09:16,466][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 09:09:21,468][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 09:09:21,468][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 09:09:26,472][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 09:09:26,472][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 09:09:31,475][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 09:09:31,475][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 09:09:36,475][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 09:09:36,476][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 09:09:41,479][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 09:09:41,480][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 09:09:46,482][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 09:09:46,482][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 09:09:51,485][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 09:09:51,485][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 09:09:56,488][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 09:09:56,489][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 09:10:01,491][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 09:10:01,491][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 09:10:06,493][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 09:10:06,493][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 09:10:11,497][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 09:10:11,497][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 09:10:16,499][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 09:10:16,499][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 09:10:21,500][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 09:10:21,500][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 09:10:26,503][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 09:10:26,503][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 09:10:31,506][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 09:10:31,506][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 09:10:36,507][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 09:10:36,508][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 09:10:41,511][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 09:10:41,511][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 09:10:46,513][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 09:10:46,513][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 09:10:51,515][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 09:10:51,515][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 09:10:56,518][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 09:10:56,519][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 09:11:01,521][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 09:11:01,521][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 09:11:06,523][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 09:11:06,523][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 09:11:11,527][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 09:11:11,528][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 09:11:16,529][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 09:11:16,530][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 09:11:21,532][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 09:11:21,532][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 09:11:26,536][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 09:11:26,536][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 09:11:31,538][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 09:11:31,539][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 09:11:36,539][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 09:11:36,539][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 09:11:41,543][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 09:11:41,543][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 09:11:46,545][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 09:11:46,545][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 09:11:51,546][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 09:11:51,546][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 09:11:56,549][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 09:11:56,550][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 09:12:01,552][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 09:12:01,552][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 09:12:06,554][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 09:12:06,555][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 09:12:11,558][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 09:12:11,558][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 09:12:16,560][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 09:12:16,561][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 09:12:21,561][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 09:12:21,561][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 09:12:26,565][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 09:12:26,565][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 09:12:31,566][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 09:12:31,566][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 09:12:36,567][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 09:12:36,567][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 09:12:41,570][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 09:12:41,571][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 09:12:46,572][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 09:12:46,572][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 09:12:51,574][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 09:12:51,574][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 09:12:56,576][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 09:12:56,576][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 09:13:01,579][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 09:13:01,579][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 09:13:06,581][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 09:13:06,581][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 09:13:11,585][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 09:13:11,585][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 09:13:16,586][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 09:13:16,586][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 09:13:21,587][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 09:13:21,587][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 09:13:26,591][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 09:13:26,591][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 09:13:31,593][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 09:13:31,594][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 09:13:36,594][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 09:13:36,594][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 09:13:41,598][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 09:13:41,599][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 09:13:46,601][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 09:13:46,602][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 09:13:51,603][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 09:13:51,604][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 09:13:56,607][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 09:13:56,607][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 09:14:01,610][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 09:14:01,610][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 09:14:06,612][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 09:14:06,612][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 09:14:11,615][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 09:14:11,615][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 09:14:16,618][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 09:14:16,618][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 09:14:21,619][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 09:14:21,619][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 09:14:26,623][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 09:14:26,623][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 09:14:31,625][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 09:14:31,625][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 09:14:36,627][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 09:14:36,627][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 09:14:41,629][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 09:14:41,630][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 09:14:46,632][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 09:14:46,632][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 09:14:51,633][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 09:14:51,634][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 09:14:56,636][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 09:14:56,636][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 09:15:01,638][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 09:15:01,638][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 09:15:06,641][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 09:15:06,642][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 09:15:11,645][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 09:15:11,646][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 09:15:16,647][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 09:15:16,647][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 09:15:21,648][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 09:15:21,648][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 09:15:26,653][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 09:15:26,653][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 09:15:31,656][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 09:15:31,656][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 09:15:36,657][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 09:15:36,657][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 09:15:41,660][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 09:15:41,660][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 09:15:46,663][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 09:15:46,664][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 09:15:51,664][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 09:15:51,664][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 09:15:56,667][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 09:15:56,667][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 09:16:01,670][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 09:16:01,670][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 09:16:06,672][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 09:16:06,672][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 09:16:11,675][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 09:16:11,675][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 09:16:16,677][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 09:16:16,678][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 09:16:21,678][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 09:16:21,678][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 09:16:26,682][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 09:16:26,682][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 09:16:31,685][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 09:16:31,685][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 09:16:36,687][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 09:16:36,687][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 09:16:41,691][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 09:16:41,691][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 09:16:46,693][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 09:16:46,693][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 09:16:51,694][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 09:16:51,694][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 09:16:56,697][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 09:16:56,697][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 09:17:01,700][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 09:17:01,700][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 09:17:06,700][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 09:17:06,701][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 09:17:11,703][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 09:17:11,704][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 09:17:16,705][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 09:17:16,705][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 09:17:21,706][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 09:17:21,706][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 09:17:26,709][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 09:17:26,709][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 09:17:31,711][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 09:17:31,712][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 09:17:36,712][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 09:17:36,713][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 09:17:41,715][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 09:17:41,715][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 09:17:46,718][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 09:17:46,718][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 09:17:51,719][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 09:17:51,720][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 09:17:56,722][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 09:17:56,722][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 09:18:01,725][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 09:18:01,725][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 09:18:06,726][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 09:18:06,727][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 09:18:11,729][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 09:18:11,729][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 09:18:16,731][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 09:18:16,731][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 09:18:21,732][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 09:18:21,732][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 09:18:26,736][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 09:18:26,736][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 09:18:31,738][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 09:18:31,738][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 09:18:36,738][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 09:18:36,738][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 09:18:41,741][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 09:18:41,742][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 09:18:46,743][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 09:18:46,743][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 09:18:51,744][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 09:18:51,744][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 09:18:56,747][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 09:18:56,747][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 09:19:01,749][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 09:19:01,750][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 09:19:06,751][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 09:19:06,751][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 09:19:11,754][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 09:19:11,755][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 09:19:16,756][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 09:19:16,756][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 09:19:21,758][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 09:19:21,758][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 09:19:26,761][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 09:19:26,761][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 09:19:31,765][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 09:19:31,765][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 09:19:36,767][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 09:19:36,767][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 09:19:41,770][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 09:19:41,771][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 09:19:46,772][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 09:19:46,772][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 09:19:51,773][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 09:19:51,773][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 09:19:56,776][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 09:19:56,776][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 09:20:01,777][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 09:20:01,777][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 09:20:06,779][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 09:20:06,779][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 09:20:11,782][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 09:20:11,783][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 09:20:16,784][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 09:20:16,785][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 09:20:21,785][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 09:20:21,785][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 09:20:26,788][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 09:20:26,788][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 09:20:31,790][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 09:20:31,790][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 09:20:36,791][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 09:20:36,791][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 09:20:41,794][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 09:20:41,795][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 09:20:46,797][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 09:20:46,797][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 09:20:51,798][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 09:20:51,798][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 09:20:56,801][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 09:20:56,802][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 09:21:01,803][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 09:21:01,804][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 09:21:06,804][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 09:21:06,804][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 09:21:11,806][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 09:21:11,807][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 09:21:16,809][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 09:21:16,810][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 09:21:21,811][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 09:21:21,811][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 09:21:26,814][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 09:21:26,814][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 09:21:31,816][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 09:21:31,816][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 09:21:36,818][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 09:21:36,818][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 09:21:41,822][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 09:21:41,822][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 09:21:46,824][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 09:21:46,824][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 09:21:51,825][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 09:21:51,825][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 09:21:56,829][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 09:21:56,829][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 09:22:01,831][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 09:22:01,831][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 09:22:06,832][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 09:22:06,832][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 09:22:11,836][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 09:22:11,836][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 09:22:16,838][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 09:22:16,838][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 09:22:21,839][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 09:22:21,839][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 09:22:26,842][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 09:22:26,842][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 09:22:31,844][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 09:22:31,844][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 09:22:36,845][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 09:22:36,845][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 09:22:41,848][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 09:22:41,849][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 09:22:46,851][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 09:22:46,851][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 09:22:51,851][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 09:22:51,851][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 09:22:56,854][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 09:22:56,855][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 09:23:01,857][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 09:23:01,858][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 09:23:06,858][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 09:23:06,858][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 09:23:11,861][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 09:23:11,861][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 09:23:16,864][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 09:23:16,864][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 09:23:21,867][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 09:23:21,867][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 09:23:26,870][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 09:23:26,870][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 09:23:31,872][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 09:23:31,872][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 09:23:36,875][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 09:23:36,875][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 09:23:41,878][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 09:23:41,878][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 09:23:46,879][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 09:23:46,879][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 09:23:51,883][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 09:23:51,883][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 09:23:56,885][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 09:23:56,885][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 09:24:01,888][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 09:24:01,888][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 09:24:06,891][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 09:24:06,892][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 09:24:11,895][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 09:24:11,895][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 09:24:16,898][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 09:24:16,898][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 09:24:21,903][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 09:24:21,904][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 09:24:26,905][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 09:24:26,906][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 09:24:31,907][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 09:24:31,907][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 09:24:36,911][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 09:24:36,912][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 09:24:41,915][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 09:24:41,915][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 09:24:46,915][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 09:24:46,916][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 09:24:51,919][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 09:24:51,919][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 09:24:56,923][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 09:24:56,923][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 09:25:01,925][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 09:25:01,925][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 09:25:06,929][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 09:25:06,929][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 09:25:11,933][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 09:25:11,933][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 09:25:16,934][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 09:25:16,934][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 09:25:21,937][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 09:25:21,937][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 09:25:26,939][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 09:25:26,940][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 09:25:31,942][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 09:25:31,942][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 09:25:36,944][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 09:25:36,944][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 09:25:41,947][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 09:25:41,947][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 09:25:46,948][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 09:25:46,948][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 09:25:51,951][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 09:25:51,951][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 09:25:56,953][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 09:25:56,953][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 09:26:01,954][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 09:26:01,954][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 09:26:06,957][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 09:26:06,957][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 09:26:11,959][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 09:26:11,959][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 09:26:16,963][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 09:26:16,963][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 09:26:21,967][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 09:26:21,967][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 09:26:26,970][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 09:26:26,970][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 09:26:31,970][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 09:26:31,970][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 09:26:36,973][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 09:26:36,974][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 09:26:41,975][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 09:26:41,975][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 09:26:46,976][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 09:26:46,976][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 09:26:51,981][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 09:26:51,982][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 09:26:56,984][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 09:26:56,984][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 09:27:01,985][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 09:27:01,985][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 09:27:06,988][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 09:27:06,988][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 09:27:11,992][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 09:27:11,992][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 09:27:16,994][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 09:27:16,995][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 09:27:21,998][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 09:27:21,999][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 09:27:27,001][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 09:27:27,001][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 09:27:32,002][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 09:27:32,002][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 09:27:37,005][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 09:27:37,006][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 09:27:42,008][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 09:27:42,008][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 09:27:47,010][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 09:27:47,010][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 09:27:52,014][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 09:27:52,014][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 09:27:57,017][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 09:27:57,017][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 09:28:02,018][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 09:28:02,018][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 09:28:07,021][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 09:28:07,021][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 09:28:12,024][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 09:28:12,024][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 09:28:17,025][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 09:28:17,025][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 09:28:22,028][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 09:28:22,028][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 09:28:27,032][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 09:28:27,032][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 09:28:32,033][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 09:28:32,033][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 09:28:37,036][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 09:28:37,037][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 09:28:42,038][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 09:28:42,039][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 09:28:47,040][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 09:28:47,040][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 09:28:52,043][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 09:28:52,044][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 09:28:57,046][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 09:28:57,046][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 09:29:02,047][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 09:29:02,047][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 09:29:07,051][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 09:29:07,051][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 09:29:12,053][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 09:29:12,053][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 09:29:17,055][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (10)
+[2026-05-07 09:29:17,055][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 09:29:21,945][INFO]: [CSS_Loader] Disconnected from tab: MainMenu_uid12
+[2026-05-07 09:29:21,948][INFO]: [CSS_Loader] Disconnected from tab: QuickAccess_uid12
+[2026-05-07 09:29:21,949][INFO]: [CSS_Loader] Disconnected from tab: notificationtoasts_uid12
+[2026-05-07 09:29:21,950][INFO]: [CSS_Loader] Disconnected from tab: SP Overlay: 10268/720901/0
+[2026-05-07 09:29:22,057][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (6)
+[2026-05-07 09:29:22,057][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 09:29:22,944][INFO]: [CSS_Loader] Disconnected from tab: 
+[2026-05-07 09:29:27,058][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:272] Request for Runtime.evaluate took more than 5s. Assuming it failed (5)
+[2026-05-07 09:29:27,058][INFO]: [CSS_Loader] Failed to connect to tab with id DAF5C9348B283086AAFBE390C1E4DA1E
+[2026-05-07 09:29:27,059][ERROR]: Task exception was never retrieved
+future: <Task finished name='Task-574' coro=<BrowserTabHook._init() done, defined at /home/murderfrommars/homebrew/plugins/SDH-CssLoader/css_browserhook.py:22> exception=ValueError('list.remove(x): x not in list')>
+Traceback (most recent call last):
+  File "/home/murderfrommars/homebrew/plugins/SDH-CssLoader/css_browserhook.py", line 30, in _init
+    self.hook.connected_tabs.remove(self)
+ValueError: list.remove(x): x not in list
+[2026-05-07 09:37:30,668][INFO]: [CSS_Loader] Disconnected from tab: MainMenu_uid2
+[2026-05-07 09:37:30,672][INFO]: [CSS_Loader] Disconnected from tab: QuickAccess_uid2
+[2026-05-07 09:37:30,675][INFO]: [CSS_Loader] Disconnected from tab: notificationtoasts_uid2
+[2026-05-07 09:37:31,834][INFO]: [CSS_Loader] Disconnected from tab: SharedJSContext
+[2026-05-07 09:37:35,370][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:437] [Health Check] Cannot connect to host 127.0.0.1:8080 ssl:default [Connect call failed ('127.0.0.1', 8080)]
+[2026-05-07 09:37:38,374][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:437] [Health Check] Cannot connect to host 127.0.0.1:8080 ssl:default [Connect call failed ('127.0.0.1', 8080)]
+[2026-05-07 09:37:41,377][INFO]: [CSS_Loader] [FAIL] [css_browserhook.py:437] [Health Check] Cannot connect to host 127.0.0.1:8080 ssl:default [Connect call failed ('127.0.0.1', 8080)]
+[2026-05-07 09:37:45,531][INFO]: [CSS_Loader] Connected to Steam Browser
+[2026-05-07 09:37:45,541][INFO]: [CSS_Loader] Connected to tab: SharedJSContext
+[2026-05-07 09:37:45,541][INFO]: [CSS_Loader] Connected to tab: Steam Big Picture Mode
+[2026-05-07 09:37:45,550][INFO]: [CSS_Loader] Committing css transaction on Steam Big Picture Mode +40 -0
+[2026-05-07 09:37:47,325][INFO]: [CSS_Loader] Connected to tab: QuickAccess_uid2
+[2026-05-07 09:37:47,326][INFO]: [CSS_Loader] Connected to tab: MainMenu_uid2
+[2026-05-07 09:37:47,340][INFO]: [CSS_Loader] Committing css transaction on QuickAccess_uid2 +11 -0
+[2026-05-07 09:37:47,343][INFO]: [CSS_Loader] Committing css transaction on MainMenu_uid2 +11 -0
+[2026-05-07 09:37:57,326][INFO]: [CSS_Loader] Connected to tab: notificationtoasts_uid2
+[2026-05-07 09:37:57,328][INFO]: [CSS_Loader] Committing css transaction on notificationtoasts_uid2 +2 -0
+[2026-05-07 10:22:23,449][INFO]: Calling Loader unload function for CSS Loader.
+[2026-05-07 10:22:23,449][INFO]: Attempting to unload with plugin CSS Loader's "_unload" function.
+
+[2026-05-07 10:22:23,449][INFO]: Could not find "_unload" in CSS Loader's main.py
+

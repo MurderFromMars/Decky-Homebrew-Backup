@@ -1,0 +1,221 @@
+{
+  "name": "Center Home Layout",
+  "author": "ACViper",
+  "version": "v1.3",
+  "manifest_version": 5,
+  "inject": {
+    "shared.css": [
+      "bigpicture"
+    ]
+  },
+  "dependencies": {
+    "Centered Game Text": {}
+  },
+  "patches": {
+    "Background": {
+      "default": "Default",
+      "type": "slider",
+      "values": {
+        "Default": {
+          "--shtbg-ani": [
+            "_3WXchKkPvnl2QloRaF5aQ7 25s ease 0s alternate",
+            "SP"
+          ],
+          "--shtbp-tv": [
+            "-15vh",
+            "SP"
+          ],
+          "--shtbp": [
+            "0px",
+            "SP"
+          ]
+        },
+        "Raised": {
+          "--shtbg-ani": [
+            "none",
+            "SP"
+          ],
+          "--shtbp-tv": [
+            "10vh",
+            "SP"
+          ],
+          "--shtbp": [
+            "110px",
+            "SP"
+          ],
+          "--wbi": [
+            "linear-gradient(to top, transparent 0%, black 50%)",
+            "SP"
+          ]
+        },
+        "Blurred": {
+          "--shtbg-ani": [
+            "none",
+            "SP"
+          ],
+          "--shtbp-tv": [
+            "-15vh",
+            "SP"
+          ],
+          "blur.css": [
+            "SP"
+          ],
+          "--shtbp": [
+            "0px",
+            "SP"
+          ]
+        }
+      }
+    },
+    "Game Title Font Size": {
+      "default": "Default",
+      "type": "slider",
+      "values": {
+        "Default": {
+          "--shtts": [
+            "100%",
+            "SP"
+          ],
+          "--shtgr": [
+            "36px",
+            "SP"
+          ],
+          "--shtts-tv": [
+            "115%",
+            "SP"
+          ],
+          "--shtgr-tv": [
+            "41px",
+            "SP"
+          ]
+        },
+        "Big": {
+          "--shtts": [
+            "115%",
+            "SP"
+          ],
+          "--shtgr": [
+            "30px",
+            "SP"
+          ],
+          "--shtts-tv": [
+            "130%",
+            "SP"
+          ],
+          "--shtgr-tv": [
+            "34px",
+            "SP"
+          ]
+        },
+        "Large": {
+          "--shtts": [
+            "130%",
+            "SP"
+          ],
+          "--shtgr": [
+            "24px",
+            "SP"
+          ],
+          "--shtts-tv": [
+            "145%",
+            "SP"
+          ],
+          "--shtgr-tv": [
+            "29px",
+            "SP"
+          ]
+        }
+      }
+    },
+    "Disable 'Recent Games' Text": {
+      "default": "No",
+      "type": "checkbox",
+      "values": {
+        "No": {},
+        "Yes": {
+          "--shtrecent": [
+            "0",
+            "SP"
+          ]
+        }
+      }
+    },
+    "Disable Game Highlight": {
+      "default": "No",
+      "type": "checkbox",
+      "values": {
+        "No": {
+          "--shtgh": [
+            ".5",
+            "SP"
+          ]
+        },
+        "Yes": {
+          "--shtgh": [
+            "0",
+            "SP"
+          ]
+        }
+      }
+    },
+    "Hide Bottom Buttons": {
+      "default": "No",
+      "type": "checkbox",
+      "values": {
+        "No": {
+          "--shtt": [
+            "120px",
+            "SP"
+          ],
+          "--shttr": [
+            "-17px",
+            "SP"
+          ],
+          "--shtbgh": [
+            "0px",
+            "SP"
+          ],
+          "--shtt-tv": [
+            "3vh",
+            "SP"
+          ],
+          "--shttr-tv": [
+            "7.25vh",
+            "SP"
+          ],
+          "--shtbgh-tv": [
+            "0vh",
+            "SP"
+          ]
+        },
+        "Yes": {
+          "--shtt": [
+            "170px",
+            "SP"
+          ],
+          "--shttr": [
+            "-21px",
+            "SP"
+          ],
+          "--shtbgh": [
+            "25px",
+            "SP"
+          ],
+          "--shtt-tv": [
+            "18vh",
+            "SP"
+          ],
+          "--shttr-tv": [
+            "-4.2vh",
+            "SP"
+          ],
+          "--shtbgh-tv": [
+            "18vh",
+            "SP"
+          ]
+        }
+      }
+    }
+  },
+  "id": "f134d164-7a0b-4355-b6f0-d093fca5f7c3"
+}

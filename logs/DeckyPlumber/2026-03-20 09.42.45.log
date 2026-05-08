@@ -1,0 +1,24 @@
+[2026-03-20 09:42:45,139][INFO]: Migrations
+[2026-03-20 09:42:45,139][INFO]: Calling Loader unload function for DeckyPlumber.
+[2026-03-20 09:42:45,139][INFO]: Attempting to unload with plugin DeckyPlumber's "_unload" function.
+
+[2026-03-20 09:42:45,139][INFO]: Goodbye World!
+[2026-03-20 09:42:45,139][INFO]: Unloaded DeckyPlumber
+
+[2026-03-20 09:42:45,139][ERROR]: Task was destroyed but it is pending!
+task: <Task pending name='Task-924' coro=<Plugin._main() running at /home/murderfrommars/homebrew/plugins/DeckyPlumber/main.py:15>>
+[2026-03-20 09:42:45,139][ERROR]: Task exception was never retrieved
+future: <Task finished name='Task-923' coro=<SandboxedPlugin.shutdown() done, defined at decky_loader/plugin/sandboxed_plugin.py:168> exception=SystemExit(0)>
+Traceback (most recent call last):
+  File "decky_loader/plugin/sandboxed_plugin.py", line 130, in initialize
+  File "asyncio/base_events.py", line 607, in run_forever
+    thread.start()
+            ^^^^^^^
+  File "asyncio/base_events.py", line 1922, in _run_once
+    # Handles also have a context.
+    ^^^^^^^^^^^^^
+  File "asyncio/events.py", line 80, in _run
+  File "decky_loader/plugin/sandboxed_plugin.py", line 182, in shutdown
+SystemExit: 0
+[2026-03-20 09:42:45,140][ERROR]: Task was destroyed but it is pending!
+task: <Task pending name='Task-925' coro=<UnixSocket.setup_server() running at decky_loader/localplatform/localsocket.py:25>>

@@ -1,0 +1,100 @@
+[2025-12-14 21:59:26,871][INFO]: Running decky-lsfg-vk plugin migrations
+[2025-12-14 21:59:26,871][INFO]: decky-lsfg-vk plugin migrations completed
+[2025-12-14 21:59:26,871][INFO]: decky-lsfg-vk plugin loaded
+[2025-12-14 21:59:30,173][INFO]: Installation check: lib=False, json=False, config=False
+[2025-12-14 21:59:30,173][INFO]: Found additional Steam library: /home/murderfrommars/.local/share/Steam
+[2025-12-14 21:59:30,173][INFO]: Found additional Steam library: /mnt/e9e3c6a4-67bd-4775-858e-907cbe369569/SteamLibrary
+[2025-12-14 21:59:30,174][INFO]: Found 2 Steam library paths: ['/home/murderfrommars/.local/share/Steam', '/mnt/e9e3c6a4-67bd-4775-858e-907cbe369569/SteamLibrary']
+[2025-12-14 21:59:30,174][INFO]: Found additional Steam library: /home/murderfrommars/.local/share/Steam
+[2025-12-14 21:59:30,174][INFO]: Found additional Steam library: /mnt/e9e3c6a4-67bd-4775-858e-907cbe369569/SteamLibrary
+[2025-12-14 21:59:30,174][INFO]: Found 2 Steam library paths: ['/home/murderfrommars/.local/share/Steam', '/mnt/e9e3c6a4-67bd-4775-858e-907cbe369569/SteamLibrary']
+[2025-12-14 21:59:30,174][INFO]: Found additional Steam library: /home/murderfrommars/.local/share/Steam
+[2025-12-14 21:59:30,174][INFO]: Found additional Steam library: /mnt/e9e3c6a4-67bd-4775-858e-907cbe369569/SteamLibrary
+[2025-12-14 21:59:30,174][INFO]: Found 2 Steam library paths: ['/home/murderfrommars/.local/share/Steam', '/mnt/e9e3c6a4-67bd-4775-858e-907cbe369569/SteamLibrary']
+[2025-12-14 22:00:21,876][INFO]: Installation check: lib=False, json=False, config=False
+[2025-12-14 22:00:21,876][INFO]: Found additional Steam library: /home/murderfrommars/.local/share/Steam
+[2025-12-14 22:00:21,876][INFO]: Found additional Steam library: /mnt/e9e3c6a4-67bd-4775-858e-907cbe369569/SteamLibrary
+[2025-12-14 22:00:21,876][INFO]: Found 2 Steam library paths: ['/home/murderfrommars/.local/share/Steam', '/mnt/e9e3c6a4-67bd-4775-858e-907cbe369569/SteamLibrary']
+[2025-12-14 22:00:21,876][INFO]: Found additional Steam library: /home/murderfrommars/.local/share/Steam
+[2025-12-14 22:00:21,877][INFO]: Found additional Steam library: /mnt/e9e3c6a4-67bd-4775-858e-907cbe369569/SteamLibrary
+[2025-12-14 22:00:21,877][INFO]: Found 2 Steam library paths: ['/home/murderfrommars/.local/share/Steam', '/mnt/e9e3c6a4-67bd-4775-858e-907cbe369569/SteamLibrary']
+[2025-12-14 22:00:21,877][INFO]: Found additional Steam library: /home/murderfrommars/.local/share/Steam
+[2025-12-14 22:00:21,877][INFO]: Found additional Steam library: /mnt/e9e3c6a4-67bd-4775-858e-907cbe369569/SteamLibrary
+[2025-12-14 22:00:21,877][INFO]: Found 2 Steam library paths: ['/home/murderfrommars/.local/share/Steam', '/mnt/e9e3c6a4-67bd-4775-858e-907cbe369569/SteamLibrary']
+[2025-12-14 22:00:44,504][INFO]: Installation check: lib=False, json=False, config=False
+[2025-12-14 22:00:44,504][INFO]: Found DLL via HOME/.local/share: /home/murderfrommars/.local/share/Steam/steamapps/common/Lossless Scaling/Lossless.dll
+[2025-12-14 22:00:44,505][INFO]: Found DLL via HOME/.local/share: /home/murderfrommars/.local/share/Steam/steamapps/common/Lossless Scaling/Lossless.dll
+[2025-12-14 22:00:44,505][INFO]: Found DLL via HOME/.local/share: /home/murderfrommars/.local/share/Steam/steamapps/common/Lossless Scaling/Lossless.dll
+[2025-12-14 22:01:08,277][INFO]: Installation check: lib=False, json=False, config=False
+[2025-12-14 22:01:08,277][INFO]: Found DLL via HOME/.local/share: /home/murderfrommars/.local/share/Steam/steamapps/common/Lossless Scaling/Lossless.dll
+[2025-12-14 22:01:08,277][INFO]: Found DLL via HOME/.local/share: /home/murderfrommars/.local/share/Steam/steamapps/common/Lossless Scaling/Lossless.dll
+[2025-12-14 22:01:08,277][INFO]: Found DLL via HOME/.local/share: /home/murderfrommars/.local/share/Steam/steamapps/common/Lossless Scaling/Lossless.dll
+[2025-12-14 22:01:10,808][INFO]: Ensured directories exist: /home/murderfrommars/.local/lib, /home/murderfrommars/.local/share/vulkan/implicit_layer.d, /home/murderfrommars/.config/lsfg-vk
+[2025-12-14 22:01:10,820][INFO]: Copied liblsfg-vk.so to /home/murderfrommars/.local/lib/liblsfg-vk.so
+[2025-12-14 22:01:10,820][INFO]: Fixed library_path from 'liblsfg-vk.so' to '../../../lib/liblsfg-vk.so'
+[2025-12-14 22:01:10,820][INFO]: Copied VkLayer_LS_frame_generation.json to /home/murderfrommars/.local/share/vulkan/implicit_layer.d/VkLayer_LS_frame_generation.json
+[2025-12-14 22:01:10,820][INFO]: Found DLL via HOME/.local/share: /home/murderfrommars/.local/share/Steam/steamapps/common/Lossless Scaling/Lossless.dll
+[2025-12-14 22:01:10,820][INFO]: Creating new config file
+[2025-12-14 22:01:10,826][INFO]: Wrote to /home/murderfrommars/.config/lsfg-vk/conf.toml
+[2025-12-14 22:01:10,826][INFO]: Created config file at /home/murderfrommars/.config/lsfg-vk/conf.toml
+[2025-12-14 22:01:10,827][INFO]: Configured DLL path: /home/murderfrommars/.local/share/Steam/steamapps/common/Lossless Scaling/Lossless.dll
+[2025-12-14 22:01:10,827][INFO]: Wrote to /home/murderfrommars/lsfg
+[2025-12-14 22:01:10,827][INFO]: Created lsfg launch script at /home/murderfrommars/lsfg
+[2025-12-14 22:01:10,827][INFO]: lsfg-vk installed successfully
+[2025-12-14 22:01:10,835][INFO]: Parsed script values: {'enable_wsi': False}
+[2025-12-14 22:01:10,846][INFO]: Parsed script values: {'enable_wsi': False}
+[2025-12-14 22:01:22,967][INFO]: Installation check: lib=True, json=True, config=True
+[2025-12-14 22:01:22,968][INFO]: Found DLL via HOME/.local/share: /home/murderfrommars/.local/share/Steam/steamapps/common/Lossless Scaling/Lossless.dll
+[2025-12-14 22:01:22,969][INFO]: Parsed script values: {'enable_wsi': False}
+[2025-12-14 22:01:22,989][INFO]: Parsed script values: {'enable_wsi': False}
+[2025-12-14 22:01:24,962][INFO]: Wrote to /home/murderfrommars/.config/lsfg-vk/conf.toml
+[2025-12-14 22:01:24,963][INFO]: Wrote to /home/murderfrommars/lsfg
+[2025-12-14 22:01:24,964][INFO]: Updated lsfg launch script at /home/murderfrommars/lsfg for profile 'decky-lsfg-vk'
+[2025-12-14 22:01:24,964][INFO]: Updated profile 'decky-lsfg-vk' configuration: dll='/home/murderfrommars/.local/share/Steam/steamapps/common/Lossless Scaling/Lossless.dll', no_fp16=False, multiplier=2, flow_scale=0.8, performance_mode=False, hdr_mode=False, experimental_present_mode='fifo', dxvk_frame_rate=0, enable_wow64=False, disable_steamdeck_mode=False, mangohud_workaround=False, disable_vkbasalt=False, force_enable_vkbasalt=False, enable_wsi=False, enable_zink=False
+[2025-12-14 22:01:24,970][INFO]: Parsed script values: {'enable_wsi': False}
+[2025-12-14 22:01:25,690][INFO]: Wrote to /home/murderfrommars/.config/lsfg-vk/conf.toml
+[2025-12-14 22:01:25,691][INFO]: Wrote to /home/murderfrommars/lsfg
+[2025-12-14 22:01:25,691][INFO]: Updated lsfg launch script at /home/murderfrommars/lsfg for profile 'decky-lsfg-vk'
+[2025-12-14 22:01:25,691][INFO]: Updated profile 'decky-lsfg-vk' configuration: dll='/home/murderfrommars/.local/share/Steam/steamapps/common/Lossless Scaling/Lossless.dll', no_fp16=False, multiplier=3, flow_scale=0.8, performance_mode=False, hdr_mode=False, experimental_present_mode='fifo', dxvk_frame_rate=0, enable_wow64=False, disable_steamdeck_mode=False, mangohud_workaround=False, disable_vkbasalt=False, force_enable_vkbasalt=False, enable_wsi=False, enable_zink=False
+[2025-12-14 22:01:25,697][INFO]: Parsed script values: {'enable_wsi': False}
+[2025-12-14 22:01:39,685][INFO]: Installation check: lib=True, json=True, config=True
+[2025-12-14 22:01:39,685][INFO]: Found DLL via HOME/.local/share: /home/murderfrommars/.local/share/Steam/steamapps/common/Lossless Scaling/Lossless.dll
+[2025-12-14 22:01:39,685][INFO]: Parsed script values: {'enable_wsi': False}
+[2025-12-14 22:01:39,696][INFO]: Parsed script values: {'enable_wsi': False}
+[2025-12-14 22:01:41,017][INFO]: Wrote to /home/murderfrommars/.config/lsfg-vk/conf.toml
+[2025-12-14 22:01:41,018][INFO]: Wrote to /home/murderfrommars/lsfg
+[2025-12-14 22:01:41,018][INFO]: Updated lsfg launch script at /home/murderfrommars/lsfg for profile 'decky-lsfg-vk'
+[2025-12-14 22:01:41,018][INFO]: Updated profile 'decky-lsfg-vk' configuration: dll='/home/murderfrommars/.local/share/Steam/steamapps/common/Lossless Scaling/Lossless.dll', no_fp16=False, multiplier=2, flow_scale=0.8, performance_mode=False, hdr_mode=False, experimental_present_mode='fifo', dxvk_frame_rate=0, enable_wow64=False, disable_steamdeck_mode=False, mangohud_workaround=False, disable_vkbasalt=False, force_enable_vkbasalt=False, enable_wsi=False, enable_zink=False
+[2025-12-14 22:01:41,019][INFO]: Parsed script values: {'enable_wsi': False}
+[2025-12-14 22:16:52,182][INFO]: Calling Loader unload function for Decky LSFG-VK.
+[2025-12-14 22:16:52,182][INFO]: Attempting to unload with plugin Decky LSFG-VK's "_unload" function.
+
+[2025-12-14 22:16:52,182][INFO]: decky-lsfg-vk plugin unloaded
+[2025-12-14 22:16:52,182][INFO]: Unloaded Decky LSFG-VK
+
+[2025-12-14 22:16:52,182][INFO]: Calling Loader uninstall function.
+[2025-12-14 22:16:52,182][INFO]: Attempting to uninstall with plugin Decky LSFG-VK's "_uninstall" function.
+
+[2025-12-14 22:16:52,182][INFO]: decky-lsfg-vk plugin being uninstalled
+[2025-12-14 22:16:52,182][INFO]: Checking for lsfg-vk files to clean up:
+[2025-12-14 22:16:52,182][INFO]:   Library file: /home/murderfrommars/.local/lib/liblsfg-vk.so
+[2025-12-14 22:16:52,182][INFO]:   JSON file: /home/murderfrommars/.local/share/vulkan/implicit_layer.d/VkLayer_LS_frame_generation.json
+[2025-12-14 22:16:52,182][INFO]:   Config file: /home/murderfrommars/.config/lsfg-vk/conf.toml (preserved)
+[2025-12-14 22:16:52,182][INFO]:   Launch script: /home/murderfrommars/lsfg
+[2025-12-14 22:16:52,182][INFO]:   Old script file: /home/murderfrommars/lsfg
+[2025-12-14 22:16:52,183][INFO]: Removed /home/murderfrommars/.local/lib/liblsfg-vk.so
+[2025-12-14 22:16:52,183][INFO]: Removed /home/murderfrommars/.local/share/vulkan/implicit_layer.d/VkLayer_LS_frame_generation.json
+[2025-12-14 22:16:52,183][INFO]: Removed /home/murderfrommars/lsfg
+[2025-12-14 22:16:52,183][INFO]: File not found: /home/murderfrommars/lsfg
+[2025-12-14 22:16:52,183][INFO]: Cleaned up 3 lsfg-vk files during plugin uninstall: ['/home/murderfrommars/.local/lib/liblsfg-vk.so', '/home/murderfrommars/.local/share/vulkan/implicit_layer.d/VkLayer_LS_frame_generation.json', '/home/murderfrommars/lsfg']
+[2025-12-14 22:16:52,183][INFO]: Checking for flatpak extensions to uninstall
+[2025-12-14 22:16:52,183][INFO]: PATH: /usr/local/sbin:/usr/local/bin:/usr/bin
+[2025-12-14 22:16:52,184][INFO]: HOME: /home/murderfrommars
+[2025-12-14 22:16:52,184][INFO]: USER: murderfrommars
+[2025-12-14 22:16:52,205][INFO]: Flatpak found at flatpak: Flatpak 1.16.1
+[2025-12-14 22:16:52,205][INFO]: Running flatpak with PATH: /bin:/usr/local/sbin:/usr/local/bin:/usr/bin
+[2025-12-14 22:16:52,205][INFO]: LD_LIBRARY_PATH removed: True
+[2025-12-14 22:16:52,214][INFO]: Flatpak extension cleanup completed
+[2025-12-14 22:16:52,214][INFO]: decky-lsfg-vk plugin uninstall cleanup completed
+[2025-12-14 22:16:52,214][INFO]: Uninstalled Decky LSFG-VK
+

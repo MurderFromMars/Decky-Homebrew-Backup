@@ -1,0 +1,48 @@
+Version 1.8
+- Added Many Game Recording menu buttons and ui changes
+- Updated Screenshots Menu page mainly focused on the video recording icons
+- Fixed a typo that caused the background on the friends chat to not work properly.
+- Added many small tweaks to certain parts of the Ui.
+- Changed a few small icons to be more consistant.
+- Removed some grey animations in the download section and fixed some ui elements.
+
+Version 1.7
+- Fixed the chatbox in the friends section
+- Fixed Remoteplay Header
+- Fixed some settings menu colours not showing up properly
+- Added Family Share Boxes and some new menu boxes in settings.
+- Fixed some header lines showing up as grey.
+- Fixed Random Grey sections in the Quickaccess Menu and other areas.
+- Added new screenshot Ui buttons
+- Slightly Edited the family settings in the gameview section.
+- Some other things that I forgot lol.
+
+Version 1.6: (Small Fix Update)
+- Fixed A lot of Menu elements in the Friends section and Quickaccess menu that broke due to their elements being renamed.
+
+Version 1.5:
+
+- Fixed Notifications in the Quickaccess Menu showing as grey.
+- Adjusted the Downloads Highlight to contrast a little better.
+- New to Library header is now effected by the colour toggles.
+- Added a changelog to the theme folder.
+
+Version 1.4:
+- Added OLED Black Colour
+- Added Custom Colour Picker
+- Fixed Homescreen Hero when Background is disabled.
+- Adjusted Yellow Colour and Dark Yellow to be more accurate
+- Adjusted some Colours to contast better.
+- Fixed Contrast on some Ui elements mainly the friend section
+- Fixed many mouse highlighted buttons.
+- Replaced the Coloured Deck images with a regular one to contrast better with the custom colour picker.
+
+Version 1.3:
+- Fixed a lot of broken Ui elements that came with the Steam OS 3.5 Update.
+- Changed a few Miniscule Ui elements to contrast better with eachother.
+
+Version 1.2:
+- Fixed a bunch of broken mouse highlighted elements and updated the library filters menu.
+
+Version 1.1:
+- Fixed a bunch of missing Ui elements and the Download over LAN Banner..

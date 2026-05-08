@@ -1,0 +1,294 @@
+/* Steam Controller Settings Background */
+.controllerconfigurator_ControllerConfiguratorMain_APY6j {
+    background-color: radial-gradient(155.42% 100% at 0% 0%, var(--GradientDeckUI-ColourMidtone_Low) 0 10%, var(--GradientDeckUI-ColourDark_High) 100%);
+}
+/* Steam Controller Settings Quick Settings Background */
+.controllerconfigurator_BottomSection_3RsRf {
+    background-color: radial-gradient(155.42% 100% at 0% 0%, var(--GradientDeckUI-ColourMidtone_Low) 0 10%, var(--GradientDeckUI-ColourDark_High) 100%);
+}
+/* Steam Controller Settings Quick Settings Top Border */
+.controllerconfigurator_ControllerSelectionContainer_TYpuu {
+    background: var(--GradientDeckUI-ColourMidtone_Low);
+}
+/* Steam Controller Settings Quick Settings Bottom Border */
+.controllerconfigurator_TopSection_20sN9 {
+    background-color: radial-gradient(155.42% 100% at 0% 0%, var(--GradientDeckUI-ColourMidtone_Low) 0 10%, var(--GradientDeckUI-ColourDark_High) 100%);
+}
+/* Steam Controller Settings Quick Settings Placeholder */
+.controllerconfigurator_CommunityConfigsCallout_1xfC8 {
+    background: var(--GradientDeckUI-ColourLight_Low);
+}
+/* Steam Controller Settings Quick Settings Slider Percentage */
+.gamepadslider_EditableValue_2DXnl, .gamepadslider_FakeEditableValue_1-lyB {
+    background: var(--GradientDeckUI-ColourLight_Low);
+    color: var(--GradientDeckUI-TextColour);
+}
+/* Steam Controller Settings Quick Settings Slider Percentage Highlighted */
+.gamepadslider_EditableValue_2DXnl.gpfocus, .gamepadslider_FakeEditableValue_1-lyB.gpfocus {
+    background: var(--GradientDeckUI-ColourLight_High);
+    color: var(--GradientDeckUI-TextColour);
+}
+/* Steam Controller Settings Quick Trackpad Config Border */
+.controllerconfiguratormapping_PageListColumn_2oua5 {
+    background: var(--GradientDeckUI-ColourMidtone_Low);
+    border-right: 1px solid var(--GradientDeckUI-ColourDark_High);
+}
+/* Steam Controller Settings Quick Trackpad Menu Selected */
+.controllerconfiguratormapping_PageListItem_3glxw.controllerconfiguratormapping_Active_38i-4 {
+    color: var(--GradientDeckUI-TextColour);
+    background: var(--GradientDeckUI-ColourLight_Low);
+}
+/* Steam Controller Settings Quick Trackpad Menu Highlighted */
+.controllerconfiguratormapping_PageListItem_3glxw:focus {
+    outline: none;
+    background: var(--GradientDeckUI-ColourLight_High);
+    color: var(--GradientDeckUI-TextColour);
+    animation-name: none;
+    transform: scale(1.1);
+    z-index: 1;
+    animation-name: none;
+}
+/* Steam Controller Settings View Layout Button Highlighted */
+button.gamepaddialog_Button_1kn70.DialogButton.gpfocus.Primary, button.gamepaddialog_Button_1kn70.DialogButton:active.Primary, button.gamepaddialog_Button_1kn70.DialogButton:enabled.gpfocus.Primary, button.gamepaddialog_Button_1kn70.DialogButton:enabled:active.Primary, button.gamepaddialog_Button_1kn70.DialogButton:active.gpfocus.Primary, button.gamepaddialog_Button_1kn70.DialogButton:active:active.Primary, button.gamepaddialog_Button_1kn70.DialogButton:hover.gpfocus.Primary, button.gamepaddialog_Button_1kn70.DialogButton:hover:active.Primary, button.gamepaddialog_Button_1kn70.DialogButton:enabled:active:hover.gpfocus.Primary, button.gamepaddialog_Button_1kn70.DialogButton:enabled:active:hover:active.Primary {
+    background: var(--GradientDeckUI-ColourLight_High);
+    color: var(--GradientDeckUI-TextColour);
+}
+/* Steam Controller Settings Layout Menu Disabled Settings Cog */
+button.gamepaddialog_Button_1kn70.DialogButton.Disabled, button.gamepaddialog_Button_1kn70.DialogButton[disabled], button.gamepaddialog_Button_1kn70.DialogButton:enabled.Disabled, button.gamepaddialog_Button_1kn70.DialogButton:enabled[disabled], button.gamepaddialog_Button_1kn70.DialogButton:active.Disabled, button.gamepaddialog_Button_1kn70.DialogButton:active[disabled], button.gamepaddialog_Button_1kn70.DialogButton:hover.Disabled, button.gamepaddialog_Button_1kn70.DialogButton:hover[disabled], button.gamepaddialog_Button_1kn70.DialogButton:enabled:active:hover.Disabled, button.gamepaddialog_Button_1kn70.DialogButton:enabled:active:hover[disabled] {
+    background: var(--GradientDeckUI-ColourMidtone_Low);
+}
+/* Steam Controller Settings Game Actions Buttons */
+.controllerconfiguratorchoosebinding_GamepadKey_1llZa {
+    background-color: var(--GradientDeckUI-ColourLight_Mid);
+    border-color: var(--GradientDeckUI-ColourLight_Low);
+}
+/* Steam Controller Settings Game Actions Buttons Binded */
+.controllerconfiguratorchoosebinding_GamepadKey_1llZa.controllerconfiguratorchoosebinding_SelectedBinding_CX4Dp {
+    background-color: var(--GradientDeckUI-ColourLight_High);
+    border-color: var(--GradientDeckUI-ColourLight_Low);
+}
+/* Steam Controller Settings Game Actions Buttons Highlighted */
+.controllerconfiguratorchoosebinding_GamepadKey_1llZa.gpfocus {
+    border-color: var(--GradientDeckUI-ColourLight_Low);
+    background: var(--GradientDeckUI-ColourLight_High);
+    filter: drop-shadow(0px 0px 10px #1A9FFF90);
+}
+/* Steam Controller Settings Gamepad Configuration Buttons */
+.controllerconfiguratorchoosebinding_TriggerButton_2MjBd, .controllerconfiguratorchoosebinding_BumperButton_2swvc {
+    border-color: var(--GradientDeckUI-ColourLight_Low);
+    background-color: var(--GradientDeckUI-ColourLight_Mid);
+}
+/* Steam Controller Settings Gamepad Configuration Buttons Binded */
+.controllerconfiguratorchoosebinding_TriggerButton_2MjBd.controllerconfiguratorchoosebinding_SelectedBinding_CX4Dp, .controllerconfiguratorchoosebinding_BumperButton_2swvc.controllerconfiguratorchoosebinding_SelectedBinding_CX4Dp {
+    background-color: var(--GradientDeckUI-ColourLight_High);
+    border-color: var(--GradientDeckUI-ColourLight_Low);
+}
+/* Steam Controller Settings Gamepad Configuration Buttons Highlighted */
+.controllerconfiguratorchoosebinding_TriggerButton_2MjBd.gpfocus, .controllerconfiguratorchoosebinding_BumperButton_2swvc.gpfocus {
+    border-color: var(--GradientDeckUI-ColourLight_Low);
+    background: var(--GradientDeckUI-ColourLight_High);
+    filter: drop-shadow(0px 0px 10px var(--GradientDeckUI-ColourLight_High));
+}
+/* Steam Controller Settings Gamepad Configuration Buttons Highlighted Text */
+.gpfocus .controllerconfiguratorchoosebinding_KeyboardKeyLabel_eUq_I {
+    color: var(--GradientDeckUI-TextColour);
+}
+/* Steam Controller Settings Gamepad Configuration Buttons Select/Start */
+.controllerconfiguratorchoosebinding_SelectButton_3i-XV, .controllerconfiguratorchoosebinding_StartButton_3s28A {
+    border-color: var(--GradientDeckUI-ColourLight_Low);
+    background-color: var(--GradientDeckUI-ColourLight_Mid);
+}
+/* Steam Controller Settings Gamepad Configuration Buttons Select/Start Binded */
+.controllerconfiguratorchoosebinding_SelectButton_3i-XV.controllerconfiguratorchoosebinding_SelectedBinding_CX4Dp, .controllerconfiguratorchoosebinding_StartButton_3s28A.controllerconfiguratorchoosebinding_SelectedBinding_CX4Dp {
+    background-color: var(--GradientDeckUI-ColourLight_High);
+    border-color: var(--GradientDeckUI-ColourLight_Low);
+}
+/* Steam Controller Settings Gamepad Configuration Buttons Select/Start Highlighted */
+.controllerconfiguratorchoosebinding_SelectButton_3i-XV.gpfocus, .controllerconfiguratorchoosebinding_StartButton_3s28A.gpfocus {
+    border-color: var(--GradientDeckUI-ColourLight_Low);
+    background: var(--GradientDeckUI-ColourLight_High);
+    filter: drop-shadow(0px 0px 10px var(--GradientDeckUI-ColourLight_High));
+}
+/* Steam Controller Settings Gamepad Configuration Joysticks Border */
+.controllerconfiguratorchoosebinding_CardinalButtonGroup_3-2qP.controllerconfiguratorchoosebinding_Circle_XDwww::before {
+    border: solid 1.5px var(--GradientDeckUI-ColourMidtone_High);
+}
+/* Steam Controller Settings Gamepad Configuration Buttons Border */
+.controllerconfiguratorchoosebinding_CardinalButtonGroup_3-2qP.controllerconfiguratorchoosebinding_Diamond_32vdo::before {
+    border: solid 2px var(--GradientDeckUI-ColourMidtone_High);
+}
+/* Steam Controller Settings Gamepad Configuration Buttons A */
+.controllerconfiguratorchoosebinding_CardinalButtonGroupButton_4nzjX.controllerconfiguratorchoosebinding_SelectedBinding_CX4Dp .controllerconfiguratorchoosebinding_KeyboardKeyLabel_eUq_I {
+    color: var(--GradientDeckUI-ColourLight_Low);
+}
+/* Steam Controller Settings Gamepad Configuration Joysticks/Buttons Border Highlighted */
+.controllerconfiguratorchoosebinding_CardinalButtonGroup_3-2qP.gpfocus::before {
+    border-color: var(--GradientDeckUI-ColourLight_High);
+    filter: drop-shadow(0px 0px 10px var(--GradientDeckUI-ColourLight_High));
+}
+/* Steam Controller Settings Gamepad Configuration Joysticks/Buttons */
+.controllerconfiguratorchoosebinding_CardinalButtonGroupButton_4nzjX .controllerconfiguratorchoosebinding_KeyboardKeyLabel_eUq_I {
+    color: var(--GradientDeckUI-ColourLight_Low);
+}
+/* Steam Controller Settings Gamepad Configuration Joysticks/Buttons Highlighted Filter */
+.controllerconfiguratorchoosebinding_CardinalButtonGroup_3-2qP.gpfocus::before {
+    filter: drop-shadow(0px 0px 10px var(--GradientDeckUI-ColourLight_High));
+}
+/* Steam Controller Settings Gamepad Configuration Joysticks/Buttons Highlighted Interior */
+.controllerconfiguratorchoosebinding_CardinalButtonGroupButton_4nzjX.gpfocus .controllerconfiguratorchoosebinding_KeyboardKeyLabel_eUq_I {
+    color: var(--GradientDeckUI-ColourLight_High);
+    filter: drop-shadow(0px 0px 10px var(--GradientDeckUI-ColourLight_High));
+}
+/* Steam Controller Settings Gamepad Configuration Gamepad Border */
+.controllerconfiguratorchoosebinding_GamepadPreview_GENH- {
+    color: var(--GradientDeckUI-ColourLight_Low);
+}
+/* Steam Controller Settings Gamepad Configuration Gamepad Lightbar */
+.controllerconfiguratorchoosebinding_LEDButton_3U3h5 {
+    border-color: var(--GradientDeckUI-ColourLight_Low);
+    background-color: var(--GradientDeckUI-ColourLight_Mid);
+}
+/* Steam Controller Settings Gamepad Configuration Gamepad Lightbar Highlighted */
+.controllerconfiguratorchoosebinding_LEDButton_3U3h5.gpfocus {
+    border-color: var(--GradientDeckUI-ColourLight_Low);
+    background: var(--GradientDeckUI-ColourLight_High);
+}
+/* Steam Controller Settings Mouse Configuration Buttons */
+.controllerconfiguratorchoosebinding_MouseKey_19SMS {
+    border-color: var(--GradientDeckUI-ColourLight_Low);
+    background-color: var(--GradientDeckUI-ColourLight_Mid);
+}
+/* Steam Controller Settings Mouse Configuration Buttons Binded */
+.controllerconfiguratorchoosebinding_MouseKey_19SMS.controllerconfiguratorchoosebinding_SelectedBinding_CX4Dp {
+    background-color: var(--GradientDeckUI-ColourLight_High);
+    border-color: var(--GradientDeckUI-ColourLight_Low);
+}
+/* Steam Controller Settings Mouse Configuration Highlighted */
+.controllerconfiguratorchoosebinding_MouseKey_19SMS.gpfocus {
+    border-color: var(--GradientDeckUI-ColourLight_Low);
+    background-color: var(--GradientDeckUI-ColourLight_High);
+    filter: drop-shadow(0px 0px 10px var(--GradientDeckUI-ColourLight_High));
+}
+/* Steam Controller Settings Mouse Configuration Highlighted Icon */
+.controllerconfiguratorchoosebinding_MouseKey_19SMS.gpfocus img {
+    filter: none;
+}
+/* Steam Controller Action Sets Configuration Buttons Binded */
+.controllerconfiguratorchoosebinding_ControllerActionKey_3yP_p.controllerconfiguratorchoosebinding_SelectedBinding_CX4Dp {
+    background-color: var(--GradientDeckUI-ColourLight_High);
+    border-color: var(--GradientDeckUI-ColourLight_Low);
+}
+
+/* Steam Controller Keyboard Configuration Buttons */
+.controllerconfiguratorchoosebinding_KeyboardKey_NoRFS {
+    border-color: var(--GradientDeckUI-ColourLight_Low);
+    background-color: var(--GradientDeckUI-ColourLight_Mid);
+}
+/* Steam Controller Keyboard Configuration Buttons Highlighted */
+.controllerconfiguratorchoosebinding_KeyboardKey_NoRFS.gpfocus {
+    border-color: var(--GradientDeckUI-ColourLight_Low);
+    background-color: var(--GradientDeckUI-ColourLight_High);
+    filter: drop-shadow(0px 0px 10px var(--GradientDeckUI-ColourLight_High));
+}
+/* Steam Controller Keyboard Configuration Up Button */
+.controllerconfiguratorchoosebinding_KeyboardKey_NoRFS.controllerconfiguratorchoosebinding_SelectedBinding_CX4Dp {
+    background-color: var(--GradientDeckUI-ColourLight_High);
+    border-color: var(--GradientDeckUI-ColourLight_Low);
+}
+/* Steam Controller Action Sets/System Configuration Buttons */
+.controllerconfiguratorchoosebinding_ControllerActionKey_3yP_p {
+    border-color: var(--GradientDeckUI-ColourLight_Low);
+    background-color: var(--GradientDeckUI-ColourLight_Mid);
+}
+/* Steam Controller Action Sets/System Configuration Buttons Highlighted */
+.controllerconfiguratorchoosebinding_ControllerActionKey_3yP_p.gpfocus {
+    border-color: var(--GradientDeckUI-ColourLight_Low);
+    background-color: var(--GradientDeckUI-ColourLight_High);
+    filter: drop-shadow(0px 0px 10px var(--GradientDeckUI-ColourLight_High));
+}
+/* Steam Deck Controls Layout Page Background */
+.controllerconfiguratorsummary_ControllerConfiguratorSummary_3TvBV {
+    background: radial-gradient(155.42% 100% at 0% 0%, var(--GradientDeckUI-ColourMidtone_Low) 0 0%, var(--GradientDeckUI-ColourDark_High) 10%, #000000 100%);
+}
+/* Steam Deck Controls Layout Page Buttons Highlighted */
+.controllerconfiguratorsummary_ControllerConfiguratorSummary_3TvBV .controllerconfiguratorsummary_DirectAccessButton_QAVEl:focus {
+    color: var(--GradientDeckUI-TextColour);
+    background-color: var(--GradientDeckUI-ColourLight_High);
+    border-color: var(--GradientDeckUI-ColourLight_Low);
+}
+/* Steam Deck Controls Templates/Community Recommended Layouts Button Highlighted */
+.controllerconfiguratorchooseconfiguration_ConfigurationButton_2luCN.controllerconfiguratorchooseconfiguration_Selected_Gp6XG.gpfocus {
+    background: var(--GradientDeckUI-ColourLight_High);
+    color: var(--GradientDeckUI-TextColour);
+}
+/* Steam Deck Controls Templates/Community Recommended Layouts Button */
+.controllerconfiguratorchooseconfiguration_ConfigurationButton_2luCN.controllerconfiguratorchooseconfiguration_Selected_Gp6XG {
+    color: var(--GradientDeckUI-TextColour);
+    border-left: 2px solid var(--GradientDeckUI-TextColour);
+    background: var(--GradientDeckUI-ColourMidtone_High);
+}
+/* Steam Deck Controls Templates/Community Layouts Buttons */
+.controllerconfiguratorchooseconfiguration_ConfigurationButton_2luCN {
+    background: var(--GradientDeckUI-ColourMidtone_High);
+    color: var(--GradientDeckUI-TextColour);
+}
+/* Steam Deck Controls Templates/Community Layouts Buttons Highlighted */
+.controllerconfiguratorchooseconfiguration_ConfigurationButton_2luCN.gpfocus {
+    background: var(--GradientDeckUI-ColourLight_High);
+}
+/* Steam Deck Controls Templates/Community Layouts Buttons Highlighted Text */
+.gpfocus .controllerconfiguratorchooseconfiguration_Author_1dzOH, .gpfocus .controllerconfiguratorchooseconfiguration_Title_EI1IQ, .gpfocus .controllerconfiguratorchooseconfiguration_Description_3XAvq {
+    color: var(--GradientDeckUI-TextColour);
+}
+/* Steam Deck Controls Templates/Community Layouts Buttons Highlighted Icons */
+.controllerconfiguratorchooseconfiguration_ConfigurationButton_2luCN.gpfocus, .controllerconfiguratorchooseconfiguration_ConfigurationButton_2luCN.gpfocus, .gpfocus .controllerconfiguratorchooseconfiguration_InfoSection_25G91 {
+    color: var(--GradientDeckUI-TextColour);
+}
+/* Steam Deck Controls Templates/Community Layouts Buttons Search Bar */
+.controllerconfiguratorchooseconfiguration_SearchBox_1H4cu {
+    color: var(--GradientDeckUI-TextColour);
+    background-color: var(--GradientDeckUI-ColourMidtone_High);
+    border-color: var(--GradientDeckUI-ColourLight_Low);
+}
+/* Steam Deck Controls Templates/Community Layouts Buttons Input Icon */
+.controllerconfiguratorchooseconfiguration_SteamInputAPILogoContainer_1gbYT {
+    background: var(--GradientDeckUI-ColourLight_Mid);
+}
+/* Steam Controller Settings DLC Header */
+.appproperties_AppProperties_1FyBL .DialogBody .appproperties_DlcGrid_3sXdO .appproperties_DlcHeader_1SKB0 {
+    background: var(--GradientDeckUI-ColourMidtone_High);
+}
+/* Steam Controller Settings Compatibility Enable/Disable Header */
+.appproperties_AppProperties_1FyBL .appproperties_Checkbox_2V2nc {
+    background: var(--GradientDeckUI-ColourMidtone_High);
+}
+/* Steam Controller Settings Steam Input Enable/Disable Box */
+.appproperties_AppProperties_1FyBL .DialogBody .appproperties_SteamInputStatusGrid_3lj3- {
+    background-color: var(--GradientDeckUI-ColourDark_High);
+}
+/* Steam Deck Controller Settings Quick Settings Horizontal Line  */
+.gamepaddialog_StandaloneFieldSeparator_23kNb {
+    background: var(--GradientDeckUI-ColourLight_Low);
+}
+
+/* Updates 11/16/2023 */
+
+/* Steam Deck Controller Settings Recommended Controller Layout  */
+.controllerconfiguratorchooseconfiguration_ConfigurationButton_2luCN.controllerconfiguratorchooseconfiguration_Recommended_2v9eL {
+    border-left: 2px solid var(--GradientDeckUI-ColourLight_High);
+    background: linear-gradient(90deg, var(--GradientDeckUI-ColourLight_Mid) 0%, var(--GradientDeckUI-ColourLight_Low) 20%);
+    color: var(--GradientDeckUI-TextColour);
+}
+/* Steam Deck Controller Support Your Controller Bubble  */
+.controllerconfigurator_ControllerSupportImage_1DHGq .controllerconfigurator_YourControllerLabel_TA5dR {
+    background: var(--GradientDeckUI-ColourLight_Mid);
+    color: var(--GradientDeckUI-TextColour);
+}
+/* Steam Deck Controller Support Your Controller Bubble Arrow  */
+.controllerconfigurator_ControllerSupportImage_1DHGq .controllerconfigurator_YourControllerLabel_TA5dR:after {
+    border-bottom-color: var(--GradientDeckUI-ColourLight_Mid);
+}
+/* Steam Deck Controller View Layout Mouse Highlighted  */
+button.gamepaddialog_Button_1kn70.DialogButton.Primary:hover, button.gamepaddialog_Button_1kn70.DialogButton:enabled.Primary:hover, button.gamepaddialog_Button_1kn70.DialogButton:active.Primary:hover, button.gamepaddialog_Button_1kn70.DialogButton:enabled:active:hover.Primary:hover {
+    background: var(--GradientDeckUI-ColourLight_High);
+}

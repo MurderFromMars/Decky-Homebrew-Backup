@@ -1,0 +1,11 @@
+{
+    "baseProfileInfo": {
+        "path": "/usr/share/inputplumber/profiles/default.yaml",
+        "name": "Default"
+    },
+    "controllerProfiles": {
+        "default": {
+            "mode": "ds5"
+        }
+    }
+}

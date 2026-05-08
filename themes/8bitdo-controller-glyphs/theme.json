@@ -1,0 +1,22 @@
+{
+  "name": "8bitdo-controller-glyphs",
+  "display_name": "8BitDo Controller Glyphs",
+  "author": "DeckFilter",
+  "version": "v1.0",
+  "manifest_version": 9,
+  "inject": {
+    "shared.css": [
+      "bigpicture",
+      "QuickAccess",
+      "MainMenu"
+    ]
+  },
+  "tabs": {
+    "all": [
+      "bigpicture",
+      "QuickAccess",
+      "MainMenu"
+    ]
+  },
+  "id": "54673083-91f3-4849-aee9-2765b0722c18"
+}

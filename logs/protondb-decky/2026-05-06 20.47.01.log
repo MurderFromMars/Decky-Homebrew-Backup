@@ -1,0 +1,5 @@
+[2026-05-07 00:41:10,759][INFO]: Calling Loader unload function for ProtonDB Badges.
+[2026-05-07 00:41:10,759][INFO]: Attempting to unload with plugin ProtonDB Badges's "_unload" function.
+
+[2026-05-07 00:41:10,760][INFO]: Unloaded ProtonDB Badges
+

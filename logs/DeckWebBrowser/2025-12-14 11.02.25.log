@@ -1,0 +1,6 @@
+[2025-12-14 11:02:25,769][INFO]: Starting Plugin
+[2025-12-14 11:02:25,769][INFO]: Starting WebSocket server...
+[2025-12-14 11:02:25,771][INFO]: WebSocket server is running on port 51212.
+[2025-12-14 11:02:32,185][INFO]: Got main tab with frontend id 3f0f8e0a-86f0-4ab7-b98e-7d98f5f790b7: ws://localhost:8080/devtools/page/7BF9F77C30E6AFF8A10048D392B1E647
+[2025-12-14 11:02:32,215][INFO]: Client connected to WebSocket. Assigned id: 1
+[2025-12-14 11:02:32,219][INFO]: Registered main target: 3f0f8e0a-86f0-4ab7-b98e-7d98f5f790b7

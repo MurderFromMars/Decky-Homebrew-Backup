@@ -1,0 +1,12 @@
+{
+  "name": "Cat Den",
+  "author": "Amora",
+  "version": "v1.0",
+  "manifest_version": 2,
+  "music": true,
+  "mappings": {},
+  "ignore": [
+    "intro_music.mp3"
+  ],
+  "id": "f3834c1e-e1ac-4801-b377-a302bb1eb567"
+}

@@ -1,0 +1,15 @@
+.QNkOtW3xS-yj6LviWHvnd, ._30D-80Lg-Luy-KxOumBlaY {
+    filter: invert(0.035) brightness(0.75) blur(30px);
+	-webkit-mask-image: none !important;
+	bottom: -72px;
+    top: -50px;
+    left: -50px;
+    right: -50px;
+}
+._30D-80Lg-Luy-KxOumBlaY ._1SRoxsfD-XkekIXfr0ofs3 {
+	animation: none;
+}
+
+@media (min-width: 900px) {.QNkOtW3xS-yj6LviWHvnd {
+    bottom: var(--shtbp-tv);
+}}

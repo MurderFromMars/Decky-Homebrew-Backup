@@ -1,0 +1,115 @@
+{
+  "name": "No Man's Sky Menu Sounds",
+  "author": "Blooming",
+  "version": "v1.0",
+  "manifest_version": 2,
+  "music": false,
+  "mappings": {
+    "deck_ui_hide_modal.wav": [
+      "singles/cancel.wav"
+    ],
+    "deck_ui_show_modal.wav": [
+      "selects/selects1.wav",
+      "selects/selects2.wav",
+      "selects/selects3.wav",
+      "selects/selects4.wav",
+      "selects/selects5.wav",
+      "selects/selects6.wav"
+    ],
+    "deck_ui_out_of_game_detail.wav": [
+      "singles/cancel.wav"
+    ],
+    "deck_ui_side_menu_fly_out.wav": [
+      "singles/cancel.wav"
+    ],
+    "deck_ui_default_activation.wav": [
+      "selects/selects1.wav",
+      "selects/selects2.wav",
+      "selects/selects3.wav",
+      "selects/selects4.wav",
+      "selects/selects5.wav",
+      "selects/selects6.wav"
+    ],
+    "deck_ui_into_game_detail.wav": [
+      "selects/selects1.wav",
+      "selects/selects2.wav",
+      "selects/selects3.wav",
+      "selects/selects4.wav",
+      "selects/selects5.wav",
+      "selects/selects6.wav"
+    ],
+    "deck_ui_misc_10.wav": [
+      "hovers/hovers1.wav",
+      "hovers/hovers2.wav",
+      "hovers/hovers3.wav",
+      "hovers/hovers4.wav",
+      "hovers/hovers5.wav",
+      "hovers/hovers6.wav"
+    ],
+    "deck_ui_navigation.wav": [
+      "hovers/hovers1.wav",
+      "hovers/hovers2.wav",
+      "hovers/hovers3.wav",
+      "hovers/hovers4.wav",
+      "hovers/hovers5.wav",
+      "hovers/hovers6.wav"
+    ],
+    "deck_ui_side_menu_fly_in.wav": [
+      "selects/selects1.wav",
+      "selects/selects2.wav",
+      "selects/selects3.wav",
+      "selects/selects4.wav",
+      "selects/selects5.wav",
+      "selects/selects6.wav"
+    ],
+    "deck_ui_slider_down.wav": [
+      "sliders/sliders1.wav",
+      "sliders/sliders2.wav",
+      "sliders/sliders3.wav",
+      "sliders/sliders4.wav",
+      "sliders/sliders5.wav"
+    ],
+    "deck_ui_slider_up.wav": [
+      "sliders/sliders1.wav",
+      "sliders/sliders2.wav",
+      "sliders/sliders3.wav",
+      "sliders/sliders4.wav",
+      "sliders/sliders5.wav"
+    ],
+    "deck_ui_tab_transition_01.wav": [
+      "zipzaps/zipzap1.wav",
+      "zipzaps/zipzap2.wav",
+      "zipzaps/zipzap3.wav",
+      "zipzaps/zipzap4.wav",
+      "zipzaps/zipzap5.wav"
+    ],
+    "deck_ui_volume.wav": [
+      "selects/selects1.wav",
+      "selects/selects2.wav",
+      "selects/selects3.wav",
+      "selects/selects4.wav",
+      "selects/selects5.wav",
+      "selects/selects6.wav"
+    ]
+  },
+  "ignore": [
+    "bumper_end.wav",
+    "confirmation_negative.wav",
+    "confirmation_positive.wav",
+    "deck_ui_achievement_toast.wav",
+    "deck_ui_bumper_end_02.wav",
+    "deck_ui_message_toast.wav",
+    "deck_ui_misc_01.wav",
+    "deck_ui_misc_08.wav",
+    "deck_ui_tile_scroll.wav",
+    "deck_ui_toast.wav",
+    "deck_ui_typing.wav",
+    "pop_sound.wav",
+    "steam_at_mention.m4a",
+    "steam_chatroom_notification.m4a",
+    "ui_steam_message_old_smooth.m4a",
+    "ui_steam_smoother_friend_join.m4a",
+    "ui_steam_smoother_friend_online.m4a"
+  ],
+  "id": "8f373bf3-c3ed-4cf4-bca3-a08de0262b88"
+}

@@ -1,0 +1,9 @@
+{
+  "name": "Wii Menu Music",
+  "author": "OT-Archmage",
+  "version": "v1.0",
+  "manifest_version": 1,
+  "music": true,
+  "ignore": [],
+  "id": "f3d6b5e1-55e5-43ab-90f8-51e8a622763a"
+}

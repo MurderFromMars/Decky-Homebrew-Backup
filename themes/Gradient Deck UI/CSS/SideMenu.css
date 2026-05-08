@@ -1,0 +1,211 @@
+/* Side Menu Background */
+.mainmenu_Menu_23IDi {
+    background: var(--GradientDeckUI-ColourMidtone_Low);
+}
+/* Side Menu Box Selected */
+.mainmenu_Item_2w9Tp:hover {
+    background: var(--GradientDeckUI-ColourLight_Low);
+}
+/* Side Menu Box Selected Highlighted */
+.mainmenu_Item_2w9Tp:focus:hover {
+    background: var(--GradientDeckUI-ColourLight_High);
+}
+/* Side Menu Box Highlighted */
+.mainmenu_Item_2w9Tp.gpfocus {
+    background-color: var(--GradientDeckUI-ColourLight_High);
+    animation-name: none;
+}
+/* Side Menu Box Home Highlighted Mouse Selected */
+.mainmenu_Menu_23IDi:not(.mainmenu_VR_1ABsh) .mainmenu_Item_2w9Tp.mainmenu_Active_10bq5:focus {
+    background-color: var(--GradientDeckUI-ColourLight_High);
+    animation-name: none;
+}
+/* Side Menu Box Home Highlighted */
+.mainmenu_Item_2w9Tp.mainmenu_Active_10bq5:focus {
+    background-color: var(--GradientDeckUI-ColourLight_High);
+    animation-name: none;
+}
+/* Side Menu Box Home Dot */
+.mainmenu_Item_2w9Tp .mainmenu_ActiveDot_1uLVH {
+    background: var(--GradientDeckUI-TextColour);
+}
+/* Side Menu Running App Seperator */
+.mainmenu_RunnningAppSeparator_33RkH {
+    background: linear-gradient(90deg, transparent 2%, var(--GradientDeckUI-ColourLight_Mid) 50%, transparent 98%);
+}
+/* Side Menu Footer Box Shadow */
+.mainmenu_FooterBoxShadow_3kHmf {
+    box-shadow: 0px -4px 10px var(--GradientDeckUI-ColourMidtone_High);
+}
+/* Steam Deck Switch to Desktop Highlighted Box */
+.gamepadcontextmenu_contextMenuItem_1sdvo.gamepadcontextmenu_Focused_X813r.gamepadcontextmenu_Destructive_3aIFv, .gamepadcontextmenu_contextMenuItem_1sdvo.gamepadcontextmenu_Focused_X813r.Stop, .gamepadcontextmenu_contextMenuItem_1sdvo.gamepadcontextmenu_Focused_X813r.Cancel {
+    background: var(--GradientDeckUI-ColourLight_High);
+}
+/* Steam Deck In-Game Game Title Gradient */
+.mainmenuapprunning_NavigationColumn_27FEg {
+    background: linear-gradient(to bottom, var(--GradientDeckUI-ColourDark_Low) 0%, var(--GradientDeckUI-ColourDark_High) 30%, var(--GradientDeckUI-ColourDark_High) 78%, var(--GradientDeckUI-ColourDark_Low) 100%);
+
+/* Steam Deck In-Game Game Title Gradient Border */
+    border-image-source: linear-gradient(145deg, var(--GradientDeckUI-ColourDark_Low), var(--GradientDeckUI-ColourDark_High) 50%, var(--GradientDeckUI-ColourDark_Low));
+}
+/* Steam Deck In-Game Game Title Dot */
+.mainmenuapprunning_NavigationMenuItem_1G0K4 .mainmenuapprunning_ActiveDot_13YbV {
+    background: var(--GradientDeckUI-TextColour);
+}
+/* Steam Deck In-Game Game Title Menu Highlighted */
+.mainmenuapprunning_NavigationMenuItem_1G0K4.gpfocus {
+    animation-name: none;
+    background-color: var(--GradientDeckUI-ColourLight_High);
+}
+/* Steam Deck In-Game Game Controller Settings Background */
+.controllerconfiguratorsummary_ControllerConfiguratorSummary_3TvBV.controllerconfiguratorsummary_MainMenu_36lCI {
+    background: radial-gradient(155.42% 100% at 0% 0%, var(--GradientDeckUI-ColourMidtone_Low) 0 0%, var(--GradientDeckUI-ColourDark_High) 10%, #000000 100%);
+}
+/* Steam Deck In-Game Game Controller Settings Configure Controls Button */
+.controllerconfiguratorsummary_BottomControlsSections_2H5S6 .controllerconfiguratorsummary_ConfigButton_1T2Rs {
+    background-color: var(--GradientDeckUI-ColourMidtone_Low);
+    color: var(--GradientDeckUI-TextColour);
+}
+/* Steam Deck In-Game Game Controller Settings Configure Controls Button Highlighted */
+.controllerconfiguratorsummary_BottomControlsSections_2H5S6 .controllerconfiguratorsummary_ConfigButton_1T2Rs.gpfocus {
+    background-color: var(--GradientDeckUI-ColourLight_High);
+    color: var(--GradientDeckUI-TextColour);
+}
+/* Steam Deck In-Game Game Controller Settings Controller Button Highlighted */
+.controllerconfiguratorsummary_ControllerConfiguratorSummary_3TvBV .controllerconfiguratorsummary_DirectAccessButton_QAVEl:focus {
+    color: var(--GradientDeckUI-TextColour);
+    background-color: var(--GradientDeckUI-ColourLight_High);
+    border-color: var(--GradientDeckUI-ColourLight_Low);
+}
+/* Steam Deck In-Game Game Controller Settings Top Buttons Highlighted */
+.gamepadtabbedpage_Tab_3eEbS.gamepadtabbedpage_Selected_3Gp1b {
+    background-color: var(--GradientDeckUI-ColourLight_Low);
+    color: var(--GradientDeckUI-TextColour);
+}
+/* Steam Deck In-Game Game Notes Menu Highlighted Inactive */
+.gamepadpagedsettings_PagedSettingsDialog_PageListItem_1ix7r.gamepadpagedsettings_Active_22LLB {
+    color: var(--GradientDeckUI-TextColour);
+    background: var(--GradientDeckUI-ColourLight_High);
+}
+/* Steam Deck In-Game Game Notes Menu Highlighted */
+.gamepadpagedsettings_PagedSettingsDialog_PageListItem_1ix7r:focus {
+    background: var(--GradientDeckUI-ColourLight_High);
+    color: var(--GradientDeckUI-TextColour);
+    animation-name: none;
+    animation-name: none;
+}
+/* Steam Deck In-Game Game Notes Menu Background */
+.gamepadpagedsettings_PagedSettingsDialog_PageListColumn_2EZ3o {
+    background: var(--GradientDeckUI-ColourDark_High);
+    border-right: 1px solid var(--GradientDeckUI-ColourLight_Low);
+}
+/* Steam Deck In-Game Game Notes Outer Background */
+.gamepadpagedsettings_PagedSettingDialog_ContentColumn_3JPle {
+    background: radial-gradient(155.42% 100% at 0% 0%, var(--GradientDeckUI-ColourMidtone_Low) 0 0%, var(--GradientDeckUI-ColourDark_High) 10%, #000000 100%);
+}
+/* Steam Deck In-Game Game Notes Inner Background */
+.gamenotes_EditorInput_3zWun {
+    background: var(--GradientDeckUI-ColourDark_Low);
+    box-shadow: inset 0 8px 6px -6px var(--GradientDeckUI-ColourLight_Low);
+}
+/* Steam Deck In-Game Game Achievements Background Inactive */
+.mainmenuapprunning_AppColumn_3FAI9 {
+    background: radial-gradient(155.42% 100% at 0% 0%, var(--GradientDeckUI-ColourMidtone_Low) 0 0%, var(--GradientDeckUI-ColourDark_High) 10%, #000000 100%);
+}
+/* Steam Deck In-Game Game Achievements Background Active */
+.mainmenuapprunning_AppColumn_3FAI9.mainmenuapprunning_FocusedColumn_lz9Db {
+    background: radial-gradient(155.42% 100% at 0% 0%, var(--GradientDeckUI-ColourMidtone_Low) 0 0%, var(--GradientDeckUI-ColourDark_High) 10%, #000000 100%);
+}
+/* Steam Deck In-Game Game Achievements Search Box Background */
+.gamepaddialog_BasicTextInput_3GCBi, .gamepaddialog_BasicTextInput_3GCBi:not(.disabled):not(.gpfocus):hover {
+    background: var(--GradientDeckUI-ColourLight_Low);
+}
+/* Steam Deck In-Game Game Achievements Box Background Highlighted */
+.gamepaddialog_BasicTextInput_3GCBi.gpfocus, .gamepaddialog_BasicTextInput_3GCBi.gpfocus:hover {
+    background: var(--GradientDeckUI-ColourLight_High);
+    color: var(--GradientDeckUI-TextColour);
+}
+/* Steam Deck In-Game Game Achievements Title Box Highlighted */
+.gamepadtabbedpage_Tab_3eEbS.gamepadtabbedpage_Selected_3Gp1b:hover {
+    background-color: var(--GradientDeckUI-ColourLight_High);
+    color: var(--GradientDeckUI-TextColour);
+}
+/* Steam Deck In-Game Game Achievements Title Box Selected */
+.gamepadtabbedpage_Tab_3eEbS:hover {
+    background-color: var(--GradientDeckUI-ColourMidtone_High);
+    color: var(--GradientDeckUI-TextColour);
+}
+/* Steam Deck In-Game Game Achievements Top Progress Bar Background */
+.achievementsheader_StatsBlock__gDkI {
+    background-color: var(--GradientDeckUI-ColourMidtone_Low);
+}
+/* Steam Deck In-Game Game Achievements Top Progress Bar Interior Line Active */
+.progressbar_ProgressBar_1-nHj .progressbar_Percent_2_0Jo {
+    background: var(--GradientDeckUI-ColourLight_High) !important;
+}
+/* Steam Deck In-Game Game Achievements Top Progress Bar Interior Line Inactive */
+.progressbar_ProgressBar_1-nHj {
+    background: var(--GradientDeckUI-ColourLight_Low);
+}
+/* Steam Deck In-Game Game Achievements Top Progress Bar Interior Line Inactive Highlighted */
+.gpfocus .progressbar_ProgressBar_1-nHj {
+    background: var(--GradientDeckUI-ColourLight_Mid);
+}
+/* Steam Deck In-Game Game Achievements List Box Background */
+.achievementslist_AchievementList_1UXC2 {
+    background-color: var(--GradientDeckUI-ColourDark_High);
+}
+/* Steam Deck In-Game Game Achievements List Box Interior Background */
+.achievementslist_AchievementListItemBase_2Kmn7 {
+    background-color: var(--GradientDeckUI-ColourMidtone_Mid);
+}
+/* Steam Deck In-Game Game Achievements List Box Interior Background Outer */
+.achievementspage_SortableUserAchievementInner_1tTuI {
+    background-color: var(--GradientDeckUI-ColourMidtone_Mid);
+}
+/* Steam Deck In-Game Game Achievements Global Progress List Box Active */
+.achievementslist_GlobalAchievementListItem_316Uo .achievementslist_Content_UWkKt .achievementslist_ProgressFill_2lgHV {
+    background-color: var(--GradientDeckUI-ColourMidtone_High);
+}
+/* Steam Deck In-Game Game Achievements Global Progress List Box Inactive */
+.achievementslist_GlobalAchievementListItem_316Uo {
+    background: var(--GradientDeckUI-ColourMidtone_Mid);
+}
+/* Steam Deck In-Game Game Guides List Box Background */
+.overlayguides_GuideList_3p2SR {
+    background-color: var(--GradientDeckUI-ColourDark_High);
+}
+/* Steam Deck In-Game Game Guides List Box Interior Background */
+.overlayguides_GuideListItemBase_1etIu {
+    background-color: var(--GradientDeckUI-ColourMidtone_Mid);
+}
+/* Steam Deck In-Game Game Guides Next Page Arrows */
+button.gamepaddialog_Button_1kn70.DialogButton.Disabled, button.gamepaddialog_Button_1kn70.DialogButton[disabled], button.gamepaddialog_Button_1kn70.DialogButton:enabled.Disabled, button.gamepaddialog_Button_1kn70.DialogButton:enabled[disabled], button.gamepaddialog_Button_1kn70.DialogButton:active.Disabled, button.gamepaddialog_Button_1kn70.DialogButton:active[disabled], button.gamepaddialog_Button_1kn70.DialogButton:hover.Disabled, button.gamepaddialog_Button_1kn70.DialogButton:hover[disabled], button.gamepaddialog_Button_1kn70.DialogButton:enabled:active:hover.Disabled, button.gamepaddialog_Button_1kn70.DialogButton:enabled:active:hover[disabled] {
+    background: var(--GradientDeckUI-ColourLight_Low);
+    color: var(--GradientDeckUI-TextColour);
+}
+/* Steam Deck In-Game Game Guides Guide Page Header Border Line */
+.overlayguides_GuideDetails_1AjME .overlayguides_GuideDetailsHeader_2_Ivx {
+    border-bottom: 1px var(--GradientDeckUI-ColourLight_Low) dotted;
+}
+/* Steam Deck In-Game Game Guides Guide Page Interior Box Border Lines */
+.bbcodes_CodeBlock_1paKw {
+    border: 1px solid var(--GradientDeckUI-ColourLight_Low);
+}
+/* Steam Deck In-Game Game Guides Guide Page Vertical Side Border Line */
+.overlayguides_GuideDetails_1AjME .overlayguides_TableOfContents_CwN4g {
+    border-left: 1px solid var(--GradientDeckUI-ColourLight_Low);
+}
+/* Steam Deck In-Game Game Guides Guide Page Right Select Section Box */
+.overlayguides_GuideDetails_1AjME .overlayguides_TableOfContents_CwN4g .overlayguides_TOCEntry_2bjWQ {
+    background-color: var(--GradientDeckUI-ColourMidtone_Mid);
+}
+/* Steam Deck In-Game Game Guides Guide Page Text Spoiler */
+.bbcodes_Spoiler_3Caxn {
+    background-color: var(--GradientDeckUI-ColourMidtone_Mid);
+}
+/* Steam Deck In-Game Game Guides Guide Page Title Header Text */
+.overlayguides_GuideDetails_1AjME .overlayguides_GuideSubSections_2gRAL .overlayguides_SubSectionTitle_vJoi8 {
+    color: var(--GradientDeckUI-ColourLight_High);
+}
+

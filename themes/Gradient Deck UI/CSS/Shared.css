@@ -1,0 +1,654 @@
+/* DisgrAce's Colour Variables*/
+:root {
+    --GradientDeckUI-ColourLight_High:    #356aee ; /* Colour 1 */
+    --GradientDeckUI-ColourLight_Mid:     #2c56ca ; /* Colour 2 */
+    --GradientDeckUI-ColourLight_Low:     #213f94 ; /* Colour 3 */
+    --GradientDeckUI-ColourMidtone_High:  #1a3074 ; /* Colour 4 */
+    --GradientDeckUI-ColourMidtone_Mid:   #182d6c ; /* Colour 5 */
+    --GradientDeckUI-ColourMidtone_Low:   #162963 ; /* Colour 6 */
+    --GradientDeckUI-ColourDark_High:     #142559 ; /* Colour 7 */
+    --GradientDeckUI-ColourDark_Mid:      #122150 ; /* Colour 8 */
+    --GradientDeckUI-ColourDark_Low:      #0f1c44 ; /* Colour 9 */
+    --GradientDeckUI-TextColour:          #ffffff ; /* Menu Text Colour */
+    --GradientDeckUI-TextColourInactive:  #a7a7a7 ; /* Menu Inactive Text Colour */
+    --GradientDeckUI-Unused:              #ff00ff ; /* Replacment to filter out leftover code */
+    --GradientDeckUI-UnusedOther:         #ff00ff ; /* Replacment to filter out leftover code */
+    --MLSBackgroundColor: var(--GradientDeckUI-ColourMidtone_Low) ;
+}
+
+/* Top Home Bar */
+.header_Header_1E_SL::before {
+    background: var(--GradientDeckUI-ColourMidtone_High);
+}
+
+/* Bottom Home Bar */
+.footer_BasicFooter_3T1iF {
+    background: var(--GradientDeckUI-ColourDark_Low);
+}
+.SortByRecent.Panel.Focusable {
+    background: var(--GradientDeckUI-ColourLight_High);
+    color: var(--GradientDeckUI-TextColour);
+}
+
+.SVGIcon_Button.SVGIcon_SortBy {
+    stroke: var(--GradientDeckUI-TextColour);
+}
+
+input.searchbar_SearchBox_2a1-s.searchbar_Visible_1bLfc.Focusable::placeholder {
+    color: var(--GradientDeckUI-TextColour);
+}
+
+/* Home Library Background */
+.gamepadlibrary_GamepadLibrary_ZBBhe {
+    padding-top: calc( 0px + var(--basicui-header-height, 0px) );
+    height: 100%;
+    background: radial-gradient(155.42% 100% at 0% 0%, var(--GradientDeckUI-ColourMidtone_Low) 0 0%, var(--GradientDeckUI-ColourDark_High) 10%, #000000 100%);
+}
+/* Lockscreen Page Background */
+.lockscreen_Container_3rFFU {
+    background-color: transparent;
+}
+/* Lockscreen Page Digit Indicator Circle Active */
+.lockscreen_DigitIndicator_3eHNj.lockscreen_Filled_i68Yl {
+    background-color: #ffffff;
+    border-color: #cccccc;
+}
+/* Lockscreen Page Digit Indicator Circle Inactive */
+.lockscreen_DigitIndicator_3eHNj {
+    border-color: #cccccc;
+}
+/* Screenshot Page Background */
+.mediapage_MediaPage_gG1JN {
+    background: radial-gradient(155.42% 100% at 0% 0%, var(--GradientDeckUI-ColourMidtone_Low) 0 0%, var(--GradientDeckUI-ColourDark_High) 10%, #000000 100%);
+}
+/* Screenshot Header Text */
+.mediapage_ScreenshotHeaderBanner_Bly4O .mediapage_SortOrder_21DQz {
+    color: var(--GradientDeckUI-ColourLight_High);
+}
+/* Screenshot Header Line */
+.mediapage_ScreenshotHeaderBanner_Bly4O .mediapage_DividerLine_3muZW {
+    background-color: var(--GradientDeckUI-ColourLight_High);
+}
+/* Search Bar Background Inactive */
+.searchbar_SearchContainer_161Tj.searchbar_ForceExpanded_1bmuJ:not(.gpfocuswithin) .searchbar_SearchFieldBackground_3F4YR.searchbar_WhiteBackground_1l8js {
+    background-color: var(--GradientDeckUI-ColourMidtone_High);
+}
+/* Search Bar Background Active */
+.searchbar_SearchFieldBackground_3F4YR.searchbar_WhiteBackground_1l8js {
+    background-color: var(--GradientDeckUI-ColourLight_High);
+}
+/* Search Bar Text */
+.searchbar_SearchBox_2a1-s.gpfocus, .searchbar_SearchContainer_161Tj.searchbar_ForceExpanded_1bmuJ .searchbar_SearchBox_2a1-s {
+    color: var(--GradientDeckUI-TextColour);
+    caret-color: var(--GradientDeckUI-TextColour);
+}
+/* Search Bar Text Magnifying Glass*/
+.searchbar_SearchContainer_161Tj .searchbar_SearchIconLeft_2Ya83.searchbar_WhiteBackground_1l8js {
+    color: var(--GradientDeckUI-TextColour);
+}
+/* Home Top Menu Highlighted */
+.header_HeaderItem_2HnVd.gpfocus, .header_HeaderItem_2HnVd.gpfocuswithin {
+    background: var(--GradientDeckUI-ColourLight_High);
+    color: var(--GradientDeckUI-TextColour);
+}
+/* Home Top Menu Highlighted Backdrop */
+.header_Header_1E_SL.header_OverrideHeaderBackground_MS2nB.gpfocuswithin::before {
+    opacity: 0.6;
+}
+/* Home Top Menu Message Notification */
+.unreadchatmessagesheadersteamdeck_Header_NotificationUnreadMention_16uUR {
+    color: var(--GradientDeckUI-TextColour);
+    background-color: var(--GradientDeckUI-ColourLight_High);
+    box-shadow: 0 0 8px 1px var(--GradientDeckUI-ColourLight_High);
+}
+/* Search Menu Background */
+.gamepadsearch_GamepadSearch_P_AlE {
+    background: radial-gradient(155.42% 100% at 0% 0%, var(--GradientDeckUI-ColourMidtone_Low) 0 0%, var(--GradientDeckUI-ColourDark_High) 10%, #000000 100%);
+}
+/* Search Menu Button Mouse Selected */
+.gamepadtabbedpage_Tab_3eEbS.gamepadtabbedpage_Selected_3Gp1b:hover {
+    background-color: var(--GradientDeckUI-ColourLight_Mid);
+}
+/* Search Menu Button Inactive */
+.gamepadtabbedpage_Tab_3eEbS:hover {
+    background-color: var(--GradientDeckUI-ColourMidtone_High);
+}
+/* Search Menu Button Keyboard */
+.gamepadtabbedpage_Tab_3eEbS.gamepadtabbedpage_Selected_3Gp1b {
+    background-color: var(--GradientDeckUI-ColourLight_Mid);
+}
+/* Search Menu Button Text */
+.gamepadtabbedpage_Tab_3eEbS.gpfocus {
+    background-color: var(--GradientDeckUI-ColourLight_High);
+    color: var(--GradientDeckUI-TextColour);
+    box-shadow: 0px 3px 6px 0px var(--GradientDeckUI-ColourLight_Low);
+}
+/* Search Menu Button Number Text */
+.gamepadtabbedpage_Tab_3eEbS.gpfocus .gamepadtabbedpage_TabCount_1ui4I {
+    color: var(--GradientDeckUI-TextColour);
+}
+/* Search Menu Store View More Button */
+.gamepadsearch_ResultTemplateImage_3K3Bx .gamepadsearch_OverlaidText_CjMBh {
+  background-color: var(--GradientDeckUI-ColourMidtone_High);
+  color: var(--GradientDeckUI-TextColour);
+}
+/* Home Bottom Section Gradient Background */
+.gamepadhome_TabbedContent_cE1Sa {
+    background: radial-gradient(155.42% 100% at 0% 0%, var(--GradientDeckUI-ColourMidtone_Low) 0 0%, var(--GradientDeckUI-ColourDark_High) 10%, #000000 100%);
+}
+/* Home Bottom Section Game Box Background */
+.gamepadhomewhatsnew_EventInfo_6TGe7 {
+    background-color: var(--GradientDeckUI-ColourLight_Low);
+}
+/* Home Bottom Section Game Box Background Highlighted */
+.gamepadhomewhatsnew_EventPreviewOuterWrapper_10b1V.gamepadhomewhatsnew_OuterWrapper_3DpEz:hover .gamepadhomewhatsnew_EventInfo_6TGe7, .gpfocus .gamepadhomewhatsnew_EventInfo_6TGe7 {
+    background-color: var(--GradientDeckUI-ColourLight_High);
+}
+/* Home Bottom Section Recently Updated Top */
+.recentlycompleted_RecentlyCompletedItem_3OC7i {
+    background: var(--GradientDeckUI-ColourMidtone_Low);
+}
+/* Home Bottom Section Recently Updated Bottom */
+.recentlycompleted_BottomSection_3LyF6 {
+    background-color: var(--GradientDeckUI-ColourMidtone_High);
+}
+/* Home Bottom Section Recommended Discover Menu */
+.discoveryqueuewidget_DiscoveryQueueWidgetCtn_1iOb7 .discoveryqueuewidget_WidgetHeaderCtn_3u5R_ {
+    background: linear-gradient(90deg, var(--GradientDeckUI-ColourLight_Low) 0%, var(--GradientDeckUI-ColourDark_Mid) 75%, rgba(64, 121, 153, 0) 100%);
+}
+/* Home Bottom Section Recommended Games Bottom */
+.gamecapsule_GameCapsule_fXdhj .gamecapsule_BottomBar_3-GyQ {
+    background-color: var(--GradientDeckUI-ColourMidtone_High);
+}
+/* Home Bottom Section Recommended Games Bottom Shadow */
+.gamecapsule_GameCapsule_fXdhj {
+    background-color: var(--GradientDeckUI-ColourLight_Low);
+    box-shadow: 0px 4px 8px 0px rgba(0,0,0,0);
+}
+/* Home Bottom Section Recommended View More button */
+.basicgamecarousel_BasicGameCarouselItem_3YYQ9 .basicgamecarousel_TextBoxCarouselContents_3bvCH {
+    background: var(--GradientDeckUI-ColourMidtone_High);
+}
+/* Home Bottom Section Friends Avatar Background */
+.gamepadhomefriends_FavoriteFriend_3SLpz, .gamepadhomefriends_GoToFriends_MVc_6 {
+    background-color: var(--GradientDeckUI-ColourLight_Low);
+}
+/* Home Bottom Section Friends Avatar Background Highlighted */
+.gamepadhomefriends_FavoriteFriend_3SLpz:focus, .gamepadhomefriends_GoToFriends_MVc_6:focus {
+    background-color: var(--GradientDeckUI-ColourLight_High);
+}
+/* Home Bottom Section Friends Playing Now */
+.gamepadhomefriends_InGameGame_KLo2n {
+    background-color: var(--GradientDeckUI-ColourLight_Low);
+}
+/* Home Bottom Section Friends Playing Now Highlighted */
+.gamepadhomefriends_InGameGame_KLo2n:focus {
+    background: var(--GradientDeckUI-ColourLight_High);
+}
+/* Home Bottom Section Friends Game Background */
+.appactivityday_GameCarouselWrapper_3jFOA {
+    background-color: var(--GradientDeckUI-ColourMidtone_High);
+}
+/* Home Bottom Section Friends Screenshot Background */
+.BasicUI .appactivityday_ScreenshotCarousel_1pdQd {
+    background-color: var(--GradientDeckUI-ColourMidtone_High);
+}
+/* Steam Library Game Achievement's Tab Bar Complete */
+.appportrait_LibraryItemBoxSubscript_1LJqx.appportrait_ClassAllAchieved_31wTt {
+    background-color: var(--GradientDeckUI-ColourLight_Mid);
+}
+/* Steam Library Game Achievement's Tab Bar */
+.appportrait_LibraryItemBoxSubscript_1LJqx {
+    background: var(--GradientDeckUI-ColourLight_Low);
+}
+/* Steam Account Page Text Highlighted */
+.gpfocus .dropdownlabel_DropDownLabelTitle_uDBZW {
+    color: var(--GradientDeckUI-TextColour);
+}
+/* Steam Account Page Credit Card Highlighted */
+button.accountpanel_FatButton_TEWms.accountpanel_FatButtonFocus_2rd6k svg {
+   color: var(--GradientDeckUI-TextColour);
+}
+/* Steam Account Page Credit Card Text Highlighted */
+button.accountpanel_FatButton_TEWms.accountpanel_FatButtonFocus_2rd6k .accountpanel_Label_3wadw {
+    color: var(--GradientDeckUI-TextColour);
+
+}
+/* Steam Account Page Credit Card Sub Text Highlighted */
+button.accountpanel_FatButton_TEWms.accountpanel_FatButtonFocus_2rd6k .accountpanel_Details_3Wb9y {
+    color: var(--GradientDeckUI-TextColour);
+}
+/* Steam Account Page Credit Card Sub Text Money Highlighted */
+button.accountpanel_FatButton_TEWms.accountpanel_FatButtonFocus_2rd6k .accountpanel_Highlight_35ztZ {
+    color: var(--GradientDeckUI-TextColour);
+}
+/* Steam Deck Soundtracks Page Background */
+.appdetailssoundtrack_SoundtrackPanel_23zCI {
+    background: radial-gradient(155.42% 100% at 0% 0%, var(--GradientDeckUI-ColourMidtone_Low) 0 0%, var(--GradientDeckUI-ColourDark_High) 10%, #000000 100%);
+}
+/* Steam Deck Soundtracks Page Disc Title */
+.appdetailssoundtrack_SoundtrackContainer_1c7FW .appdetailssoundtrack_Content_22Q27 .appdetailssoundtrack_RightColumn_1s3Ep .appdetailssoundtrack_TrackListContainer_1Rrhq .appdetailssoundtrack_Disc_17Yl1 {
+    background: linear-gradient(to right, var(--GradientDeckUI-ColourMidtone_Low) 0%, transparent 100%);
+}
+/* Steam Deck Soundtracks Page Header Horizontal Line */
+.appdetailssoundtrack_SoundtrackContainer_1c7FW .appdetailssoundtrack_Header_4f23l {
+    border-bottom: 1px solid var(--GradientDeckUI-ColourLight_Low);
+}
+/* Steam Deck Soundtracks Page Highlighted Track */
+.appdetailssoundtrack_SoundtrackContainer_1c7FW .appdetailssoundtrack_Content_22Q27 .appdetailssoundtrack_RightColumn_1s3Ep .appdetailssoundtrack_TrackListContainer_1Rrhq .appdetailssoundtrack_TrackListing_2c5PP.appdetailssoundtrack_Playing_jMohE {
+    background-color: var(--GradientDeckUI-ColourLight_High);
+    color: var(--GradientDeckUI-TextColour);
+}
+/* Steam Deck Soundtracks Page Highlighted Mouse Track */
+.appdetailssoundtrack_SoundtrackContainer_1c7FW .appdetailssoundtrack_Content_22Q27 .appdetailssoundtrack_RightColumn_1s3Ep .appdetailssoundtrack_TrackListContainer_1Rrhq .appdetailssoundtrack_TrackListing_2c5PP:hover {
+    background-color: var(--GradientDeckUI-ColourLight_High);
+    color: var(--GradientDeckUI-TextColour);
+}
+
+/* Steam Deck Soundtracks Page Disc Menu Background */
+.appdetailssoundtrack_SoundtrackContainer_1c7FW .appdetailssoundtrack_Content_22Q27 .appdetailssoundtrack_RightColumn_1s3Ep {
+    background: radial-gradient(155.42% 100% at 0% 0%, var(--GradientDeckUI-ColourMidtone_Low) 0 0%, transparent 100% var(--GradientDeckUI-ColourDark_High) 10%, transparent 100% #000000 100% transparent 100%);
+}
+/* Steam Deck Soundtracks Page Menu Playback Highlighted */
+.soundtrackcontrols_ControlBlock_3DLyr .soundtrackcontrols_Progress_P_NVQ.gpfocuswithin {
+    color: var(--GradientDeckUI-TextColour);
+    background-color: var(--GradientDeckUI-ColourMidtone_Mid);
+}
+/* Steam Deck Soundtracks Page Menu Volume Highlighted */
+.soundtrackcontrols_ControlBlock_3DLyr .soundtrackcontrols_VolumeControl_1AJ4u.gpfocuswithin {
+    color: var(--GradientDeckUI-TextColour);
+    background-color: var(--GradientDeckUI-ColourLight_High);
+}
+/* Steam Deck Soundtracks Page Install Game/Soundtrack Drive Horizontal Top Line */
+.installrequest_AppsToInstall_Krg05 {
+    border-top: 1px solid var(--GradientDeckUI-ColourLight_Low);
+}
+/* Steam Deck Soundtracks Page Install Game/Soundtrack Drive Horizontal Bottom Line */
+.installrequest_AppsToInstall_Krg05 .installrequest_AppToInstall_3MJEA {
+    border-bottom: 1px solid var(--GradientDeckUI-ColourLight_Low);
+}
+/* Steam Deck Soundtracks Page Install Game/Soundtrack Drive Menu Selected */
+.installrequest_FolderOption_Oo5JP.installrequest_Active_gkgG- {
+    background: var(--GradientDeckUI-ColourLight_Mid);
+    color: var(--GradientDeckUI-TextColour);
+}
+/* Steam Deck Soundtracks Page Install Game/Soundtrack Drive Menu Highlighted */
+.installrequest_FolderOption_Oo5JP.installrequest_Focused_2-svu {
+    background: var(--GradientDeckUI-ColourLight_High);
+    color: var(--GradientDeckUI-TextColour);
+}
+/* Steam Deck Soundtracks Page Install Game/Soundtrack Drive Menu  */
+.installrequest_FolderOption_Oo5JP {
+    color: var(--GradientDeckUI-TextColour);
+    background: var(--GradientDeckUI-ColourLight_Low);
+}
+/* Steam Deck Return To Desktop Highlighted */
+.gamepadcontextmenu_contextMenuItem_1sdvo.gamepadcontextmenu_Focused_X813r.gamepadcontextmenu_Destructive_3aIFv, .gamepadcontextmenu_contextMenuItem_1sdvo.gamepadcontextmenu_Focused_X813r.Stop, .gamepadcontextmenu_contextMenuItem_1sdvo.gamepadcontextmenu_Focused_X813r.Cancel {
+    background: var(--GradientDeckUI-ColourLight_High);
+    color: var(--GradientDeckUI-TextColour);
+}
+/* Steam Volume Notification Popup */
+.audio_VolumePopin_2iUUM {
+    background: var(--GradientDeckUI-ColourMidtone_Low);
+    box-shadow: 0px 0px 10px var(--GradientDeckUI-ColourDark_High);
+}
+/* Steam Deck Soundtracks Options Play Album */
+.gamepadcontextmenu_contextMenuItem_1sdvo.gamepadcontextmenu_Focused_X813r.gamepadcontextmenu_Positive_2gJWj, .gamepadcontextmenu_contextMenuItem_1sdvo.gamepadcontextmenu_Focused_X813r.Stream, .gamepadcontextmenu_contextMenuItem_1sdvo.gamepadcontextmenu_Focused_X813r.Connect, .gamepadcontextmenu_contextMenuItem_1sdvo.gamepadcontextmenu_Focused_X813r.Launch, .gamepadcontextmenu_contextMenuItem_1sdvo.gamepadcontextmenu_Focused_X813r.PlayMusic, .gamepadcontextmenu_contextMenuItem_1sdvo.gamepadcontextmenu_Focused_X813r.Play, .gamepadcontextmenu_contextMenuItem_1sdvo.gamepadcontextmenu_Focused_X813r.Resume, .gamepadcontextmenu_contextMenuItem_1sdvo.gamepadcontextmenu_Focused_X813r.BorrowApp {
+    background: var(--GradientDeckUI-ColourLight_High);
+    color: var(--GradientDeckUI-TextColour);
+}
+/* Steam In-Game Resume Game Button */
+.BasicUIContextMenu .library_ContextMenuAction_Z5iAX {
+    background-color: var(--GradientDeckUI-ColourDark_High);
+}
+/* Steam Game Options Install Button Highlighted */
+.gamepadcontextmenu_contextMenuItem_1sdvo.gamepadcontextmenu_Focused_X813r.gamepadcontextmenu_Emphasis_1viOG, .gamepadcontextmenu_contextMenuItem_1sdvo.gamepadcontextmenu_Focused_X813r.Download, .gamepadcontextmenu_contextMenuItem_1sdvo.gamepadcontextmenu_Focused_X813r.Update, .gamepadcontextmenu_contextMenuItem_1sdvo.gamepadcontextmenu_Focused_X813r.PreLoad, .gamepadcontextmenu_contextMenuItem_1sdvo.gamepadcontextmenu_Focused_X813r.Install, .gamepadcontextmenu_contextMenuItem_1sdvo.gamepadcontextmenu_Focused_X813r.Pause {
+    background: var(--GradientDeckUI-ColourLight_High);
+    color: var(--GradientDeckUI-TextColour);
+}
+/* Steam Game Library Filters Menu Background */
+.steamdeckcompatfilter_CompatFilterDialog_21qvB {
+    background-color: var(--GradientDeckUI-ColourDark_High);
+    border: 2px solid var(--GradientDeckUI-ColourLight_Low);
+}
+/* Steam Game Library Filters Menu Top Box */
+.steamdeckcompatfilter_CompatFilterDialogRow_O7cW3 {
+    background-color: var(--GradientDeckUI-ColourMidtone_Mid);
+}
+/* Steam Game Library Filters Menu Top Box Highlighted */
+.steamdeckcompatfilter_CompatFilterDialogRow_O7cW3.gpfocus {
+    background-color: var(--GradientDeckUI-ColourLight_Low);
+    color: var(--GradientDeckUI-TextColour);
+}
+/* Steam Game Library Filters Menu Bottom Box */
+.BasicUI .appfilterpane_Container_170Np .appfilterpane_FilterArea_1ennW .appfilterpane_FilterBucket_1axoi {
+    background-color: var(--GradientDeckUI-ColourMidtone_Mid);
+}
+/* Steam Game Library Filters Menu Bottom Box Highlighted */
+.BasicUI .appfilterpane_Container_170Np .appfilterpane_FilterArea_1ennW .appfilterpane_FilterBucket_1axoi.gpfocuswithin {
+    background-color: var(--GradientDeckUI-ColourLight_Low);
+}
+
+/* Updates 11/16/2023 */
+
+/* Friends List SteamDeck Top Section */
+.GamepadMode.friendlist.gpfocuswithin .FriendsListSteamDeckTopSection {
+    background-color: var(--GradientDeckUI-ColourMidtone_Low);
+    box-shadow: 0 0 10px var(--GradientDeckUI-ColourLight_Low);
+}
+/* Home Bottom Section Header */
+.gamepadtabbedpage_GamepadTabbedPage_3IBLc.gamepadtabbedpage_IsUnderHeader_31Zle .gamepadtabbedpage_TabHeaderRowWrapper_2Jobs::before, .gamepadtabbedpage_TabHeaderRowWrapper_2Jobs.gamepadtabbedpage_ScrolledDown_1jNhb::before {
+    box-shadow: 0px 4px 8px rgba(0,0,0,.5);
+    backdrop-filter: none;
+    background: var(--GradientDeckUI-ColourMidtone_Low);
+}
+/* Home Bottom Section Recently Completed Top */
+.BasicUI .recentlycompleted_RecentlyCompletedItem_3OC7i {
+    background: var(--GradientDeckUI-ColourMidtone_Low);
+}
+/* Home Bottom Section Recently Completed Bottom */
+.BasicUI .recentlycompleted_BottomSection_3LyF6 {
+    background-color: var(--GradientDeckUI-ColourMidtone_High);
+}
+/* Home Bottom Controller Icons Mouse Highlighted */
+.actionbuttonlegenditem_ActionButtonLegend_Mbyhb:hover {
+    background-color: var(--GradientDeckUI-ColourMidtone_High);
+}
+/* Library Achievement Progress */
+.BasicUI .appportrait_LibraryItemBoxSubscript_1LJqx {
+    margin-top: 0px;
+    z-index: 0;
+    padding: 4px 8px;
+    background-color: var(--GradientDeckUI-ColourLight_Low);
+    border-radius: 0px 0px 2px 2px;
+    width: 100%;
+}
+/* Library Game Options Play Button Mouse Highlighted */
+.gamepadcontextmenu_contextMenuItem_1sdvo:hover.gamepadcontextmenu_Positive_2gJWj, .gamepadcontextmenu_contextMenuItem_1sdvo:hover.Stream, .gamepadcontextmenu_contextMenuItem_1sdvo:hover.Connect, .gamepadcontextmenu_contextMenuItem_1sdvo:hover.Launch, .gamepadcontextmenu_contextMenuItem_1sdvo:hover.PlayMusic, .gamepadcontextmenu_contextMenuItem_1sdvo:hover.Play, .gamepadcontextmenu_contextMenuItem_1sdvo:hover.Resume, .gamepadcontextmenu_contextMenuItem_1sdvo:hover.BorrowApp {
+    background: var(--GradientDeckUI-ColourLight_Low);
+    color: var(--GradientDeckUI-TextColour);
+}
+/* Settings Storage Move Game Active */
+.moveappsdialog_MoveAppsBar_1f7qD {
+    background-color: var(--GradientDeckUI-ColourLight_High);
+}
+
+/* Settings Storage Move Game Inactive */
+.moveappsdialog_MoveAppsIndicator_2IEor {
+    background-color: var(--GradientDeckUI-ColourLight_Low);
+}
+/* Settings Storage Drive Highlighted Inactive */
+.BasicUI .contentmanagement_IsSelected_3VQeL:hover {
+    background-color: var(--GradientDeckUI-ColourMidtone_High);
+}
+/* Settings Storage Drive Inactive */
+.BasicUI .contentmanagement_IsSelected_3VQeL {
+    background-color: var(--GradientDeckUI-ColourMidtone_High);
+}
+/* Settings Storage Drive Game Mouse Highlighted */
+.BasicUI .contentmanagement_AppsGrid_2n6FN .contentmanagement_AppBody_2RCSU:hover {
+    background-color: var(--GradientDeckUI-ColourMidtone_High);
+}
+/* Steam Deck In-Game Bottom Home Footer */
+.footer_BasicFooter_3T1iF.footer_Opaque_2PZqi {
+    backdrop-filter: none;
+    background-color: var(--GradientDeckUI-ColourDark_Low);
+}
+/* Steam Deck Lockscreen Background */
+.lockscreen_Container_3rFFU {
+    background: radial-gradient(155.42% 100% at 0% 0%, var(--GradientDeckUI-ColourMidtone_Low) 0 0%, var(--GradientDeckUI-ColourDark_High) 10%, #000000 100%);
+}
+/* Screenshot Game Title Mini Banner */
+.mediapage_ScreenshotHeaderBanner_Bly4O .mediapage_FilterApp_xcY17 {
+    background-color: var(--GradientDeckUI-ColourLight_Low);
+    color: var(--GradientDeckUI-TextColour);
+}
+/* Screenshot Media Page Background */
+.mediapage_Screenshot_3Qh8h {
+    background: radial-gradient(155.42% 100% at 0% 0%, var(--GradientDeckUI-ColourMidtone_Low) 0 0%, var(--GradientDeckUI-ColourDark_High) 10%, #000000 100%);
+}
+.BasicUI .appdetailscommunityfeed_CommunityItem_3QS6O {
+    background-color: var(--GradientDeckUI-ColourLight_Low);
+}
+/* "When Minimal Lockscreen is Added Only" Buttonpad Background Colour) */
+.lockscreen_NumericButtonInput_2wl_h {
+    background-color: var(--GradientDeckUI-ColourMidtone_Low) !important;
+}
+.lockscreen_Indicators_3fJq6 {
+    background-color: var(--GradientDeckUI-ColourDark_Mid)!important;
+}
+/* Steam Game Properties Launch Option Menu Inactive */
+.BasicUI .gamepaddialog_BasicTextInput_3GCBi, .BasicUI .gamepaddialog_BasicTextInput_3GCBi:not(.disabled):not(.gpfocus):hover {
+    background: var(--GradientDeckUI-ColourMidtone_High);
+}
+/* Steam Soundtrack Page Audio Playback Slider Background Animation */
+.soundtrackcontrols_ControlBlock_3DLyr .soundtrackcontrols_Progress_P_NVQ.gpfocuswithin {
+    animation-name: none;
+}
+/* Steam Soundtrack Page Play Button Animation */
+button.soundtrackcontrols_IconButton_1iFnR.gpfocus, button.soundtrackcontrols_IconButton_1iFnR:active {
+    background: var(--GradientDeckUI-ColourLight_High) !important;
+}
+/* Steam Gamemode/Game Running Header */
+.header_Header_1E_SL.header_HeaderOpaque_3x-XE {
+    background-color: var(--GradientDeckUI-ColourMidtone_High);
+    backdrop-filter: none;
+}
+/* Homescreen Bottom Section Friends Icon */
+.appdetailsfriendssection_FriendsPlayingNowBadge_38sNQ.appdetailsfriendssection_InFriendsTab_15Vpl {
+    background-color: var(--GradientDeckUI-ColourLight_Low);
+    color: var(--GradientDeckUI-TextColour);
+}
+.appdetailsfriendssection_FriendsPlayingNowBadge_38sNQ.appdetailsfriendssection_InFriendsTab_15Vpl.appdetailsfriendssection_TabSelected_mHKj- {
+    background-color: var(--GradientDeckUI-ColourLight_High);
+    color: var(--GradientDeckUI-TextColour);
+}
+/* SteamOS 3.5 Display Colour Menu */
+.colorsettings_FloatingControls_3nhqv {
+    background: var(--GradientDeckUI-ColourDark_High);
+}
+/* SteamOS 3.5 Display Colour Menu Highlighted */
+.colorsettings_FloatingControls_3nhqv .colorsettings_Section_1BFoQ.gpfocuswithin {
+    background-color: var(--GradientDeckUI-ColourLight_High);
+    animation-name: none;
+    animation-name: none;
+}
+/* Homescreen Top Header Game Running */
+.header_Header_1E_SL {
+    opacity: 1;
+}
+/* Homescreen New Game Header */
+.appportrait_AppPortraitBanner_N8aJr {
+    background-color: var(--GradientDeckUI-ColourLight_Mid);
+    box-shadow: 0px 1px 8px 0px var(--GradientDeckUI-ColourLight_High);
+}
+
+/* Update 12/09/2024 Steam Family Patch */
+
+/* Screenshot Page Search Games Filter */
+._3GbHFVMCkeB-Dv1uphs9Xo ._3rd-7k8MaTd-1s1N1zlrbG ._2tNpad3vtsqKJArP-xArfx {
+    border: none;
+    background-color: var(--GradientDeckUI-ColourLight_Mid);
+    padding-right: 45px;
+    color: var(--GradientDeckUI-TextColour);
+}
+/* Screenshot Page Delete Screenshot Button Mouse Highlighted */
+._34o03-8cUc3fQX1u650c0L:hover._1HXm3O7vOzyuTFDaKPNUxy, ._34o03-8cUc3fQX1u650c0L:hover.Stop, ._34o03-8cUc3fQX1u650c0L:hover.Cancel {
+    background: var(--GradientDeckUI-ColourLight_Low);
+}
+/* Screenshot Page Delete Screenshot Menu Button Highlighted */
+button.DialogButton.Primary {
+    background: transparent;
+    background: linear-gradient(to right, #47bfff 0%, #1a44c2 60%);
+    background-position: 25%;
+    background-size: 330% 100%;
+}
+/* Screenshot Page Delete Screenshot Menu Delete Button Highlighted */
+button.DialogButton.Primary:hover, button.DialogButton.Primary.gpfocus {
+    background: var(--GradientDeckUI-ColourLight_High);
+    color: var(--GradientDeckUI-TextColour);
+}
+/* Screenshot Page Delete Screenshot Menu Delete Button Inactive */
+button.DialogButton.Primary {
+    background: var(--GradientDeckUI-ColourLight_Mid);
+}
+/* Screenshot Page Delete Screenshot Menu Cancel Button Highlighted */
+button.DialogButton:hover, button.DialogButton.gpfocus {
+    background: var(--GradientDeckUI-ColourLight_Low);
+    color: var(--GradientDeckUI-TextColour);
+}
+/* Screenshot Page Delete Screenshot Menu Cancel Button Inactive */
+button.DialogButton {
+    color: var(--GradientDeckUI-TextColour);
+    background: var(--GradientDeckUI-ColourMidtone_High);
+}
+/* Screenshot Page Share Screenshot Menu Share To Chat */
+.BasicUI .tyP_D79lbTe9kJwFOIjfB ._1VfBGBsa-hw-ZP94MWbtJE {
+    background: var(--GradientDeckUI-ColourMidtone_High);
+    color: var(--GradientDeckUI-TextColour);
+}
+/* Screenshot Page Screenshot Popup Box */
+._1JVxK7k1dVGT-XnDTUFrIC {
+    background-color: var(--GradientDeckUI-ColourMidtone_High);
+    box-shadow: 10px 10px 5px 0px #00000088;
+}
+/* Screenshot Page Filters Media Type Mouse Highlighted */
+.HijmccPB1BKyhOwhX1EVl:not(._3hmGW9wIxNIoPPu1aS7rFm):hover {
+    background-color: var(--GradientDeckUI-ColourLight_High);
+}
+/* Screenshot Page Filters Media Type Lines */
+.HijmccPB1BKyhOwhX1EVl:not(._3-_jME_xsuvgT3Dvq4bw_q)+.HijmccPB1BKyhOwhX1EVl:not(._3-_jME_xsuvgT3Dvq4bw_q)::before {
+    background: var(--GradientDeckUI-ColourLight_Mid);
+}
+/* Screenshot Page Game Recordings Menu Buttons */
+._3LzXZkJi8bsPoHzXEDbLER.gpfocus {
+    background-color: var(--GradientDeckUI-ColourLight_High);
+    border: 2px solid #8b929a;
+}
+/* Screenshot Page Game Recordings Icons Colour */
+.U5rUz_v__RNtvgBIfzYPx .QElcgyWe3uBzxVDmrFao2 ._3LzXZkJi8bsPoHzXEDbLER._1W3vuSYuYPFpFCQ2YAAtx7._1zQgRqW04dUBYIacO1I4JJ {
+    color: var(--GradientDeckUI-TextColour);
+}
+/* Screenshot Page Game Recordings Icons Mouse Highlighted */
+.U5rUz_v__RNtvgBIfzYPx .QElcgyWe3uBzxVDmrFao2 ._3LzXZkJi8bsPoHzXEDbLER._1W3vuSYuYPFpFCQ2YAAtx7._1zQgRqW04dUBYIacO1I4JJ:hover, .U5rUz_v__RNtvgBIfzYPx .QElcgyWe3uBzxVDmrFao2 ._3LzXZkJi8bsPoHzXEDbLER._1W3vuSYuYPFpFCQ2YAAtx7._1zQgRqW04dUBYIacO1I4JJ:hover:active {
+    color: var(--GradientDeckUI-ColourLight_High);
+}
+/* Screenshot Page Game Recordings Timestamp */
+._3NpnL-zVjl5f2Th32M5WZF {
+    color: var(--GradientDeckUI-TextColour);
+}
+/* Screenshot Page Game Recordings Video Rewind/Forward/Filter */
+._5j8Im-8lAIRRboL2_jZbQ ._26uPMBCPxQYJ8EBcqiNu8P.gpfocus {
+    background-color: var(--GradientDeckUI-ColourLight_High);
+    padding: 6px;
+    border-radius: 2px;
+}
+/* Screenshot Page Game Recordings Video Pin */
+.HYloJyr41RFbSFoc8RY3w.gpfocus {
+    background-color: var(--GradientDeckUI-ColourLight_High);
+    border: 2px solid #8b929a;
+}
+/* Screenshot Page Game Recordings Video Outline */
+._1AGqAVUQuj81DaUOKJ9Eon._1j1-Ir0r57qAcNurF2Vw5Q video {
+    outline: 2px dashed var(--GradientDeckUI-ColourLight_Mid);
+}
+/* Screenshot Page Game Recordings Video Trim Start Line */
+.DTarGRkLfmPhdBVfdlNIf {
+    color: var(--GradientDeckUI-ColourLight_High);
+}
+/* Screenshot Page Game Recordings Video Download Button */
+.RightButtons ._1QKfKWJJ6ylUeHxgcszmQn.DialogButton {
+    background-color: var(--GradientDeckUI-ColourLight_Low);
+    color: var(--GradientDeckUI-TextColour);
+    font-weight: 600;
+    white-space: nowrap;
+}
+/* Screenshot Page Game Recordings Video Download Button Mouse Highlighted */
+.RightButtons ._1QKfKWJJ6ylUeHxgcszmQn.DialogButton:hover {
+    background-color: var(--GradientDeckUI-ColourLight_High);
+    color: var(--GradientDeckUI-TextColour);
+}
+/* Screenshot Page Game Recordings Video Transparent Background Ui */
+._1alglnfrozwxa2z1Npbhze {
+    background: linear-gradient(180deg, rgba(0, 0, 0, 0.5) 0%, var(--GradientDeckUI-ColourDark_High) 90.78%);
+}
+/* Screenshot Page Game Recordings Video Playback Line */
+._24zNSxRiQlHxbGT_RvZsoY._3Q-H1_vR-NtTfQf_Ohljdx:not(._7MCqjcHde47TGpwTMEK5), ._24zNSxRiQlHxbGT_RvZsoY._1kfoF8deRCDIcTe5l3oplt:not(._7MCqjcHde47TGpwTMEK5) {
+    background: linear-gradient(180deg, var(--GradientDeckUI-ColourLight_Low) 0%, var(--GradientDeckUI-ColourLight_High) 80%);
+}
+/* Screenshot Page Game Recordings Video Playback Line Trim Left */
+._24zNSxRiQlHxbGT_RvZsoY {
+    background: linear-gradient(180deg, var(--GradientDeckUI-ColourLight_Low) 0%, var(--GradientDeckUI-ColourLight_High) 80%);
+}
+/* Screenshot Page Game Recordings Video Playback Line Trim Right */
+._1SW3yTh55ykBnsHiBzIQFC {
+    background-color: var(--GradientDeckUI-ColourMidtone_Low);
+}
+/* Screenshot Page Game Recordings Video Playback Marker Pin */
+._3F_GfwciLV6y6FOEIe3_S5 {
+    color: var(--GradientDeckUI-TextColour);
+}
+/* Screenshot Page Game Recordings Video Marker Pin Mouse Highlighted */
+.HYloJyr41RFbSFoc8RY3w:hover svg {
+    color: var(--GradientDeckUI-TextColour);
+    opacity: 1;
+    transform: scale(1.1);
+}
+/* Screenshot Page Game Recordings Video Share Menu Header */
+.tyP_D79lbTe9kJwFOIjfB ._3m0ZwHamVLhTf2xS8xoMfy {
+    font-size: 14px;
+    font-weight: 800;
+    color: var(--GradientDeckUI-TextColour);
+    padding: 6px 0px 4px 12px;
+    text-transform: uppercase;
+}
+/* Screenshot Page Game Recordings Video Share to Chat Exit Cross */
+.chatFileUploadCancel {
+    background-color: var(--GradientDeckUI-ColourLight_Mid);
+}
+/* Screenshot Page Game Recordings Video Share to Chat Exit Cross Mouse Highlighted */
+.chatFileUploadCancel:hover, .chatFileUploadCancel.gpfocus {
+    background-color: var(--GradientDeckUI-ColourLight_High);
+}
+/* Screenshot Page Game Recordings Right Click Options Icons */
+._1_VGcqhwscnT-kPnPb2c22 ._1wPm9-zsQlqLzb92eR77lC._1eb1crSvl4J1Ie12OvhHUz>svg {
+    color: var(--GradientDeckUI-TextColour);
+}
+/* Screenshot Page Game Recordings Right Click Options Icons Marker */
+._1_VGcqhwscnT-kPnPb2c22 ._1wPm9-zsQlqLzb92eR77lC._3VSFddY_9-Sh1I3ByUwmD4>svg {
+    color: var(--GradientDeckUI-TextColour);
+}
+
+/* Screenshot Page Screenshot Icon Like & Comment
+.mZYRu1dN5Q9aQ1r3Cq_NE ._3qU1y0b7iBL_tHtWv97ff9 {
+    color: var(--GradientDeckUI-ColourLight_Low);
+}*/
+
+/* Screenshot Page Screenshot Icon Favourite */
+
+/* Screenshot Page Video Recording Background */
+._3WR6QIYfn7Vo3gVdKjjFuW ._2rMgXYkzAhJXWsyI9YRY11 {
+    background: var(--GradientDeckUI-ColourDark_High);
+}
+/* Screenshot Page Video Recording Background */
+._3WR6QIYfn7Vo3gVdKjjFuW ._3Hu0GgTCQF42PVBKY5PVIm {
+    background: var(--GradientDeckUI-ColourLight_Low);
+    color: var(--GradientDeckUI-TextColour);
+}
+/* Screenshot Page Video Recording Trim Icon */
+.QEtut6idRi4IYhRbxOROH {
+    color: var(--GradientDeckUI-ColourLight_Mid);
+}
+/* Screenshot Page Video Recording REC Icon */
+.UJn_t5bdfyjDFBCTAl2bL {
+    color: var(--GradientDeckUI-TextColour);
+}
+/* Screenshot Page Screenshot Preview Footer Background */
+._2JO6FoYf-a7P9DWgxnw1Dt {
+    background: linear-gradient(180deg, rgba(0, 0, 0, 0.5) 0%, var(--GradientDeckUI-ColourDark_High) 90.78%);
+}
+/* Steam Remoteplay Authorize Device 4 Digit Pin Box Background */
+._1gzkmmy_XA39rp9MtxJfZJ {
+    background-color: var(--GradientDeckUI-ColourMidtone_High);
+
+}
